@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
-const CACHE_FILE = path.join(__dirname, '.embedding_cache.json');
+const CACHE_FILE = path.join(__dirname, '..', 'data', '.embedding_cache.json');
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 
 // Simple MD5 hash generator

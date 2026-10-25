@@ -16,7 +16,13 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="scrollbar-gutter를 활용한 레이아웃 깜빡임(Layout Shift) 방지 기법  | 오준서">
 <meta property="og:description" content="웹페이지 내용물이 길어져 스크롤바가 생성될 때 전체 화면 레이아웃이 미세하게 우측으로 밀리는 문제를 예방하는 법.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="scrollbar-gutter를 활용한 레이아웃 깜빡임(Layout Shift) 방지 기법  | 오준서">
+<meta name="twitter:description" content="웹페이지 내용물이 길어져 스크롤바가 생성될 때 전체 화면 레이아웃이 미세하게 우측으로 밀리는 문제를 예방하는 법.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
 <!-- Lucide Icons CDN -->
 <script src="https://unpkg.com/lucide@latest"></script>
 <!-- MathJax for rendering LaTeX equations -->
@@ -155,7 +161,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"intrinsic-sizing-css","category":"Architecture","title":"Eliminating Hardcoded Widths: Modern CSS Intrinsic Sizing Rules","description":"Using min-content, max-content, fit-content, and aspect-ratio to build fluid interfaces determined by the browser.","date":"2026-05-27","score":11},{"slug":"choosing-css-layout-mode","category":"Architecture","title":"A Decision Tree for Choosing Modern CSS Layout Modes","description":"When to choose Flexbox, Grid, Subgrid, or Multi-column architectures for responsive and performant web interfaces.","date":"2026-05-28","score":8},{"slug":"zero-dependency-portfolio-zoom-engine","category":"Architecture","title":"Building a Zero-Dependency Zoom-Scaling Canvas Renderer from Scratch","description":"Implementing custom aspect-ratio scaling and transform-matrix properties using vanilla JavaScript without external web-flow engines.","date":"2026-05-24","score":7}];
+            const recommended = [{"slug":"intrinsic-sizing-css","category":"Architecture","title":"Eliminating Hardcoded Widths: Modern CSS Intrinsic Sizing Rules","description":"Using min-content, max-content, fit-content, and aspect-ratio to build fluid interfaces determined by the browser.","date":"2026-05-27","score":89},{"slug":"container-queries-fluid","category":"Architecture","title":"Component-Driven Layouts via Modern CSS Container Queries","description":"Designing modular elements that adapt their styles based on parent box widths instead of global viewport media queries.","date":"2026-05-26","score":87},{"slug":"dark-mode-fouc-prevention","category":"Architecture","title":"Eliminating Dark-Mode Flash (FOUC) via Blocking Head Scripts","description":"Injecting inline system theme checks before browser render trees compile to prevent irritating white flashes on startup.","date":"2026-04-08","score":81}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

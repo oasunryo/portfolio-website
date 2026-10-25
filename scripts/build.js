@@ -1,8 +1,9 @@
 const fs = require('fs');
 const path = require('path');
+const ROOT = path.join(__dirname, '..');
 
 // Load environment variables from local .env file if it exists
-const envPath = path.join(__dirname, '.env');
+const envPath = path.join(ROOT, '.env');
 if (fs.existsSync(envPath)) {
   const envContent = fs.readFileSync(envPath, 'utf8');
   envContent.split(/\r?\n/).forEach(line => {
@@ -18,31 +19,31 @@ if (fs.existsSync(envPath)) {
   });
 }
 
-const newBlogPosts = fs.readdirSync(path.join(__dirname, 'data', 'blog', 'new'))
+const newBlogPosts = fs.readdirSync(path.join(ROOT, 'data', 'blog', 'new'))
   .filter(file => file.endsWith('.json'))
-  .map(file => JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'blog', 'new', file), 'utf8')));
+  .map(file => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'blog', 'new', file), 'utf8')));
 
-const blogPosts = fs.readdirSync(path.join(__dirname, 'data', 'blog', 'old'))
+const blogPosts = fs.readdirSync(path.join(ROOT, 'data', 'blog', 'old'))
   .filter(file => file.endsWith('.json'))
-  .map(file => JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'blog', 'old', file), 'utf8')));
+  .map(file => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'blog', 'old', file), 'utf8')));
 
 const projectProseData = { ko: {}, en: {} };
-fs.readdirSync(path.join(__dirname, 'data', 'projects'))
+fs.readdirSync(path.join(ROOT, 'data', 'projects'))
   .filter(file => file.endsWith('.json'))
   .forEach(file => {
-    const data = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'projects', file), 'utf8'));
+    const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'projects', file), 'utf8'));
     const id = data.id;
     if (data.ko) projectProseData.ko[id] = data.ko;
     if (data.en) projectProseData.en[id] = data.en;
   });
-const { computeRecommendations } = require('./embeddingHelper');
+const { computeRecommendations } = require('../src/embeddingHelper');
 
 // Ensure output directories exist for both Korean (ko) and English (en)
 const languages = ['ko', 'en'];
 languages.forEach(lang => {
-  const dirLang = path.join(__dirname, lang);
-  const dirBlog = path.join(__dirname, lang, 'blog');
-  const dirProjects = path.join(__dirname, lang, 'projects');
+  const dirLang = path.join(ROOT, lang);
+  const dirBlog = path.join(ROOT, lang, 'blog');
+  const dirProjects = path.join(ROOT, lang, 'projects');
 
   [dirLang, dirBlog, dirProjects].forEach(dir => {
     if (!fs.existsSync(dir)) {
@@ -52,10 +53,10 @@ languages.forEach(lang => {
 });
 
 // Load template fragments
-const headTpl = fs.readFileSync(path.join(__dirname, 'templates', 'head.html'), 'utf8');
-const headerTpl = fs.readFileSync(path.join(__dirname, 'templates', 'header.html'), 'utf8');
-const footerTpl = fs.readFileSync(path.join(__dirname, 'templates', 'footer.html'), 'utf8');
-const noiseTpl = fs.readFileSync(path.join(__dirname, 'templates', 'noise.html'), 'utf8');
+const headTpl = fs.readFileSync(path.join(ROOT, 'src', 'templates', 'head.html'), 'utf8');
+const headerTpl = fs.readFileSync(path.join(ROOT, 'src', 'templates', 'header.html'), 'utf8');
+const footerTpl = fs.readFileSync(path.join(ROOT, 'src', 'templates', 'footer.html'), 'utf8');
+const noiseTpl = fs.readFileSync(path.join(ROOT, 'src', 'templates', 'noise.html'), 'utf8');
 
 // Projects metadata used in carousel and project grid pages
 const projectsMeta = [
@@ -504,9 +505,20 @@ const homeContentDict = {
 };
 
 // Unified dynamic page compiler
-function compilePage(content, title, description, activeNav, lang = 'ko', depth = 1, overrideLangSwitchHref = null) {
+function compilePage(content, title, description, activeNav, lang = 'ko', depth = 1, overrideLangSwitchHref = null, ogImage = null) {
   const relPath = '../'.repeat(depth);
   const locale = localeDict[lang];
+
+  // Resolve absolute Open Graph image URL
+  const defaultOgImage = 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80';
+  let resolvedOgImage = defaultOgImage;
+  if (ogImage) {
+    if (ogImage.startsWith('http://') || ogImage.startsWith('https://')) {
+      resolvedOgImage = ogImage;
+    } else {
+      resolvedOgImage = `https://junseo.site${ogImage.startsWith('/') ? '' : '/'}${ogImage}`;
+    }
+  }
 
   // Dynamic template translations
   let head = headTpl
@@ -516,7 +528,8 @@ function compilePage(content, title, description, activeNav, lang = 'ko', depth 
     .replace('href="/logo/apple-touch-icon.png?v=1.0.1"', `href="${relPath}logo/apple-touch-icon.png?v=1.0.1"`)
     .replace('href="/site.webmanifest"', `href="${relPath}site.webmanifest"`)
     .replace(/{{title}}/g, title)
-    .replace(/{{description}}/g, description);
+    .replace(/{{description}}/g, description)
+    .replace(/{{ogImage}}/g, resolvedOgImage);
   
   // Parameterize Header navigation links
   const targetOppositeLang = (lang === 'ko') ? 'en' : 'ko';
@@ -654,7 +667,7 @@ const rootIndexContent = `<!DOCTYPE html>
 <body>
 </body>
 </html>`;
-fs.writeFileSync(path.join(__dirname, 'index.html'), rootIndexContent);
+fs.writeFileSync(path.join(ROOT, 'index.html'), rootIndexContent);
 console.log('Generated /index.html');
 
 let globalAllBlogPosts = [];
@@ -709,9 +722,9 @@ async function buildAll() {
   languages.forEach(lang => {
   const locale = localeDict[lang];
   const homeData = homeContentDict[lang];
-  const dirLang = path.join(__dirname, lang);
-  const dirBlog = path.join(__dirname, lang, 'blog');
-  const dirProjects = path.join(__dirname, lang, 'projects');
+  const dirLang = path.join(ROOT, lang);
+  const dirBlog = path.join(ROOT, lang, 'blog');
+  const dirProjects = path.join(ROOT, lang, 'projects');
 
   // Build Carousel markup for this language (fixed template literal rendering)
   const homeCarouselContent = `
@@ -956,7 +969,10 @@ async function buildAll() {
       </article>
     `;
 
-    fs.writeFileSync(path.join(postDir, 'index.html'), compilePage(postContent, `${langData.title} ${locale.titleSuffix}`, langData.description, 'blog', lang, 3, oppositeLangSwitchHref));
+    const postImgMatch = langData.content && langData.content.match(/<img[^>]+src=["']([^"']+)["']/i);
+    const postOgImage = post.image || (postImgMatch ? postImgMatch[1] : null);
+
+    fs.writeFileSync(path.join(postDir, 'index.html'), compilePage(postContent, `${langData.title} ${locale.titleSuffix}`, langData.description, 'blog', lang, 3, oppositeLangSwitchHref, postOgImage));
     console.log(`Generated /${lang}/blog/${post.slug}/index.html`);
   });
 
@@ -1230,7 +1246,8 @@ async function buildAll() {
       </article>
     `;
 
-    fs.writeFileSync(path.join(projDir, 'index.html'), compilePage(projectContent, `${projDetail.title} ${locale.titleSuffix}`, proj[lang].description, 'projects', lang, 3, oppositeLangSwitchHref));
+    const projOgImage = proj.image || null;
+    fs.writeFileSync(path.join(projDir, 'index.html'), compilePage(projectContent, `${projDetail.title} ${locale.titleSuffix}`, proj[lang].description, 'projects', lang, 3, oppositeLangSwitchHref, projOgImage));
     console.log(`Generated /${lang}/projects/${proj.slug}/index.html`);
   });
 });
@@ -1280,7 +1297,7 @@ function generateSitemap(allPosts) {
   });
 
   xml += `</urlset>\n`;
-  fs.writeFileSync(path.join(__dirname, 'sitemap.xml'), xml);
+  fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xml);
   console.log('Generated /sitemap.xml');
 }
 
@@ -1315,7 +1332,7 @@ function generateRss(allPosts) {
     xml += `</channel>\n`;
     xml += `</rss>\n`;
     
-    const feedDir = path.join(__dirname, lang, 'blog');
+    const feedDir = path.join(ROOT, lang, 'blog');
     if (!fs.existsSync(feedDir)) {
       fs.mkdirSync(feedDir, { recursive: true });
     }

@@ -16,7 +16,13 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Building a Static Portfolio Recommendation Engine with Vanilla JS and Gemini API  | Junseo Oh">
 <meta property="og:description" content="A developer retrospective on creating a zero-framework static website equipped with a Gemini API embedding recommendation engine.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Building a Static Portfolio Recommendation Engine with Vanilla JS and Gemini API  | Junseo Oh">
+<meta name="twitter:description" content="A developer retrospective on creating a zero-framework static website equipped with a Gemini API embedding recommendation engine.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
 <!-- Lucide Icons CDN -->
 <script src="https://unpkg.com/lucide@latest"></script>
 <!-- MathJax for rendering LaTeX equations -->
@@ -161,7 +167,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"blog-embedding-recommendation-system","category":"Architecture","title":"Off-line Static Embedding Similarity Calculation and Standalone Blog Recommendation","description":"Compiling sentence-transformer embedding matrices during build time to generate static similarity mapping for offline related posts navigation.","date":"2026-06-17","score":25},{"slug":"obsidian-second-brain-blog-automation","category":"Career","title":"Automating Semiconductor Study and Blog Publishing with Obsidian Second Brain","description":"Building an automated knowledge pipeline that transforms daily paper reading and engineering study notes into static blog posts.","date":"2026-08-15","score":13},{"slug":"zero-dependency-portfolio-zoom-engine","category":"Architecture","title":"Building a Zero-Dependency Zoom-Scaling Canvas Renderer from Scratch","description":"Implementing custom aspect-ratio scaling and transform-matrix properties using vanilla JavaScript without external web-flow engines.","date":"2026-05-24","score":13}];
+            const recommended = [{"slug":"blog-embedding-recommendation-system","category":"Architecture","title":"Off-line Static Embedding Similarity Calculation and Standalone Blog Recommendation","description":"Compiling sentence-transformer embedding matrices during build time to generate static similarity mapping for offline related posts navigation.","date":"2026-06-17","score":100},{"slug":"semiconductor-packaging-whitepaper","category":"Architecture","title":"Engineering a Resume into a System Architecture","description":"A system engineering whitepaper outlining the design intent and Zero-Dependency architecture of a Figma-style interactive web portfolio.","date":"2026-06-03","score":80},{"slug":"obsidian-second-brain-blog-automation","category":"Career","title":"Automating Semiconductor Study and Blog Publishing with Obsidian Second Brain","description":"Building an automated knowledge pipeline that transforms daily paper reading and engineering study notes into static blog posts.","date":"2026-08-15","score":72}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

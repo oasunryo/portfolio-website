@@ -16,7 +16,13 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="다크모드 적용 시 깜빡임(FOUC) 현상을 원천 방지하는 렌더링 최적화  | 오준서">
 <meta property="og:description" content="웹페이지 첫 로드 시 시스템 설정 다크모드 값이 DOM 파싱 전에 적용되지 않아 흰 화면이 잠깐 보였다 사라지는 레이아웃 깜빡임 제어 기법.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="다크모드 적용 시 깜빡임(FOUC) 현상을 원천 방지하는 렌더링 최적화  | 오준서">
+<meta name="twitter:description" content="웹페이지 첫 로드 시 시스템 설정 다크모드 값이 DOM 파싱 전에 적용되지 않아 흰 화면이 잠깐 보였다 사라지는 레이아웃 깜빡임 제어 기법.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
 <!-- Lucide Icons CDN -->
 <script src="https://unpkg.com/lucide@latest"></script>
 <!-- MathJax for rendering LaTeX equations -->
@@ -155,7 +161,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"intrinsic-sizing-css","category":"Architecture","title":"Eliminating Hardcoded Widths: Modern CSS Intrinsic Sizing Rules","description":"Using min-content, max-content, fit-content, and aspect-ratio to build fluid interfaces determined by the browser.","date":"2026-05-27","score":9},{"slug":"safari-viewport-overlay-optimization","category":"Architecture","title":"Optimizing Safari Viewport Overlays and iOS Safe-Area Headers","description":"Resolving bounce scroll seam gaps in Safari overlays using negative margins and dynamically computing top safe-area boundaries.","date":"2026-06-18","score":8},{"slug":"fcbga-aoi-computer-vision-ai-inspection","category":"Semiconductor","title":"Deep Learning and Computer Vision for Automated Optical Inspection in FC-BGA","description":"Deploying CNN anomaly detection models to replace rule-based AOI systems for inspecting sub-5um line/space substrate defects.","date":"2026-09-22","score":6}];
+            const recommended = [{"slug":"layout-stability-scrollbar","category":"Architecture","title":"Preventing Cumulative Layout Shifts via scrollbar-gutter: stable","description":"Reserving dedicated scrollbar tracks in modern CSS to stop annoying page jumps when dynamic content triggers overflow.","date":"2026-05-24","score":81},{"slug":"native-dialog-popover","category":"Architecture","title":"Escaping z-index Hell with Native HTML Dialog and Popovers","description":"Leveraging top-layer rendering primitives to float overlay elements cleanly, bypassing complex nesting and parent overflow clips.","date":"2026-05-25","score":73},{"slug":"zero-dependency-portfolio-zoom-engine","category":"Architecture","title":"Building a Zero-Dependency Zoom-Scaling Canvas Renderer from Scratch","description":"Implementing custom aspect-ratio scaling and transform-matrix properties using vanilla JavaScript without external web-flow engines.","date":"2026-05-24","score":66}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {
