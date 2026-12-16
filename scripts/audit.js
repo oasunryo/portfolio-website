@@ -105,7 +105,30 @@ if (sitemap.includes('/biz/')) {
   errors.push('[SITEMAP_LEAK] sitemap.xml contains /biz/');
 }
 
-console.log(`Audited ${files.length} HTML files.`);
+// 7. Secret & API Key Leak Gate across all HTML and data JSON files
+const secretRe = /\b(AIzaSy[0-9A-Za-z_-]{33}|ghp_[0-9A-Za-z]{36}|sk-[0-9A-Za-z]{32,})\b/;
+for (const hf of files) {
+  const txt = fs.readFileSync(hf, 'utf8');
+  if (secretRe.test(txt)) {
+    errors.push(`[SECRET_LEAK] ${path.relative(ROOT, hf)}`);
+  }
+}
+
+// 8. Worklog NDA Structure & Factual Schema Gate
+const worklogPath = path.join(ROOT, 'data', 'worklog.json');
+if (fs.existsSync(worklogPath)) {
+  const wl = JSON.parse(fs.readFileSync(worklogPath, 'utf8'));
+  if (!wl.meta || !wl.meta.ndaNotice || !wl.meta.ndaNotice.ko || !wl.meta.ndaNotice.en) {
+    errors.push('[NDA_BANNER_MISSING] data/worklog.json missing ndaNotice');
+  }
+  for (const log of (wl.logs || [])) {
+    if (!log.ko || !log.en || !log.date || !log.tag) {
+      errors.push(`[WORKLOG_SCHEMA] Incomplete log entry on ${log.date || 'unknown'}`);
+    }
+  }
+}
+
+console.log(`Audited ${files.length} HTML files + NDA/Secret gates.`);
 if (errors.length > 0) {
   console.error(`FAILED with ${errors.length} errors:\n` + errors.slice(0, 30).join('\n'));
   process.exit(1);
