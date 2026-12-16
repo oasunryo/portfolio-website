@@ -1,0 +1,221 @@
+{
+  "meta": {
+    "lastUpdated": "2026-12-16",
+    "company": "Amkor Technology Korea",
+    "team": {
+      "ko": "기술부문 기술1팀",
+      "en": "Engineering Division, Tech Team 1"
+    },
+    "ndaNotice": {
+      "ko": "보안 준수 안내: 본 페이지의 모든 실무 기록은 사내 보안 및 NDA 규정을 준수하여 고객사명, 디바이스 코드, 내부 레시피 수치를 완전히 비식별화하고 공학적 원리와 개인의 업무 체계·성찰 중심으로 정리했습니다.",
+      "en": "NDA Compliance Notice: All field records on this page are fully de-identified in compliance with corporate NDA policies. Client names, device codes, and proprietary recipe parameters are omitted; content focuses strictly on engineering methodology, workflows, and personal reflections."
+    }
+  },
+  "roleProgression": [
+    {
+      "stage": "Phase 01",
+      "period": "26.07 – 26.10",
+      "active": false,
+      "ko": {
+        "role": "DP Process Engineer",
+        "scope": "WBG · WM · UV Laser Grooving · Blade Sawing · Pick & Place",
+        "summary": "단위 설비 파라미터 최적화, 계측 데이터 기반 DOE 수행 및 반복 이슈 OCAP 문서화"
+      },
+      "en": {
+        "role": "DP Process Engineer",
+        "scope": "WBG · WM · UV Laser Grooving · Blade Sawing · Pick & Place",
+        "summary": "Unit-process parameter optimization, metrology-driven DOE execution, and OCAP standardization"
+      }
+    },
+    {
+      "stage": "Phase 02",
+      "period": "26.10 – 26.11",
+      "active": false,
+      "ko": {
+        "role": "Customer Engineer Supporter",
+        "scope": "시니어 리드 엔지니어 서포트 · Action Item 추적",
+        "summary": "고객 요청 사항 정리, 공정 엔지니어 협업 지원 및 불량 재현 테스트 현황 관리"
+      },
+      "en": {
+        "role": "Customer Engineer Supporter",
+        "scope": "Senior Lead Support · Action Item Tracking",
+        "summary": "Structured customer requests, supported process team syncs, and tracked failure reproduction tests"
+      }
+    },
+    {
+      "stage": "Phase 03",
+      "period": "26.11 – Present",
+      "active": true,
+      "ko": {
+        "role": "Customer DRI Engineer",
+        "scope": "글로벌 고객사 디바이스 NPI → MP 전환 리딩",
+        "summary": "고객사 기술 창구, Action Item 분배·추적, 관찰·가설 분리 보고 및 품질·수율 책임"
+      },
+      "en": {
+        "role": "Customer DRI Engineer",
+        "scope": "Global Client Device NPI → MP Ownership",
+        "summary": "Direct technical point of contact, Action Item orchestration, fact-vs-hypothesis reporting, and yield ownership"
+      }
+    }
+  ],
+  "workflows": {
+    "dpProcess": {
+      "ko": {
+        "title": "Die Preparation (DP) 단위 공정 흐름도",
+        "subtitle": "박막 웨이퍼 가공부터 다이 픽업까지 수율 병목이 연결되는 5단계 흐름"
+      },
+      "en": {
+        "title": "Die Preparation (DP) Unit Process Flow",
+        "subtitle": "5-stage mechanical and laser sequence governing thin-wafer singulation yield"
+      },
+      "steps": [
+        { "code": "01", "name": "WBG", "ko": "Backgrinding · TTV 및 Warpage 제어", "en": "Backgrinding · TTV & Warpage control" },
+        { "code": "02", "name": "WM", "ko": "Wafer Mounting · 테이프 장력·기포 방지", "en": "Wafer Mounting · Tape tension & void control" },
+        { "code": "03", "name": "LG", "ko": "UV Laser Grooving · 상부 층 비접촉 가공", "en": "UV Laser Grooving · Top-layer ablation" },
+        { "code": "04", "name": "SAW", "ko": "Blade Sawing · Z1/Z2 Step Cut 공차 분리", "en": "Blade Sawing · Z1/Z2 Step Cut margin" },
+        { "code": "05", "name": "PNP", "ko": "Pick & Place · UV Curing 및 픽업 동기화", "en": "Pick & Place · UV curing & ejector sync" }
+      ]
+    },
+    "customerDri": {
+      "ko": {
+        "title": "Customer DRI 이슈 대응 및 Buy-off 루프",
+        "subtitle": "고객 요구사항을 현장 검증 데이터로 번역해 최종 승인을 이끄는 5단계 프로세스"
+      },
+      "en": {
+        "title": "Customer DRI Issue Resolution & Buy-off Loop",
+        "subtitle": "5-step loop translating client requirements into verified fab data and final approval"
+      },
+      "steps": [
+        { "code": "01", "name": "Intake", "ko": "고객 요청 접수 · 품질/납기 우선순위 정의", "en": "Client Intake · Scope & priority framing" },
+        { "code": "02", "name": "Split", "ko": "Action Item 분해 · 담당 공정 엔지니어 할당", "en": "Action Split · Assign unit-process owners" },
+        { "code": "03", "name": "Verify", "ko": "AOI/SEM 계측 및 재현 테스트 · DOE 수행", "en": "Fab Verify · AOI/SEM metrology & DOE" },
+        { "code": "04", "name": "Report", "ko": "관찰 팩트 vs 추정 가설 분리 보고서 작성", "en": "Structured Report · Facts vs. hypotheses" },
+        { "code": "05", "name": "Buy-off", "ko": "고객 기술 합의 및 OCAP 표준화 종결", "en": "Client Buy-off · Approval & OCAP lock-in" }
+      ]
+    }
+  },
+  "capabilityMatrix": [
+    {
+      "tracks": ["semi", "biz"],
+      "ko": {
+        "area": "공정 문제 해결 & DOE",
+        "practice": "직관적 가설에 의존하지 않고 AOI 검사 이력과 계측 데이터를 역추적해 진짜 병목 분리, 공차 분리 DOE로 조건 최적화",
+        "output": "단위 공정 재발 0건 조건 도출 및 양산 라인 적용"
+      },
+      "en": {
+        "area": "Process Troubleshooting & DOE",
+        "practice": "Isolated true bottlenecks via AOI traceability and metrology logs instead of intuition, validating tolerance-separated DOE splits",
+        "output": "Zero-recurrence process window qualified into mass production"
+      }
+    },
+    {
+      "tracks": ["semi", "biz"],
+      "ko": {
+        "area": "관찰 vs 가설 분리 보고",
+        "practice": "계측 장비·로그 기반의 검증된 팩트와 추정 원인을 보고서에서 명확히 분리해 고객·유관 부서의 의사결정 혼선 제거",
+        "output": "글로벌 고객사 기술 미팅 커뮤니케이션 신뢰도 확보"
+      },
+      "en": {
+        "area": "Fact vs. Hypothesis Reporting",
+        "practice": "Separated measured metrology observations from suspected root causes to eliminate ambiguity during technical escalations",
+        "output": "Faster alignment across global client and fab stakeholders"
+      }
+    },
+    {
+      "tracks": ["semi", "biz"],
+      "ko": {
+        "area": "글로벌 고객 감사 영어 브리핑",
+        "practice": "해외 고객사 클린룸 현장 감사에서 공정 흐름, 계측 기준 및 품질 관리 포인트를 영어로 직접 설명하고 질의응답 대응",
+        "output": "실무 신뢰를 바탕으로 조기 Customer DRI 역할 배정"
+      },
+      "en": {
+        "area": "Global Cleanroom Audit Briefing",
+        "practice": "Delivered on-site English technical walkthroughs and Q&A during overseas client audits inside the cleanroom",
+        "output": "Earned early trust and transition to Customer DRI ownership"
+      }
+    },
+    {
+      "tracks": ["semi", "biz"],
+      "ko": {
+        "area": "현장 표준화 & OCAP 문서화",
+        "practice": "반복 발생하는 장비 알람, 작업 기준 및 이상 조치 절차를 개인 노하우로 남기지 않고 팀 공용 작업 지침서와 OCAP으로 정리",
+        "output": "팀 대응 속도 일관화 및 인수인계 비용 절감"
+      },
+      "en": {
+        "area": "Standardization & OCAP Documentation",
+        "practice": "Converted recurring equipment alarms and troubleshooting steps into standardized work instructions and OCAPs",
+        "output": "Consistent team response and reduced onboarding friction"
+      }
+    }
+  ],
+  "logs": [
+    {
+      "date": "2026-12-10",
+      "tag": "Customer DRI",
+      "tracks": ["semi", "biz"],
+      "ko": {
+        "title": "NPI에서 MP 전환 구간, 기술 이슈를 의사결정 언어로 번역하기",
+        "context": "양산 전환을 앞둔 디바이스에서 고객사 품질 확인 요청과 내부 공정 스케줄이 동시에 몰리는 상황.",
+        "action": "요청 항목을 단위 공정별 Action Item으로 쪼개 담당자와 기한을 매핑하고, 보고 시 계측 팩트와 검증 예정 가설을 분리해 공유함.",
+        "reflection": "엔지니어의 가치는 복잡한 숫자를 나열하는 데 있지 않고, 상대방이 다음 결정을 내릴 수 있게 리스크와 대안을 구조화하는 데 있음을 체감함."
+      },
+      "en": {
+        "title": "Translating Technical Risk into Decision-Ready Language During NPI-to-MP Ramp",
+        "context": "Concurrent client qualification queries and internal fab scheduling constraints during mass-production ramp-up.",
+        "action": "Broke down requests into unit-process Action Items with clear owners and structured updates separating verified metrology from open hypotheses.",
+        "reflection": "Learned that engineering impact comes not from dumping raw numbers, but from framing risk and options so stakeholders can decide quickly."
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "tag": "Audit & Communication",
+      "tracks": ["semi", "biz"],
+      "ko": {
+        "title": "해외 고객 감사 클린룸 영어 브리핑에서 배운 현장 소통 기준",
+        "context": "글로벌 고객사 엔지니어들의 클린룸 현장 감사에서 담당 공정 흐름과 품질 관리 체계를 직접 설명해야 했던 상황.",
+        "action": "단순 암기식 발표 대신 설비·계측 포인트별 예상 질문을 먼저 정리하고, 현장에서 관찰되는 데이터 기준으로 간결하게 영어 브리핑을 진행함.",
+        "reflection": "현장 공정을 손으로 직접 만져본 이해도가 있을 때 비로소 고객 앞에서도 막히지 않는 기술 설명이 나온다는 확신을 얻음."
+      },
+      "en": {
+        "title": "Lessons from Delivering an English Cleanroom Technical Briefing for a Global Audit",
+        "context": "Represented the process line in front of visiting overseas client engineers during a cleanroom quality audit.",
+        "action": "Prepared anticipated metrology and control-plan Q&As in advance and walked clients through live checkpoints in clear, direct English.",
+        "reflection": "Hands-on fab understanding is the strongest foundation for confident customer-facing technical communication."
+      }
+    },
+    {
+      "date": "2026-10-22",
+      "tag": "Process DOE",
+      "tracks": ["semi"],
+      "ko": {
+        "title": "Dual Dicer Step Cutting Z1/Z2 공차 구간 분리 DOE와 표준화",
+        "context": "다이싱 후 측벽 치핑 이슈 발생 시 초기에는 픽업 단계 충격으로 추정되었으나 근본 원인이 명확하지 않았던 상황.",
+        "action": "AOI 검사 이력을 역추적해 절단 단계 결함을 분리하고, Z1 절삭 깊이 하향 및 Z1-Z2 블레이드 폭 마진 확보 DOE를 수행해 양산 기준과 OCAP에 반영함.",
+        "reflection": "표면적 증상에 기반한 직관적 추측을 경계하고, 항상 전후 공정 계측 데이터로 발생 시점부터 좁혀가는 습관이 수율 엔지니어의 기본임을 배움."
+      },
+      "en": {
+        "title": "Tolerance-Separated Step Cutting DOE and OCAP Standardization",
+        "context": "Sidewall chipping after singulation was initially attributed to downstream pick-up impact without clear confirmation.",
+        "action": "Traced AOI logs to isolate dicing-stage onset, executed a DOE lowering Z1 depth while widening Z1-Z2 blade margin, and locked parameters into OCAP.",
+        "reflection": "Reinforced the habit of never trusting surface-level assumptions—always narrow down defect onset with upstream/downstream metrology first."
+      }
+    },
+    {
+      "date": "2026-09-15",
+      "tag": "Standardization",
+      "tracks": ["semi", "biz"],
+      "ko": {
+        "title": "반복되는 장비 이슈와 작업 기준을 팀 공용 문서로 남기기",
+        "context": "신규 입사 초기 DP 5개 단위 공정을 익히며 반복 확인이 필요한 장비 설정과 이상 조치 절차가 구두로 전파되던 상황.",
+        "action": "현장에서 직접 겪은 트러블슈팅 절차와 체크포인트를 단계별 작업 가이드 및 OCAP 형태로 정리해 팀 내에서 재사용 가능하게 문서화함.",
+        "reflection": "한 번 해결한 문제를 문서와 시스템으로 남겨야 개인의 학습이 팀의 자산으로 전환된다는 기준을 세움."
+      },
+      "en": {
+        "title": "Turning Recurring Floor Troubleshooting into Team-Wide Work Guides",
+        "context": "During onboarding across 5 DP unit processes, key setup checks and alarm responses were largely passed down verbally.",
+        "action": "Documented recurring equipment checks and response steps into structured work instructions and OCAP references for the team.",
+        "reflection": "Solving a problem once is learning; turning the fix into a repeatable standard is what creates lasting team value."
+      }
+    }
+  ]
+}

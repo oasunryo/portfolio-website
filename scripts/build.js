@@ -36,6 +36,7 @@ fs.readdirSync(path.join(ROOT, 'data', 'projects'))
     if (data.ko) projectProseData.ko[id] = data.ko;
     if (data.en) projectProseData.en[id] = data.en;
   });
+const worklogData = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'worklog.json'), 'utf8'));
 const { computeRecommendations } = require('../src/embeddingHelper');
 
 // Ensure output directories exist for both Korean (ko) and English (en)
@@ -388,8 +389,11 @@ const projectsMeta = [
 const localeDict = {
   ko: {
     navHomeLabel: "홈",
+    navWorkLabel: "실무 기록",
     navBlogLabel: "블로그",
     navProjectsLabel: "프로젝트",
+    workTitle: "실무 기록",
+    workDesc: "Amkor Technology Korea에서의 DP 공정 및 Customer DRI 실무 흐름, 역량 매트릭스 및 NDA 준수 현장 기록입니다.",
     langSwitchLabel: "EN",
     titleSuffix: " | 오준서",
     backToHome: "← 홈으로 돌아가기",
@@ -431,8 +435,11 @@ const localeDict = {
   },
   en: {
     navHomeLabel: "Home",
+    navWorkLabel: "Work",
     navBlogLabel: "Blog",
     navProjectsLabel: "Projects",
+    workTitle: "Work Log",
+    workDesc: "De-identified field engineering workflows, capability matrix, and daily reflections from Amkor Technology Korea.",
     langSwitchLabel: "KO",
     titleSuffix: " | Junseo Oh",
     backToHome: "← Back to Home",
@@ -744,6 +751,8 @@ function compilePage(content, title, description, activeNav, lang = 'ko', depth 
     switchTargetUrl = overrideLangSwitchHref;
   } else if (activeNav === 'home') {
     switchTargetUrl = `${relPath}${trackPrefix}${targetOppositeLang}/index.html`;
+  } else if (activeNav === 'work') {
+    switchTargetUrl = `${relPath}${trackPrefix}${targetOppositeLang}/work/index.html`;
   } else if (activeNav === 'blog') {
     switchTargetUrl = `${relPath}${trackPrefix}${targetOppositeLang}/blog/index.html`;
   } else if (activeNav === 'projects') {
@@ -753,6 +762,8 @@ function compilePage(content, title, description, activeNav, lang = 'ko', depth 
   let header = headerTpl
     .replace('{{navHomeHref}}', `${relPath}${trackPrefix}${lang}/index.html`)
     .replace('{{navHomeLabel}}', locale.navHomeLabel)
+    .replace('{{navWorkHref}}', `${relPath}${trackPrefix}${lang}/work/index.html`)
+    .replace('{{navWorkLabel}}', locale.navWorkLabel)
     .replace('{{navBlogHref}}', `${relPath}${trackPrefix}${lang}/blog/index.html`)
     .replace('{{navBlogLabel}}', locale.navBlogLabel)
     .replace('{{navProjectsHref}}', `${relPath}${trackPrefix}${lang}/projects/index.html`)
@@ -778,9 +789,11 @@ function compilePage(content, title, description, activeNav, lang = 'ko', depth 
   // Resolve root paths in contents dynamically
   let resolvedContent = content
     .replace(/href="\/ko\/"/g, `href="${relPath}${trackPrefix}ko/index.html"`)
+    .replace(/href="\/ko\/work\/"/g, `href="${relPath}${trackPrefix}ko/work/index.html"`)
     .replace(/href="\/ko\/blog\/"/g, `href="${relPath}${trackPrefix}ko/blog/index.html"`)
     .replace(/href="\/ko\/projects\/"/g, `href="${relPath}${trackPrefix}ko/projects/index.html"`)
     .replace(/href="\/en\/"/g, `href="${relPath}${trackPrefix}en/index.html"`)
+    .replace(/href="\/en\/work\/"/g, `href="${relPath}${trackPrefix}en/work/index.html"`)
     .replace(/href="\/en\/blog\/"/g, `href="${relPath}${trackPrefix}en/blog/index.html"`)
     .replace(/href="\/en\/projects\/"/g, `href="${relPath}${trackPrefix}en/projects/index.html"`);
 
@@ -989,10 +1002,11 @@ async function buildAll() {
     : localeDict[lang];
   const homeData = homeContentByTrack[track.id][lang];
   const dirLang = path.join(track.dirRoot, lang);
+  const dirWork = path.join(track.dirRoot, lang, 'work');
   const dirBlog = path.join(track.dirRoot, lang, 'blog');
   const dirProjects = path.join(track.dirRoot, lang, 'projects');
 
-  [dirLang, dirBlog, dirProjects].forEach(dir => {
+  [dirLang, dirWork, dirBlog, dirProjects].forEach(dir => {
     if (!fs.existsSync(dir)) {
       fs.mkdirSync(dir, { recursive: true });
     }
@@ -1098,6 +1112,144 @@ async function buildAll() {
 
   fs.writeFileSync(path.join(dirLang, 'index.html'), compilePage(homeContent, locale.homeTitle, locale.homeDesc, 'home', lang, 1 + depthOffset, null, null, trackPrefix, false));
   console.log(`Generated /${trackPrefix}${lang}/index.html`);
+
+  // 2.5. Work Log Page (/{trackPrefix}{lang}/work/index.html)
+  const roleCardsHtml = worklogData.roleProgression.map(r => {
+    const t = r[lang];
+    return `
+      <div class="role-flow-card ${r.active ? 'active' : ''}">
+        <div class="role-flow-top">
+          <span class="role-stage-pill">${r.stage}</span>
+          <span class="role-period-text">${r.period}</span>
+        </div>
+        <div class="role-flow-title">${t.role}</div>
+        <div class="role-flow-scope">${t.scope}</div>
+        <p class="role-flow-summary">${t.summary}</p>
+      </div>
+    `;
+  }).join('\n');
+
+  const orderedWorkflowKeys = track.id === 'biz'
+    ? ['customerDri', 'dpProcess']
+    : ['dpProcess', 'customerDri'];
+
+  const workflowsHtml = orderedWorkflowKeys.map(key => {
+    const wf = worklogData.workflows[key];
+    const t = wf[lang];
+    const nodesHtml = wf.steps.map(s => `
+      <div class="workflow-node">
+        <span class="workflow-node-code">${s.code}</span>
+        <span class="workflow-node-name">${s.name}</span>
+        <span class="workflow-node-desc">${s[lang]}</span>
+      </div>
+    `).join('\n');
+    return `
+      <div class="workflow-box">
+        <div class="workflow-box-title">${t.title}</div>
+        <div class="workflow-box-sub">${t.subtitle}</div>
+        <div class="workflow-nodes">${nodesHtml}</div>
+      </div>
+    `;
+  }).join('\n');
+
+  const capRowsHtml = worklogData.capabilityMatrix
+    .filter(c => !c.tracks || c.tracks.includes(track.id))
+    .map(c => {
+      const t = c[lang];
+      return `
+        <tr>
+          <td>${t.area}</td>
+          <td>${t.practice}</td>
+          <td>${t.output}</td>
+        </tr>
+      `;
+    }).join('\n');
+
+  const logCardsHtml = worklogData.logs
+    .filter(l => !l.tracks || l.tracks.includes(track.id))
+    .map(l => {
+      const t = l[lang];
+      return `
+        <article class="worklog-card">
+          <div class="worklog-card-meta">
+            <span class="worklog-tag">${l.tag}</span>
+            <time class="worklog-date">${l.date}</time>
+          </div>
+          <h3 class="worklog-card-title">${t.title}</h3>
+          <div class="worklog-grid">
+            <div class="worklog-row"><strong>${lang === 'ko' ? '상황' : 'Context'}</strong>${t.context}</div>
+            <div class="worklog-row"><strong>${lang === 'ko' ? '실행' : 'Action'}</strong>${t.action}</div>
+            <div class="worklog-row"><strong>${lang === 'ko' ? '회고' : 'Reflection'}</strong>${t.reflection}</div>
+          </div>
+        </article>
+      `;
+    }).join('\n');
+
+  const workContent = `
+  <div class="py-8">
+    <a href="../index.html" class="blog-back-link">
+      ${locale.backToHome}
+    </a>
+    <header style="margin-bottom: 1.75rem;">
+      <h1 style="font-family: var(--font-sans); font-size: 2.2rem; font-weight: 600; margin-bottom: 0.4rem;">${locale.workTitle}</h1>
+      <p style="font-size: 1.05rem; color: var(--text-secondary);">${worklogData.meta.company} · ${worklogData.meta.team[lang]} (Updated ${worklogData.meta.lastUpdated})</p>
+    </header>
+
+    <div class="nda-banner">${worklogData.meta.ndaNotice[lang]}</div>
+
+    <section class="work-section">
+      <div class="work-section-header">
+        <h2 class="work-section-title">${lang === 'ko' ? '1. 역할 확장 흐름 (Role Progression)' : '1. Role Progression'}</h2>
+        <p class="work-section-subtitle">${lang === 'ko' ? '단위 공정 엔지니어에서 고객 대응 Customer DRI로 확장된 실무 타임라인' : 'Progression from unit-process engineering to Customer DRI ownership'}</p>
+      </div>
+      <div class="role-flow-grid">
+        ${roleCardsHtml}
+      </div>
+    </section>
+
+    <section class="work-section">
+      <div class="work-section-header">
+        <h2 class="work-section-title">${lang === 'ko' ? '2. 핵심 업무 흐름도 (Field Workflows)' : '2. Core Field Workflows'}</h2>
+        <p class="work-section-subtitle">${lang === 'ko' ? '현장에서 매일 다루는 공정 시퀀스와 고객 이슈 해결 프로세스' : 'Daily process sequence and customer issue resolution loop'}</p>
+      </div>
+      ${workflowsHtml}
+    </section>
+
+    <section class="work-section">
+      <div class="work-section-header">
+        <h2 class="work-section-title">${lang === 'ko' ? '3. 실무 역량 매트릭스 (Capability Matrix)' : '3. Capability & Evidence Matrix'}</h2>
+        <p class="work-section-subtitle">${lang === 'ko' ? '현장 실행 방식과 검증된 산출물 기준 정리' : 'Structured mapping of field practices and verified outcomes'}</p>
+      </div>
+      <div class="work-table-wrap">
+        <table class="work-table">
+          <thead>
+            <tr>
+              <th>${lang === 'ko' ? '핵심 역량' : 'Capability'}</th>
+              <th>${lang === 'ko' ? '현장 실행 방식' : 'Field Execution'}</th>
+              <th>${lang === 'ko' ? '검증된 결과' : 'Outcome'}</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${capRowsHtml}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="work-section">
+      <div class="work-section-header">
+        <h2 class="work-section-title">${lang === 'ko' ? '4. 현장 기록 및 회고 (Field Notes)' : '4. Field Notes & Reflections'}</h2>
+        <p class="work-section-subtitle">${lang === 'ko' ? 'data/worklog.json에 지속적으로 누적되는 NDA 비식별화 실무 로그' : 'Ongoing NDA-safe field logs continuously maintained in data/worklog.json'}</p>
+      </div>
+      <div class="worklog-list">
+        ${logCardsHtml}
+      </div>
+    </section>
+  </div>
+  `;
+
+  fs.writeFileSync(path.join(dirWork, 'index.html'), compilePage(workContent, `${locale.workTitle} ${locale.titleSuffix}`, locale.workDesc, 'work', lang, 2 + depthOffset, null, null, trackPrefix, false));
+  console.log(`Generated /${trackPrefix}${lang}/work/index.html`);
 
 
   // 3. Blog List & Individual Blog Articles
@@ -1540,9 +1692,11 @@ function generateSitemap(allPosts) {
   const staticPaths = [
     '',
     '/ko/index.html',
+    '/ko/work/index.html',
     '/ko/blog/index.html',
     '/ko/projects/index.html',
     '/en/index.html',
+    '/en/work/index.html',
     '/en/blog/index.html',
     '/en/projects/index.html'
   ];

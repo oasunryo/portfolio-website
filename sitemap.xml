@@ -11,6 +11,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://junseo.site/ko/work/index.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://junseo.site/ko/blog/index.html</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -22,6 +27,11 @@
   </url>
   <url>
     <loc>https://junseo.site/en/index.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://junseo.site/en/work/index.html</loc>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>

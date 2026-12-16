@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="../../../logo/favicon.svg?v=1.0.1">
+<link rel="alternate icon" type="image/png" href="../../../logo/favicon-32x32.png?v=1.0.1">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../logo/apple-touch-icon.png?v=1.0.1">
+<link rel="manifest" href="../../../site.webmanifest">
+<meta name="theme-color" content="#c2410c">
+<title>실무 기록  | 오준서</title>
+<meta name="description" content="Amkor Technology Korea에서의 DP 공정 및 Customer DRI 실무 흐름, 역량 매트릭스 및 NDA 준수 현장 기록입니다.">
+<link rel="stylesheet" href="../../../index.css">
+
+<!-- Open Graph / Facebook / LinkedIn -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="실무 기록  | 오준서">
+<meta property="og:description" content="Amkor Technology Korea에서의 DP 공정 및 Customer DRI 실무 흐름, 역량 매트릭스 및 NDA 준수 현장 기록입니다.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="실무 기록  | 오준서">
+<meta name="twitter:description" content="Amkor Technology Korea에서의 DP 공정 및 Customer DRI 실무 흐름, 역량 매트릭스 및 NDA 준수 현장 기록입니다.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+<!-- Lucide Icons CDN -->
+<script src="https://unpkg.com/lucide@latest"></script>
+<!-- MathJax for rendering LaTeX equations -->
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      processEscapes: true
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    }
+  };
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" id="MathJax-script" async></script>
+<!-- Theme toggle flash prevention script -->
+<script>
+  (function() {
+    var saved = localStorage.getItem("theme");
+    var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    if (saved === "dark" || (!saved && prefersDark)) {
+      document.documentElement.classList.add("dark");
+    } else {
+      document.documentElement.classList.remove("dark");
+    }
+  })();
+</script>
+
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0">
+  <filter id="noise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"></feTurbulence>
+    <feColorMatrix type="matrix" values="1 0 0 0 0
+                                      0 1 0 0 0
+                                      0 0 1 0 0
+                                      0 0 0 0.05 0"></feColorMatrix>
+    <feBlend in="SourceGraphic" mode="overlay"></feBlend>
+  </filter>
+</svg>
+
+  <header class="sticky-nav">
+  <div class="w-full max-w-2xl mx-auto px-6 nav-container">
+    <nav class="flex items-center gap-6">
+      <a href="../../../biz/ko/index.html" class="nav-link" id="nav-home">홈</a>
+      <a href="../../../biz/ko/work/index.html" class="nav-link" id="nav-work">실무 기록</a>
+      <a href="../../../biz/ko/blog/index.html" class="nav-link" id="nav-blog">블로그</a>
+      <a href="../../../biz/ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
+        <!-- Sun Icon (visible in light mode) -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../biz/en/work/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
+    </div>
+  </div>
+</header>
+
+  <main class="w-full max-w-2xl mx-auto px-6 pt-24 pb-12 flex-grow">
+    
+  <div class="py-8">
+    <a href="../index.html" class="blog-back-link">
+      ← 홈으로 돌아가기
+    </a>
+    <header style="margin-bottom: 1.75rem;">
+      <h1 style="font-family: var(--font-sans); font-size: 2.2rem; font-weight: 600; margin-bottom: 0.4rem;">실무 기록</h1>
+      <p style="font-size: 1.05rem; color: var(--text-secondary);">Amkor Technology Korea · 기술부문 기술1팀 (Updated 2026-12-16)</p>
+    </header>
+
+    <div class="nda-banner">보안 준수 안내: 본 페이지의 모든 실무 기록은 사내 보안 및 NDA 규정을 준수하여 고객사명, 디바이스 코드, 내부 레시피 수치를 완전히 비식별화하고 공학적 원리와 개인의 업무 체계·성찰 중심으로 정리했습니다.</div>
+
+    <section class="work-section">
+      <div class="work-section-header">
+        <h2 class="work-section-title">1. 역할 확장 흐름 (Role Progression)</h2>
+        <p class="work-section-subtitle">단위 공정 엔지니어에서 고객 대응 Customer DRI로 확장된 실무 타임라인</p>
+      </div>
+      <div class="role-flow-grid">
+        
+      <div class="role-flow-card ">
+        <div class="role-flow-top">
+          <span class="role-stage-pill">Phase 01</span>
+          <span class="role-period-text">26.07 – 26.10</span>
+        </div>
+        <div class="role-flow-title">DP Process Engineer</div>
+        <div class="role-flow-scope">WBG · WM · UV Laser Grooving · Blade Sawing · Pick & Place</div>
+        <p class="role-flow-summary">단위 설비 파라미터 최적화, 계측 데이터 기반 DOE 수행 및 반복 이슈 OCAP 문서화</p>
+      </div>
+    
+
+      <div class="role-flow-card ">
+        <div class="role-flow-top">
+          <span class="role-stage-pill">Phase 02</span>
+          <span class="role-period-text">26.10 – 26.11</span>
+        </div>
+        <div class="role-flow-title">Customer Engineer Supporter</div>
+        <div class="role-flow-scope">시니어 리드 엔지니어 서포트 · Action Item 추적</div>
+        <p class="role-flow-summary">고객 요청 사항 정리, 공정 엔지니어 협업 지원 및 불량 재현 테스트 현황 관리</p>
+      </div>
+    
+
+      <div class="role-flow-card active">
+        <div class="role-flow-top">
+          <span class="role-stage-pill">Phase 03</span>
+          <span class="role-period-text">26.11 – Present</span>
+        </div>
+        <div class="role-flow-title">Customer DRI Engineer</div>
+        <div class="role-flow-scope">글로벌 고객사 디바이스 NPI → MP 전환 리딩</div>
+        <p class="role-flow-summary">고객사 기술 창구, Action Item 분배·추적, 관찰·가설 분리 보고 및 품질·수율 책임</p>
+      </div>
+    
+      </div>
+    </section>
+
+    <section class="work-section">
+      <div class="work-section-header">
+        <h2 class="work-section-title">2. 핵심 업무 흐름도 (Field Workflows)</h2>
+        <p class="work-section-subtitle">현장에서 매일 다루는 공정 시퀀스와 고객 이슈 해결 프로세스</p>
+      </div>
+      
+      <div class="workflow-box">
+        <div class="workflow-box-title">Customer DRI 이슈 대응 및 Buy-off 루프</div>
+        <div class="workflow-box-sub">고객 요구사항을 현장 검증 데이터로 번역해 최종 승인을 이끄는 5단계 프로세스</div>
+        <div class="workflow-nodes">
+      <div class="workflow-node">
+        <span class="workflow-node-code">01</span>
+        <span class="workflow-node-name">Intake</span>
+        <span class="workflow-node-desc">고객 요청 접수 · 품질/납기 우선순위 정의</span>
+      </div>
+    
+
+      <div class="workflow-node">
+        <span class="workflow-node-code">02</span>
+        <span class="workflow-node-name">Split</span>
+        <span class="workflow-node-desc">Action Item 분해 · 담당 공정 엔지니어 할당</span>
+      </div>
+    
+
+      <div class="workflow-node">
+        <span class="workflow-node-code">03</span>
+        <span class="workflow-node-name">Verify</span>
+        <span class="workflow-node-desc">AOI/SEM 계측 및 재현 테스트 · DOE 수행</span>
+      </div>
+    
+
+      <div class="workflow-node">
+        <span class="workflow-node-code">04</span>
+        <span class="workflow-node-name">Report</span>
+        <span class="workflow-node-desc">관찰 팩트 vs 추정 가설 분리 보고서 작성</span>
+      </div>
+    
+
+      <div class="workflow-node">
+        <span class="workflow-node-code">05</span>
+        <span class="workflow-node-name">Buy-off</span>
+        <span class="workflow-node-desc">고객 기술 합의 및 OCAP 표준화 종결</span>
+      </div>
+    </div>
+      </div>
+    
+
+      <div class="workflow-box">
+        <div class="workflow-box-title">Die Preparation (DP) 단위 공정 흐름도</div>
+        <div class="workflow-box-sub">박막 웨이퍼 가공부터 다이 픽업까지 수율 병목이 연결되는 5단계 흐름</div>
+        <div class="workflow-nodes">
+      <div class="workflow-node">
+        <span class="workflow-node-code">01</span>
+        <span class="workflow-node-name">WBG</span>
+        <span class="workflow-node-desc">Backgrinding · TTV 및 Warpage 제어</span>
+      </div>
+    
+
+      <div class="workflow-node">
+        <span class="workflow-node-code">02</span>
+        <span class="workflow-node-name">WM</span>
+        <span class="workflow-node-desc">Wafer Mounting · 테이프 장력·기포 방지</span>
+      </div>
+    
+
+      <div class="workflow-node">
+        <span class="workflow-node-code">03</span>
+        <span class="workflow-node-name">LG</span>
+        <span class="workflow-node-desc">UV Laser Grooving · 상부 층 비접촉 가공</span>
+      </div>
+    
+
+      <div class="workflow-node">
+        <span class="workflow-node-code">04</span>
+        <span class="workflow-node-name">SAW</span>
+        <span class="workflow-node-desc">Blade Sawing · Z1/Z2 Step Cut 공차 분리</span>
+      </div>
+    
+
+      <div class="workflow-node">
+        <span class="workflow-node-code">05</span>
+        <span class="workflow-node-name">PNP</span>
+        <span class="workflow-node-desc">Pick & Place · UV Curing 및 픽업 동기화</span>
+      </div>
+    </div>
+      </div>
+    
+    </section>
+
+    <section class="work-section">
+      <div class="work-section-header">
+        <h2 class="work-section-title">3. 실무 역량 매트릭스 (Capability Matrix)</h2>
+        <p class="work-section-subtitle">현장 실행 방식과 검증된 산출물 기준 정리</p>
+      </div>
+      <div class="work-table-wrap">
+        <table class="work-table">
+          <thead>
+            <tr>
+              <th>핵심 역량</th>
+              <th>현장 실행 방식</th>
+              <th>검증된 결과</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+        <tr>
+          <td>공정 문제 해결 & DOE</td>
+          <td>직관적 가설에 의존하지 않고 AOI 검사 이력과 계측 데이터를 역추적해 진짜 병목 분리, 공차 분리 DOE로 조건 최적화</td>
+          <td>단위 공정 재발 0건 조건 도출 및 양산 라인 적용</td>
+        </tr>
+      
+
+        <tr>
+          <td>관찰 vs 가설 분리 보고</td>
+          <td>계측 장비·로그 기반의 검증된 팩트와 추정 원인을 보고서에서 명확히 분리해 고객·유관 부서의 의사결정 혼선 제거</td>
+          <td>글로벌 고객사 기술 미팅 커뮤니케이션 신뢰도 확보</td>
+        </tr>
+      
+
+        <tr>
+          <td>글로벌 고객 감사 영어 브리핑</td>
+          <td>해외 고객사 클린룸 현장 감사에서 공정 흐름, 계측 기준 및 품질 관리 포인트를 영어로 직접 설명하고 질의응답 대응</td>
+          <td>실무 신뢰를 바탕으로 조기 Customer DRI 역할 배정</td>
+        </tr>
+      
+
+        <tr>
+          <td>현장 표준화 & OCAP 문서화</td>
+          <td>반복 발생하는 장비 알람, 작업 기준 및 이상 조치 절차를 개인 노하우로 남기지 않고 팀 공용 작업 지침서와 OCAP으로 정리</td>
+          <td>팀 대응 속도 일관화 및 인수인계 비용 절감</td>
+        </tr>
+      
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="work-section">
+      <div class="work-section-header">
+        <h2 class="work-section-title">4. 현장 기록 및 회고 (Field Notes)</h2>
+        <p class="work-section-subtitle">data/worklog.json에 지속적으로 누적되는 NDA 비식별화 실무 로그</p>
+      </div>
+      <div class="worklog-list">
+        
+        <article class="worklog-card">
+          <div class="worklog-card-meta">
+            <span class="worklog-tag">Customer DRI</span>
+            <time class="worklog-date">2026-12-10</time>
+          </div>
+          <h3 class="worklog-card-title">NPI에서 MP 전환 구간, 기술 이슈를 의사결정 언어로 번역하기</h3>
+          <div class="worklog-grid">
+            <div class="worklog-row"><strong>상황</strong>양산 전환을 앞둔 디바이스에서 고객사 품질 확인 요청과 내부 공정 스케줄이 동시에 몰리는 상황.</div>
+            <div class="worklog-row"><strong>실행</strong>요청 항목을 단위 공정별 Action Item으로 쪼개 담당자와 기한을 매핑하고, 보고 시 계측 팩트와 검증 예정 가설을 분리해 공유함.</div>
+            <div class="worklog-row"><strong>회고</strong>엔지니어의 가치는 복잡한 숫자를 나열하는 데 있지 않고, 상대방이 다음 결정을 내릴 수 있게 리스크와 대안을 구조화하는 데 있음을 체감함.</div>
+          </div>
+        </article>
+      
+
+        <article class="worklog-card">
+          <div class="worklog-card-meta">
+            <span class="worklog-tag">Audit & Communication</span>
+            <time class="worklog-date">2026-11-18</time>
+          </div>
+          <h3 class="worklog-card-title">해외 고객 감사 클린룸 영어 브리핑에서 배운 현장 소통 기준</h3>
+          <div class="worklog-grid">
+            <div class="worklog-row"><strong>상황</strong>글로벌 고객사 엔지니어들의 클린룸 현장 감사에서 담당 공정 흐름과 품질 관리 체계를 직접 설명해야 했던 상황.</div>
+            <div class="worklog-row"><strong>실행</strong>단순 암기식 발표 대신 설비·계측 포인트별 예상 질문을 먼저 정리하고, 현장에서 관찰되는 데이터 기준으로 간결하게 영어 브리핑을 진행함.</div>
+            <div class="worklog-row"><strong>회고</strong>현장 공정을 손으로 직접 만져본 이해도가 있을 때 비로소 고객 앞에서도 막히지 않는 기술 설명이 나온다는 확신을 얻음.</div>
+          </div>
+        </article>
+      
+
+        <article class="worklog-card">
+          <div class="worklog-card-meta">
+            <span class="worklog-tag">Standardization</span>
+            <time class="worklog-date">2026-09-15</time>
+          </div>
+          <h3 class="worklog-card-title">반복되는 장비 이슈와 작업 기준을 팀 공용 문서로 남기기</h3>
+          <div class="worklog-grid">
+            <div class="worklog-row"><strong>상황</strong>신규 입사 초기 DP 5개 단위 공정을 익히며 반복 확인이 필요한 장비 설정과 이상 조치 절차가 구두로 전파되던 상황.</div>
+            <div class="worklog-row"><strong>실행</strong>현장에서 직접 겪은 트러블슈팅 절차와 체크포인트를 단계별 작업 가이드 및 OCAP 형태로 정리해 팀 내에서 재사용 가능하게 문서화함.</div>
+            <div class="worklog-row"><strong>회고</strong>한 번 해결한 문제를 문서와 시스템으로 남겨야 개인의 학습이 팀의 자산으로 전환된다는 기준을 세움.</div>
+          </div>
+        </article>
+      
+      </div>
+    </section>
+  </div>
+  
+  </main>
+  <footer class="global-footer">
+  <div class="max-w-2xl mx-auto px-6 footer-content">
+    <div>
+      © 2026 오준서 (Junseo Oh). All rights reserved.
+    </div>
+  </div>
+</footer>
+<script src="../../../main.js"></script>
+<script>
+  // Re-run lucide replacement if it is loaded
+  if (window.lucide) {
+    lucide.createIcons();
+  }
+</script>
+
+</body>
+</html>

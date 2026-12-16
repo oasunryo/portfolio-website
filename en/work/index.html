@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="../../logo/favicon.svg?v=1.0.1">
+<link rel="alternate icon" type="image/png" href="../../logo/favicon-32x32.png?v=1.0.1">
+<link rel="apple-touch-icon" sizes="180x180" href="../../logo/apple-touch-icon.png?v=1.0.1">
+<link rel="manifest" href="../../site.webmanifest">
+<meta name="theme-color" content="#c2410c">
+<title>Work Log  | Junseo Oh</title>
+<meta name="description" content="De-identified field engineering workflows, capability matrix, and daily reflections from Amkor Technology Korea.">
+<link rel="stylesheet" href="../../index.css">
+
+<!-- Open Graph / Facebook / LinkedIn -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Work Log  | Junseo Oh">
+<meta property="og:description" content="De-identified field engineering workflows, capability matrix, and daily reflections from Amkor Technology Korea.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Work Log  | Junseo Oh">
+<meta name="twitter:description" content="De-identified field engineering workflows, capability matrix, and daily reflections from Amkor Technology Korea.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+<!-- Lucide Icons CDN -->
+<script src="https://unpkg.com/lucide@latest"></script>
+<!-- MathJax for rendering LaTeX equations -->
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      processEscapes: true
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    }
+  };
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" id="MathJax-script" async></script>
+<!-- Theme toggle flash prevention script -->
+<script>
+  (function() {
+    var saved = localStorage.getItem("theme");
+    var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    if (saved === "dark" || (!saved && prefersDark)) {
+      document.documentElement.classList.add("dark");
+    } else {
+      document.documentElement.classList.remove("dark");
+    }
+  })();
+</script>
+
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0">
+  <filter id="noise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"></feTurbulence>
+    <feColorMatrix type="matrix" values="1 0 0 0 0
+                                      0 1 0 0 0
+                                      0 0 1 0 0
+                                      0 0 0 0.05 0"></feColorMatrix>
+    <feBlend in="SourceGraphic" mode="overlay"></feBlend>
+  </filter>
+</svg>
+
+  <header class="sticky-nav">
+  <div class="w-full max-w-2xl mx-auto px-6 nav-container">
+    <nav class="flex items-center gap-6">
+      <a href="../../en/index.html" class="nav-link" id="nav-home">Home</a>
+      <a href="../../en/work/index.html" class="nav-link" id="nav-work">Work</a>
+      <a href="../../en/blog/index.html" class="nav-link" id="nav-blog">Blog</a>
+      <a href="../../en/projects/index.html" class="nav-link" id="nav-projects">Projects</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark/Light Theme" data-tooltip="Toggle Dark/Light Theme">
+        <!-- Sun Icon (visible in light mode) -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../ko/work/index.html" aria-label="Switch to Korean" data-tooltip="Switch to Korean">KO</a>
+    </div>
+  </div>
+</header>
+
+  <main class="w-full max-w-2xl mx-auto px-6 pt-24 pb-12 flex-grow">
+    
+  <div class="py-8">
+    <a href="../index.html" class="blog-back-link">
+      ← Back to Home
+    </a>
+    <header style="margin-bottom: 1.75rem;">
+      <h1 style="font-family: var(--font-sans); font-size: 2.2rem; font-weight: 600; margin-bottom: 0.4rem;">Work Log</h1>
+      <p style="font-size: 1.05rem; color: var(--text-secondary);">Amkor Technology Korea · Engineering Division, Tech Team 1 (Updated 2026-12-16)</p>
+    </header>
+
+    <div class="nda-banner">NDA Compliance Notice: All field records on this page are fully de-identified in compliance with corporate NDA policies. Client names, device codes, and proprietary recipe parameters are omitted; content focuses strictly on engineering methodology, workflows, and personal reflections.</div>
+
+    <section class="work-section">
+      <div class="work-section-header">
+        <h2 class="work-section-title">1. Role Progression</h2>
+        <p class="work-section-subtitle">Progression from unit-process engineering to Customer DRI ownership</p>
+      </div>
+      <div class="role-flow-grid">
+        
+      <div class="role-flow-card ">
+        <div class="role-flow-top">
+          <span class="role-stage-pill">Phase 01</span>
+          <span class="role-period-text">26.07 – 26.10</span>
+        </div>
+        <div class="role-flow-title">DP Process Engineer</div>
+        <div class="role-flow-scope">WBG · WM · UV Laser Grooving · Blade Sawing · Pick & Place</div>
+        <p class="role-flow-summary">Unit-process parameter optimization, metrology-driven DOE execution, and OCAP standardization</p>
+      </div>
+    
+
+      <div class="role-flow-card ">
+        <div class="role-flow-top">
+          <span class="role-stage-pill">Phase 02</span>
+          <span class="role-period-text">26.10 – 26.11</span>
+        </div>
+        <div class="role-flow-title">Customer Engineer Supporter</div>
+        <div class="role-flow-scope">Senior Lead Support · Action Item Tracking</div>
+        <p class="role-flow-summary">Structured customer requests, supported process team syncs, and tracked failure reproduction tests</p>
+      </div>
+    
+
+      <div class="role-flow-card active">
+        <div class="role-flow-top">
+          <span class="role-stage-pill">Phase 03</span>
+          <span class="role-period-text">26.11 – Present</span>
+        </div>
+        <div class="role-flow-title">Customer DRI Engineer</div>
+        <div class="role-flow-scope">Global Client Device NPI → MP Ownership</div>
+        <p class="role-flow-summary">Direct technical point of contact, Action Item orchestration, fact-vs-hypothesis reporting, and yield ownership</p>
+      </div>
+    
+      </div>
+    </section>
+
+    <section class="work-section">
+      <div class="work-section-header">
+        <h2 class="work-section-title">2. Core Field Workflows</h2>
+        <p class="work-section-subtitle">Daily process sequence and customer issue resolution loop</p>
+      </div>
+      
+      <div class="workflow-box">
+        <div class="workflow-box-title">Die Preparation (DP) Unit Process Flow</div>
+        <div class="workflow-box-sub">5-stage mechanical and laser sequence governing thin-wafer singulation yield</div>
+        <div class="workflow-nodes">
+      <div class="workflow-node">
+        <span class="workflow-node-code">01</span>
+        <span class="workflow-node-name">WBG</span>
+        <span class="workflow-node-desc">Backgrinding · TTV & Warpage control</span>
+      </div>
+    
+
+      <div class="workflow-node">
+        <span class="workflow-node-code">02</span>
+        <span class="workflow-node-name">WM</span>
+        <span class="workflow-node-desc">Wafer Mounting · Tape tension & void control</span>
+      </div>
+    
+
+      <div class="workflow-node">
+        <span class="workflow-node-code">03</span>
+        <span class="workflow-node-name">LG</span>
+        <span class="workflow-node-desc">UV Laser Grooving · Top-layer ablation</span>
+      </div>
+    
+
+      <div class="workflow-node">
+        <span class="workflow-node-code">04</span>
+        <span class="workflow-node-name">SAW</span>
+        <span class="workflow-node-desc">Blade Sawing · Z1/Z2 Step Cut margin</span>
+      </div>
+    
+
+      <div class="workflow-node">
+        <span class="workflow-node-code">05</span>
+        <span class="workflow-node-name">PNP</span>
+        <span class="workflow-node-desc">Pick & Place · UV curing & ejector sync</span>
+      </div>
+    </div>
+      </div>
+    
+
+      <div class="workflow-box">
+        <div class="workflow-box-title">Customer DRI Issue Resolution & Buy-off Loop</div>
+        <div class="workflow-box-sub">5-step loop translating client requirements into verified fab data and final approval</div>
+        <div class="workflow-nodes">
+      <div class="workflow-node">
+        <span class="workflow-node-code">01</span>
+        <span class="workflow-node-name">Intake</span>
+        <span class="workflow-node-desc">Client Intake · Scope & priority framing</span>
+      </div>
+    
+
+      <div class="workflow-node">
+        <span class="workflow-node-code">02</span>
+        <span class="workflow-node-name">Split</span>
+        <span class="workflow-node-desc">Action Split · Assign unit-process owners</span>
+      </div>
+    
+
+      <div class="workflow-node">
+        <span class="workflow-node-code">03</span>
+        <span class="workflow-node-name">Verify</span>
+        <span class="workflow-node-desc">Fab Verify · AOI/SEM metrology & DOE</span>
+      </div>
+    
+
+      <div class="workflow-node">
+        <span class="workflow-node-code">04</span>
+        <span class="workflow-node-name">Report</span>
+        <span class="workflow-node-desc">Structured Report · Facts vs. hypotheses</span>
+      </div>
+    
+
+      <div class="workflow-node">
+        <span class="workflow-node-code">05</span>
+        <span class="workflow-node-name">Buy-off</span>
+        <span class="workflow-node-desc">Client Buy-off · Approval & OCAP lock-in</span>
+      </div>
+    </div>
+      </div>
+    
+    </section>
+
+    <section class="work-section">
+      <div class="work-section-header">
+        <h2 class="work-section-title">3. Capability & Evidence Matrix</h2>
+        <p class="work-section-subtitle">Structured mapping of field practices and verified outcomes</p>
+      </div>
+      <div class="work-table-wrap">
+        <table class="work-table">
+          <thead>
+            <tr>
+              <th>Capability</th>
+              <th>Field Execution</th>
+              <th>Outcome</th>
+            </tr>
+          </thead>
+          <tbody>
+            
+        <tr>
+          <td>Process Troubleshooting & DOE</td>
+          <td>Isolated true bottlenecks via AOI traceability and metrology logs instead of intuition, validating tolerance-separated DOE splits</td>
+          <td>Zero-recurrence process window qualified into mass production</td>
+        </tr>
+      
+
+        <tr>
+          <td>Fact vs. Hypothesis Reporting</td>
+          <td>Separated measured metrology observations from suspected root causes to eliminate ambiguity during technical escalations</td>
+          <td>Faster alignment across global client and fab stakeholders</td>
+        </tr>
+      
+
+        <tr>
+          <td>Global Cleanroom Audit Briefing</td>
+          <td>Delivered on-site English technical walkthroughs and Q&A during overseas client audits inside the cleanroom</td>
+          <td>Earned early trust and transition to Customer DRI ownership</td>
+        </tr>
+      
+
+        <tr>
+          <td>Standardization & OCAP Documentation</td>
+          <td>Converted recurring equipment alarms and troubleshooting steps into standardized work instructions and OCAPs</td>
+          <td>Consistent team response and reduced onboarding friction</td>
+        </tr>
+      
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="work-section">
+      <div class="work-section-header">
+        <h2 class="work-section-title">4. Field Notes & Reflections</h2>
+        <p class="work-section-subtitle">Ongoing NDA-safe field logs continuously maintained in data/worklog.json</p>
+      </div>
+      <div class="worklog-list">
+        
+        <article class="worklog-card">
+          <div class="worklog-card-meta">
+            <span class="worklog-tag">Customer DRI</span>
+            <time class="worklog-date">2026-12-10</time>
+          </div>
+          <h3 class="worklog-card-title">Translating Technical Risk into Decision-Ready Language During NPI-to-MP Ramp</h3>
+          <div class="worklog-grid">
+            <div class="worklog-row"><strong>Context</strong>Concurrent client qualification queries and internal fab scheduling constraints during mass-production ramp-up.</div>
+            <div class="worklog-row"><strong>Action</strong>Broke down requests into unit-process Action Items with clear owners and structured updates separating verified metrology from open hypotheses.</div>
+            <div class="worklog-row"><strong>Reflection</strong>Learned that engineering impact comes not from dumping raw numbers, but from framing risk and options so stakeholders can decide quickly.</div>
+          </div>
+        </article>
+      
+
+        <article class="worklog-card">
+          <div class="worklog-card-meta">
+            <span class="worklog-tag">Audit & Communication</span>
+            <time class="worklog-date">2026-11-18</time>
+          </div>
+          <h3 class="worklog-card-title">Lessons from Delivering an English Cleanroom Technical Briefing for a Global Audit</h3>
+          <div class="worklog-grid">
+            <div class="worklog-row"><strong>Context</strong>Represented the process line in front of visiting overseas client engineers during a cleanroom quality audit.</div>
+            <div class="worklog-row"><strong>Action</strong>Prepared anticipated metrology and control-plan Q&As in advance and walked clients through live checkpoints in clear, direct English.</div>
+            <div class="worklog-row"><strong>Reflection</strong>Hands-on fab understanding is the strongest foundation for confident customer-facing technical communication.</div>
+          </div>
+        </article>
+      
+
+        <article class="worklog-card">
+          <div class="worklog-card-meta">
+            <span class="worklog-tag">Process DOE</span>
+            <time class="worklog-date">2026-10-22</time>
+          </div>
+          <h3 class="worklog-card-title">Tolerance-Separated Step Cutting DOE and OCAP Standardization</h3>
+          <div class="worklog-grid">
+            <div class="worklog-row"><strong>Context</strong>Sidewall chipping after singulation was initially attributed to downstream pick-up impact without clear confirmation.</div>
+            <div class="worklog-row"><strong>Action</strong>Traced AOI logs to isolate dicing-stage onset, executed a DOE lowering Z1 depth while widening Z1-Z2 blade margin, and locked parameters into OCAP.</div>
+            <div class="worklog-row"><strong>Reflection</strong>Reinforced the habit of never trusting surface-level assumptions—always narrow down defect onset with upstream/downstream metrology first.</div>
+          </div>
+        </article>
+      
+
+        <article class="worklog-card">
+          <div class="worklog-card-meta">
+            <span class="worklog-tag">Standardization</span>
+            <time class="worklog-date">2026-09-15</time>
+          </div>
+          <h3 class="worklog-card-title">Turning Recurring Floor Troubleshooting into Team-Wide Work Guides</h3>
+          <div class="worklog-grid">
+            <div class="worklog-row"><strong>Context</strong>During onboarding across 5 DP unit processes, key setup checks and alarm responses were largely passed down verbally.</div>
+            <div class="worklog-row"><strong>Action</strong>Documented recurring equipment checks and response steps into structured work instructions and OCAP references for the team.</div>
+            <div class="worklog-row"><strong>Reflection</strong>Solving a problem once is learning; turning the fix into a repeatable standard is what creates lasting team value.</div>
+          </div>
+        </article>
+      
+      </div>
+    </section>
+  </div>
+  
+  </main>
+  <footer class="global-footer">
+  <div class="max-w-2xl mx-auto px-6 footer-content">
+    <div>
+      © 2026 Junseo Oh. All rights reserved.
+    </div>
+  </div>
+</footer>
+<script src="../../main.js"></script>
+<script>
+  // Re-run lucide replacement if it is loaded
+  if (window.lucide) {
+    lucide.createIcons();
+  }
+</script>
+
+</body>
+</html>
