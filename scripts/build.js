@@ -19,13 +19,9 @@ if (fs.existsSync(envPath)) {
   });
 }
 
-const newBlogPosts = fs.readdirSync(path.join(ROOT, 'data', 'blog', 'new'))
+const allLoadedBlogPosts = fs.readdirSync(path.join(ROOT, 'data', 'blog'))
   .filter(file => file.endsWith('.json'))
-  .map(file => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'blog', 'new', file), 'utf8')));
-
-const blogPosts = fs.readdirSync(path.join(ROOT, 'data', 'blog', 'old'))
-  .filter(file => file.endsWith('.json'))
-  .map(file => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'blog', 'old', file), 'utf8')));
+  .map(file => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'blog', file), 'utf8')));
 
 const projectProseData = { ko: {}, en: {} };
 fs.readdirSync(path.join(ROOT, 'data', 'projects'))
@@ -111,7 +107,7 @@ const projectsMeta = [
     id: 3,
     slug: "fpga-verilog",
     type: "software",
-    tracks: ["semi", "biz"],
+    tracks: ["semi"],
     initials: "03",
     image: "/assets/projects/fpga_verilog.png",
     tags: ["Verilog", "ModelSim", "FPGA", "Debouncer"],
@@ -157,7 +153,7 @@ const projectsMeta = [
     id: 5,
     slug: "spotfire-analytics",
     type: "software",
-    tracks: ["semi", "biz"],
+    tracks: ["semi"],
     initials: "05",
     image: "/assets/projects/spotfire_analytics.png",
     tags: ["TIBCO-Spotfire", "EDA", "Stat-Analysis", "Yield"],
@@ -272,7 +268,7 @@ const projectsMeta = [
     id: 10,
     slug: "ito-oled-analysis",
     type: "hardware",
-    tracks: ["semi", "biz"],
+    tracks: ["semi"],
     initials: "10",
     image: "/assets/projects/ito_oled_analysis.png",
     tags: ["OLED", "Thin-Film", "Blade-Coating", "Optoelectronic", "Chart.js"],
@@ -343,7 +339,7 @@ const projectsMeta = [
     type: "business",
     tracks: ["biz"],
     initials: "13",
-    image: "/assets/projects/2001runners.png",
+    image: "/assets/projects/2001runners.jpg",
     tags: ["Community", "Brand-Partnership", "BD", "Retention"],
     date: "2026-11-15",
     period: "2024. 03. 01. ~ 현재",
@@ -366,7 +362,7 @@ const projectsMeta = [
     type: "business",
     tracks: ["biz"],
     initials: "14",
-    image: "/assets/projects/huam_dong.png",
+    image: "/assets/projects/huam_dong.jpg",
     tags: ["Local-Marketing", "Stakeholder-Alignment", "Campaign", "Offline-BD"],
     date: "2025-02-28",
     period: "2024. 02. 01. ~ 2025. 02. 28.",
@@ -381,6 +377,75 @@ const projectsMeta = [
       category: "Local Marketing & BD",
       hostname: "Huam-dong Local",
       description: "Aligned local merchants, residents, and partner agencies around a 3-cafe tour campaign, driving +2,860% YoY SNS reach and a 34% revisit rate."
+    }
+  },
+  {
+    id: 15,
+    slug: "stair-crusher-field-booth",
+    type: "field",
+    tracks: ["biz"],
+    initials: "15",
+    image: "/assets/projects/stair_crusher_booth.jpg",
+    tags: ["Field-Sales", "Expo-Booth", "User-Onboarding", "Community"],
+    date: "2026-12-06",
+    period: "2024. 04. 01. ~ 현재",
+    ko: {
+      title: "계단뿌셔클럽 박람회 부스 & 현장 온보딩",
+      category: "현장 소통 & 온보딩",
+      hostname: "Stair Crusher Field",
+      description: "3년간 접근성 커뮤니티 활동 및 서울공익박람회·팝업 부스 최전선에서 실제 휠체어 이용 당사자 눈높이에 맞춘 1:1 서비스 온보딩을 수행했습니다."
+    },
+    en: {
+      title: "Stair Crusher Expo Booths & User Onboarding",
+      category: "Field Sales & Onboarding",
+      hostname: "Stair Crusher Field",
+      description: "Three years of grassroots accessibility work and frontline Seoul Public Expo booth hosting, guiding wheelchair users through 1:1 mobile onboarding."
+    }
+  },
+  {
+    id: 16,
+    slug: "field-troubleshooting-manual",
+    type: "field",
+    tracks: ["biz"],
+    initials: "16",
+    image: "/assets/projects/field_manual_ops.jpg",
+    tags: ["Field-Ops", "SOP-Manual", "Enablement", "Troubleshooting"],
+    date: "2023-07-01",
+    period: "2022. 01. 01. ~ 2023. 07. 01.",
+    ko: {
+      title: "현장 급전 트러블슈팅 & 표준 매뉴얼화",
+      category: "현장 문제해결 & 표준화",
+      hostname: "Field SOP Enablement",
+      description: "훈련 중 통신 두절 비상 상황을 급전 회로 독학으로 복구하고, 암묵지를 표준 매뉴얼로 제작해 신규 인원 장비 숙달 기간을 3개월에서 3주로 75% 단축했습니다."
+    },
+    en: {
+      title: "Field Comms Troubleshooting & SOP Manualization",
+      category: "Field Ops & Enablement",
+      hostname: "Field SOP Enablement",
+      description: "Resolved an emergency field power-drop outage and codified tacit diagnostics into a standard playbook, cutting operator ramp-up by 75% (3 months → 3 weeks)."
+    }
+  },
+  {
+    id: 17,
+    slug: "multi-agent-sheets-automation",
+    type: "software",
+    tracks: ["biz"],
+    initials: "17",
+    image: "/assets/projects/multi_agent_sheets.jpg",
+    tags: ["Product-Ops", "Google-Sheets-API", "Multi-Agent", "Automation"],
+    date: "2026-12-01",
+    period: "2026. 04. 01. ~ 2026. 12. 01.",
+    ko: {
+      title: "Multi-Agent Sheets 운영 & 브리핑 자동화",
+      category: "프로덕트 & AI 자동화",
+      hostname: "Sheets Ops Engine",
+      description: "반복 수기 데이터 입력과 리포트 작성을 줄이기 위해 Google Sheets 양방향 수식 보존 동기화 엔진과 4개 병렬 서브에이전트 브리핑 파이프라인을 구축했습니다."
+    },
+    en: {
+      title: "Multi-Agent Sheets Operations & Briefing Engine",
+      category: "Product & AI Automation",
+      hostname: "Sheets Ops Engine",
+      description: "Built a formula-safe two-way Google Sheets sync engine and 4-subagent parallel briefing pipeline to eliminate manual data entry and reporting."
     }
   }
 ];
@@ -418,9 +483,13 @@ const localeDict = {
     projectsDesc: "반도체 전/후공정, 수율 분석, 회로설계 및 임베디드 핵심 수행 프로젝트 목록입니다.",
     filterAll: "전체",
     filterBusiness: "비즈니스 & 커뮤니티",
+    filterField: "현장 소통 & 운영",
     filterHardware: "하드웨어",
     filterSoftware: "소프트웨어",
-    filterSoftwareAi: "소프트웨어 & AI",
+    filterSoftwareAi: "프로덕트 & AI",
+    coffeeChatCta: "커피챗 / 협업 문의 →",
+    viewWorkLogLink: "실무 흐름·기록 자세히 보기 →",
+    viewAllProjects: "전체 프로젝트 보기 →",
     themeToggleTooltip: "화면 테마 변경 (다크/라이트)",
     langSwitchTooltip: "English 버전으로 변경",
     linkedinTooltip: "LinkedIn 프로필 방문",
@@ -464,9 +533,13 @@ const localeDict = {
     projectsDesc: "Core engineering projects in semiconductor fabrication/packaging, yield analytics, and hardware/software design.",
     filterAll: "All",
     filterBusiness: "Business & Community",
+    filterField: "Field & Operations",
     filterHardware: "Hardware",
     filterSoftware: "Software",
-    filterSoftwareAi: "Software & AI",
+    filterSoftwareAi: "Product & AI",
+    coffeeChatCta: "Coffee Chat / Inquiry →",
+    viewWorkLogLink: "View Field Work Log →",
+    viewAllProjects: "View All Projects →",
     themeToggleTooltip: "Toggle Dark/Light Theme",
     langSwitchTooltip: "Switch to Korean",
     linkedinTooltip: "Visit LinkedIn Profile",
@@ -529,6 +602,7 @@ const homeContentByTrack = {
           <p class="item-description">
             글로벌 고객사 디바이스의 NPI~MP 전환 품질·수율 및 기술 이슈를 조율하는 Customer Engineer로 근무하고 있습니다. 이전 3개월간 DP 공정 엔지니어로 WBG, WM, UV Laser Grooving, Blade Sawing, Pick and Place 단위 공정의 파라미터 최적화, DOE 및 OCAP 표준화를 수행했습니다.
           </p>
+          <a href="/ko/work/" class="timeline-work-link">실무 흐름·기록 자세히 보기 →</a>
         </div>
 
         <div class="list-item">
@@ -573,6 +647,7 @@ const homeContentByTrack = {
           <p class="item-description">
             Managing quality, yield, and technical coordination for a global client device transitioning from NPI to mass production. Previously led unit-process parameter optimization, DOE execution, and OCAP documentation across WBG, WM, UV Laser Grooving, Blade Sawing, and Pick and Place.
           </p>
+          <a href="/en/work/" class="timeline-work-link">View Field Work Log →</a>
         </div>
 
         <div class="list-item">
@@ -620,6 +695,7 @@ const homeContentByTrack = {
           <p class="item-description">
             글로벌 고객사를 직접 상대하며 공장에서 생산되는 디바이스의 품질과 수율을 책임지고 있습니다. 고객 요청을 Action Item으로 쪼개 엔지니어들에게 분배·관리하고, 해외 고객 감사 클린룸 영어 브리핑과 불량 재현 테스트 조율을 수행했습니다.
           </p>
+          <a href="/ko/work/" class="timeline-work-link">실무 흐름·기록 자세히 보기 →</a>
         </div>
 
         <div class="list-item">
@@ -646,7 +722,7 @@ const homeContentByTrack = {
           </div>
           <p class="item-role-subtitle">전기공학과 학사</p>
           <p class="item-description">
-            전기공학 전공 기반의 하드웨어·반도체 기술 이해도를 쌓으며 FPGA, OLED 소자 제작, 데이터 분석 및 AI 워크플로우 자동화 프로젝트를 수행했습니다.
+            전기공학 전공 기반의 공학적 문제 해결력을 다지며, 현장의 문제를 데이터와 자동화 워크플로우로 구조화해 해결하는 기술 기초를 쌓았습니다.
           </p>
         </div>
       `
@@ -679,6 +755,7 @@ const homeContentByTrack = {
           <p class="item-description">
             Direct customer point of contact responsible for quality and yield on an assigned production device. Break down customer requests into engineering action items, coordinate failure reproduction tests, and deliver English technical briefings during global client audits.
           </p>
+          <a href="/en/work/" class="timeline-work-link">View Field Work Log →</a>
         </div>
 
         <div class="list-item">
@@ -705,7 +782,7 @@ const homeContentByTrack = {
           </div>
           <p class="item-role-subtitle">B.S. in Electrical Engineering</p>
           <p class="item-description">
-            Built a strong technical foundation in Electrical Engineering through FPGA digital design, ITO-OLED device fabrication, yield data analytics, and AI workflow automation.
+            Built a grounded engineering mindset in Electrical Engineering—translating technical mechanisms, data analytics, and AI workflow automation into practical execution.
           </p>
         </div>
       `
@@ -714,14 +791,14 @@ const homeContentByTrack = {
 };
 
 // Unified dynamic page compiler
-function compilePage(content, title, description, activeNav, lang = 'ko', depth = 1, overrideLangSwitchHref = null, ogImage = null, trackPrefix = '', isDetail = false) {
+function compilePage(content, title, description, activeNav, lang = 'ko', depth = 1, overrideLangSwitchHref = null, ogImage = null, trackPrefix = '', isDetail = false, pagePathSuffix = 'index.html') {
   const relPath = '../'.repeat(depth);
   const locale = trackPrefix === 'biz/'
     ? { ...localeDict[lang], ...bizLocaleOverrides[lang] }
     : localeDict[lang];
 
-  // Resolve absolute Open Graph image URL
-  const defaultOgImage = 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80';
+  // Resolve absolute Open Graph image URL (branded default OG card instead of generic stock photo)
+  const defaultOgImage = 'https://junseo.site/assets/og_default.jpg';
   let resolvedOgImage = defaultOgImage;
   if (ogImage) {
     if (ogImage.startsWith('http://') || ogImage.startsWith('https://')) {
@@ -730,6 +807,42 @@ function compilePage(content, title, description, activeNav, lang = 'ko', depth 
       resolvedOgImage = `https://junseo.site${ogImage.startsWith('/') ? '' : '/'}${ogImage}`;
     }
   }
+
+  // Build canonical, hreflang, and JSON-LD structured data
+  const canonicalUrl = `https://junseo.site/${trackPrefix}${lang}/${pagePathSuffix}`;
+  const koAltUrl = `https://junseo.site/${trackPrefix}ko/${pagePathSuffix}`;
+  const enAltUrl = `https://junseo.site/${trackPrefix}en/${pagePathSuffix}`;
+  const jsonLd = activeNav === 'home'
+    ? {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": lang === 'ko' ? "오준서 (Junseo Oh)" : "Junseo Oh",
+        "url": canonicalUrl,
+        "jobTitle": trackPrefix === 'biz/' ? "Customer DRI Engineer & Builder" : "Semiconductor Process & Customer Engineer",
+        "worksFor": { "@type": "Organization", "name": "Amkor Technology Korea" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Kwangwoon University" },
+        "sameAs": [
+          "https://www.linkedin.com/in/junseokorea",
+          "https://github.com/oasunryo/portfolio-website"
+        ]
+      }
+    : {
+        "@context": "https://schema.org",
+        "@type": isDetail ? "TechArticle" : "CollectionPage",
+        "headline": title,
+        "description": description,
+        "image": resolvedOgImage,
+        "url": canonicalUrl,
+        "inLanguage": lang,
+        "author": { "@type": "Person", "name": "Junseo Oh" }
+      };
+
+  const seoExtra = [
+    `<link rel="canonical" href="${canonicalUrl}">`,
+    `<link rel="alternate" hreflang="ko" href="${koAltUrl}">`,
+    `<link rel="alternate" hreflang="en" href="${enAltUrl}">`,
+    `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`
+  ].join('\n');
 
   // Dynamic template translations
   let head = headTpl
@@ -740,7 +853,8 @@ function compilePage(content, title, description, activeNav, lang = 'ko', depth 
     .replace('href="/site.webmanifest"', `href="${relPath}site.webmanifest"`)
     .replace(/{{title}}/g, title)
     .replace(/{{description}}/g, description)
-    .replace(/{{ogImage}}/g, resolvedOgImage);
+    .replace(/{{ogImage}}/g, resolvedOgImage)
+    .replace('{{seoExtra}}', seoExtra);
   
   // Parameterize Header navigation links
   const targetOppositeLang = (lang === 'ko') ? 'en' : 'ko';
@@ -899,7 +1013,7 @@ console.log('Generated /index.html');
 let globalAllBlogPosts = [];
 
 async function buildAll() {
-  const allBlogPosts = [...blogPosts, ...newBlogPosts];
+  const allBlogPosts = [...allLoadedBlogPosts].sort((a, b) => new Date(b.date) - new Date(a.date));
   globalAllBlogPosts = allBlogPosts;
 
   const allItems = [];
@@ -982,7 +1096,7 @@ async function buildAll() {
       prefix: 'biz/',
       depthOffset: 1,
       dirRoot: bizDir,
-      projects: [12, 13, 14, 11, 5, 3, 10]
+      projects: [12, 13, 14, 15, 16, 11, 17]
         .map(id => projectsMeta.find(p => p.id === id))
         .filter(Boolean),
       posts: allBlogPosts.filter(p => Array.isArray(p.tracks) ? p.tracks.includes('biz') : ['Career', 'Insight', 'Architecture'].includes(p.category))
@@ -1014,58 +1128,34 @@ async function buildAll() {
     }
   });
 
-  // Build Carousel markup for this language (fixed template literal rendering)
-  const homeCarouselContent = `
-<section class="carousel-section">
-  <div class="carousel-header-row">
-    <div class="carousel-title-group">
-      <h2 class="carousel-title">${locale.featuredTitle}</h2>
-      <p class="carousel-subtitle">${locale.featuredSubtitle}</p>
-    </div>
-    <div class="carousel-controls">
-      <button id="carousel-prev-btn" class="icon-btn" aria-label="Prev Project" disabled>
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-      </button>
-      <button id="carousel-next-btn" class="icon-btn" aria-label="Next Project">
-        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-      </button>
-    </div>
-  </div>
-  
-  <div class="carousel-container-outer">
-    <div class="carousel-container">
-      ${projectsMeta.map(p => {
-        const trans = p[lang];
-        const imgPath = p.image.startsWith('/') ? '../' + p.image.substring(1) : p.image;
-        return `
-        <div class="carousel-item">
-          <a href="./projects/${p.slug}/index.html" class="carousel-card">
-            <img class="carousel-card-img" src="${imgPath}" alt="${trans.title}" loading="lazy">
-            <div class="carousel-card-overlay"></div>
-            <div class="carousel-card-content">
-              <h3 class="carousel-card-title">${trans.title}</h3>
-              <p class="carousel-card-desc">${trans.description}</p>
-              <span class="carousel-card-more">
-                ${locale.viewDetails}
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-              </span>
-            </div>
-          </a>
-        </div>
-        `;
-      }).join('\n')}
-    </div>
-  </div>
-  
-  <div class="carousel-dots">
-    ${projectsMeta.map((_, idx) => `
-    <button class="carousel-dot ${idx === 0 ? 'active' : ''}" aria-label="Slide ${idx + 1}"></button>
-    `).join('\n')}
-  </div>
-</section>
-`;
-
   // 2. Home Page (/ko/index.html or /en/index.html)
+  const featuredIds = track.id === 'biz' ? [12, 13, 14] : [1, 5, 10];
+  const featuredCardsHtml = featuredIds
+    .map(id => trackProjects.find(p => p.id === id))
+    .filter(Boolean)
+    .map(p => {
+      const t = p[lang];
+      return `
+      <a href="./projects/${p.slug}/index.html" class="home-featured-card">
+        <span class="home-featured-cat">${t.category}</span>
+        <h3 class="home-featured-title">${t.title}</h3>
+        <p class="home-featured-desc">${t.description}</p>
+      </a>`;
+    }).join('\n');
+
+  const instagramIconHtml = track.id === 'biz'
+    ? `<a href="https://www.instagram.com/kkomsubuilder/" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Instagram" data-tooltip="${locale.instagramTooltip}">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+      </a>`
+    : '';
+
+  const rightCtaHtml = track.id === 'biz'
+    ? `<div style="display: flex; align-items: center; gap: 0.85rem; flex-wrap: wrap;">
+        <a href="mailto:junseo.oh.kr@gmail.com?subject=${encodeURIComponent(lang === 'ko' ? '[커피챗/협업 문의] 오준서 님께' : '[Coffee Chat / Inquiry] Hello Junseo')}" class="coffee-cta-btn">${locale.coffeeChatCta}</a>
+        <a href="./blog/index.html" class="blog-text-link">${locale.blogLinkText}</a>
+      </div>`
+    : `<a href="./blog/index.html" class="blog-text-link">${locale.blogLinkText}</a>`;
+
   const homeContent = `
 <section class="flex flex-col gap-6 pt-6 md:pt-12">
   <h1 class="name-title">${homeData.title}</h1>
@@ -1091,20 +1181,26 @@ async function buildAll() {
       <a href="https://github.com/oasunryo/portfolio-website" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="GitHub" data-tooltip="${locale.githubTooltip}">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
       </a>
-      <a href="https://www.instagram.com/kkomsubuilder/" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Instagram" data-tooltip="${locale.instagramTooltip}">
-        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
-      </a>
+      ${instagramIconHtml}
       <a href="https://oasunryo.notion.site/onepage-portfolio" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Notion" data-tooltip="${locale.notionTooltip}">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.459 4.208c.746.606 1.026.56 2.428.466l13.215-.793c.28 0 .047-.28-.046-.326L17.86 1.968c-.42-.326-.981-.7-2.055-.607L3.01 2.295c-.466.046-.56.28-.374.466zm.793 3.08v13.904c0 .747.373 1.027 1.214.98l14.523-.84c.841-.046.935-.56.935-1.167V6.354c0-.606-.233-.933-.748-.887l-15.177.887c-.56.047-.747.327-.747.933zm14.337.745c.093.42 0 .84-.42.888l-.7.14v10.264c-.608.327-1.168.514-1.635.514-.748 0-.935-.234-1.495-.933l-4.577-7.186v6.952L12.21 19s0 .84-1.168.84l-3.222.186c-.093-.186 0-.653.327-.746l.84-.233V9.854L7.822 9.76c-.094-.42.14-1.026.793-1.073l3.456-.233 4.764 7.279v-6.44l-1.215-.139c-.093-.514.28-.887.747-.933zM1.936 1.035l13.31-.98c1.634-.14 2.055-.047 3.082.7l4.249 2.986c.7.513.934.653.934 1.213v16.378c0 1.026-.373 1.634-1.68 1.726l-15.458.934c-.98.047-1.448-.093-1.962-.747l-3.129-4.06c-.56-.747-.793-1.306-.793-1.96V2.667c0-.839.374-1.54 1.447-1.632z"/></svg>
       </a>
     </div>
-    <a href="./blog/index.html" class="blog-text-link">
-      ${locale.blogLinkText}
-    </a>
+    ${rightCtaHtml}
   </div>
 </section>
 
-<section class="space-y-6" style="margin-top: 4rem;">
+<section class="space-y-4" style="margin-top: 3.25rem;">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.9rem;">
+    <h2 class="section-title" style="margin-bottom: 0;">${locale.featuredTitle}</h2>
+    <a href="./projects/index.html" class="blog-text-link" style="font-size: 0.85rem;">${locale.viewAllProjects}</a>
+  </div>
+  <div class="home-featured-grid">
+    ${featuredCardsHtml}
+  </div>
+</section>
+
+<section class="space-y-6" style="margin-top: 3.5rem;">
   <h2 class="section-title">${locale.careerTitle}</h2>
   <div class="list-container">
     ${homeData.timeline}
@@ -1112,7 +1208,7 @@ async function buildAll() {
 </section>
 `;
 
-  fs.writeFileSync(path.join(dirLang, 'index.html'), compilePage(homeContent, locale.homeTitle, locale.homeDesc, 'home', lang, 1 + depthOffset, null, null, trackPrefix, false));
+  fs.writeFileSync(path.join(dirLang, 'index.html'), compilePage(homeContent, locale.homeTitle, locale.homeDesc, 'home', lang, 1 + depthOffset, null, null, trackPrefix, false, 'index.html'));
   console.log(`Generated /${trackPrefix}${lang}/index.html`);
 
   // 2.5. Work Log Page (/{trackPrefix}{lang}/work/index.html)
@@ -1167,12 +1263,18 @@ async function buildAll() {
       `;
     }).join('\n');
 
-  const logCardsHtml = worklogData.logs
-    .filter(l => !l.tracks || l.tracks.includes(track.id))
+  const trackLogs = worklogData.logs.filter(l => !l.tracks || l.tracks.includes(track.id));
+  const workTags = Array.from(new Set(trackLogs.map(l => l.tag))).filter(Boolean);
+  const workTagBtnsHtml = [
+    `<button class="tag-filter-btn active" data-tag="all">${locale.filterAll}</button>`,
+    ...workTags.map(tag => `<button class="tag-filter-btn" data-tag="${tag}">${tag}</button>`)
+  ].join('\n');
+
+  const logCardsHtml = trackLogs
     .map(l => {
       const t = l[lang];
       return `
-        <article class="worklog-card">
+        <article class="worklog-card" data-tag="${l.tag}">
           <div class="worklog-card-meta">
             <span class="worklog-tag">${l.tag}</span>
             <time class="worklog-date">${l.date}</time>
@@ -1243,6 +1345,9 @@ async function buildAll() {
         <h2 class="work-section-title">${lang === 'ko' ? '4. 현장 기록 및 회고 (Field Notes)' : '4. Field Notes & Reflections'}</h2>
         <p class="work-section-subtitle">${lang === 'ko' ? 'data/worklog.json에 지속적으로 누적되는 NDA 비식별화 실무 로그' : 'Ongoing NDA-safe field logs continuously maintained in data/worklog.json'}</p>
       </div>
+      <div class="worklog-tags-container" style="display: flex; gap: 0.5rem; margin-bottom: 1.1rem; flex-wrap: wrap;">
+        ${workTagBtnsHtml}
+      </div>
       <div class="worklog-list">
         ${logCardsHtml}
       </div>
@@ -1250,7 +1355,7 @@ async function buildAll() {
   </div>
   `;
 
-  fs.writeFileSync(path.join(dirWork, 'index.html'), compilePage(workContent, `${locale.workTitle} ${locale.titleSuffix}`, locale.workDesc, 'work', lang, 2 + depthOffset, null, null, trackPrefix, false));
+  fs.writeFileSync(path.join(dirWork, 'index.html'), compilePage(workContent, `${locale.workTitle} ${locale.titleSuffix}`, locale.workDesc, 'work', lang, 2 + depthOffset, null, null, trackPrefix, false, 'work/index.html'));
   console.log(`Generated /${trackPrefix}${lang}/work/index.html`);
 
 
@@ -1400,7 +1505,7 @@ async function buildAll() {
     const postImgMatch = langData.content && langData.content.match(/<img[^>]+src=["']([^"']+)["']/i);
     const postOgImage = post.image || (postImgMatch ? postImgMatch[1] : null);
 
-    fs.writeFileSync(path.join(postDir, 'index.html'), compilePage(postContent, `${langData.title} ${locale.titleSuffix}`, langData.description, 'blog', lang, 3 + depthOffset, oppositeLangSwitchHref, postOgImage, trackPrefix, true));
+    fs.writeFileSync(path.join(postDir, 'index.html'), compilePage(postContent, `${langData.title} ${locale.titleSuffix}`, langData.description, 'blog', lang, 3 + depthOffset, oppositeLangSwitchHref, postOgImage, trackPrefix, true, `blog/${post.slug}/index.html`));
   });
 
   // Generate /lang/blog/index.html (Blog listing page)
@@ -1463,7 +1568,7 @@ async function buildAll() {
   </div>
   `;
 
-  fs.writeFileSync(path.join(dirBlog, 'index.html'), compilePage(blogIndexContent, locale.blogTitle, locale.blogDesc, 'blog', lang, 2 + depthOffset, null, null, trackPrefix, false));
+  fs.writeFileSync(path.join(dirBlog, 'index.html'), compilePage(blogIndexContent, locale.blogTitle, locale.blogDesc, 'blog', lang, 2 + depthOffset, null, null, trackPrefix, false, 'blog/index.html'));
   console.log(`Generated /${trackPrefix}${lang}/blog/index.html (${trackPosts.length} posts)`);
 
 
@@ -1533,8 +1638,8 @@ async function buildAll() {
       <button class="tag-filter-btn active" data-filter="all">${locale.filterAll}</button>
       ${track.id === 'biz'
         ? `<button class="tag-filter-btn" data-filter="business">${locale.filterBusiness}</button>
-      <button class="tag-filter-btn" data-filter="software">${locale.filterSoftwareAi}</button>
-      <button class="tag-filter-btn" data-filter="hardware">${locale.filterHardware}</button>`
+      <button class="tag-filter-btn" data-filter="field">${locale.filterField}</button>
+      <button class="tag-filter-btn" data-filter="software">${locale.filterSoftwareAi}</button>`
         : `<button class="tag-filter-btn" data-filter="hardware">${locale.filterHardware}</button>
       <button class="tag-filter-btn" data-filter="software">${locale.filterSoftware}</button>`}
     </div>
@@ -1545,7 +1650,7 @@ async function buildAll() {
   </div>
   `;
 
-  fs.writeFileSync(path.join(dirProjects, 'index.html'), compilePage(designIndexContent, locale.projectsTitle, locale.projectsDesc, 'projects', lang, 2 + depthOffset, null, null, trackPrefix, false));
+  fs.writeFileSync(path.join(dirProjects, 'index.html'), compilePage(designIndexContent, locale.projectsTitle, locale.projectsDesc, 'projects', lang, 2 + depthOffset, null, null, trackPrefix, false, 'projects/index.html'));
   console.log(`Generated /${trackPrefix}${lang}/projects/index.html (${trackProjects.length} projects)`);
 
   // Generate individual project detail pages
@@ -1681,7 +1786,7 @@ async function buildAll() {
     `;
 
     const projOgImage = proj.image || null;
-    fs.writeFileSync(path.join(projDir, 'index.html'), compilePage(projectContent, `${projDetail.title} ${locale.titleSuffix}`, proj[lang].description, 'projects', lang, 3 + depthOffset, oppositeLangSwitchHref, projOgImage, trackPrefix, true));
+    fs.writeFileSync(path.join(projDir, 'index.html'), compilePage(projectContent, `${projDetail.title} ${locale.titleSuffix}`, proj[lang].description, 'projects', lang, 3 + depthOffset, oppositeLangSwitchHref, projOgImage, trackPrefix, true, `projects/${proj.slug}/index.html`));
   });
 });
 }); // end trackConfigs.forEach

@@ -14,6 +14,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initBlogHoverPreview();
   initOledDashboard();
   initAllProjectCharts();
+  initWorklogFilter();
+  initImageLightbox();
 });
 
 // Carousel Ticker/Controller (Gallery4 Style)
@@ -1413,4 +1415,49 @@ function initProjectsViewToggle() {
   // Initialize view from local storage (default is list view)
   const savedView = localStorage.getItem('projects-view') || 'list';
   setViewMode(savedView);
+}
+
+// 6. Work Log Tag Filter
+function initWorklogFilter() {
+  const container = document.querySelector('.worklog-tags-container');
+  if (!container) return;
+  const btns = container.querySelectorAll('.tag-filter-btn');
+  const cards = document.querySelectorAll('.worklog-card');
+  btns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      btns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const tag = btn.getAttribute('data-tag');
+      cards.forEach(c => {
+        c.style.display = (tag === 'all' || c.getAttribute('data-tag') === tag) ? '' : 'none';
+      });
+    });
+  });
+}
+
+// 7. Native <dialog> Zero-Dependency Image Lightbox
+function initImageLightbox() {
+  const imgs = document.querySelectorAll('.journal-img, .article-body-content img');
+  if (!imgs.length) return;
+
+  const dialog = document.createElement('dialog');
+  dialog.className = 'img-lightbox';
+  const zoomImg = document.createElement('img');
+  dialog.appendChild(zoomImg);
+  document.body.appendChild(dialog);
+
+  dialog.addEventListener('click', () => dialog.close());
+
+  imgs.forEach(img => {
+    img.addEventListener('click', (e) => {
+      const parentLink = img.closest('a');
+      if (parentLink && parentLink.getAttribute('href')?.startsWith('http')) {
+        return; // allow external profile link clicks (e.g., Instagram)
+      }
+      e.preventDefault();
+      zoomImg.src = img.currentSrc || img.src;
+      zoomImg.alt = img.alt || '';
+      dialog.showModal();
+    });
+  });
 }

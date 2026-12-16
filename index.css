@@ -2845,3 +2845,154 @@ html.dark .chart-controls {
     white-space: normal;
   }
 }
+
+
+/* =========================================
+   P0-P2 Enhancements: Home Featured Grid,
+   Flowchart Arrows, Lightbox, Mobile 4-Tab Nav
+   ========================================= */
+.home-featured-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.85rem;
+}
+
+.home-featured-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 1rem;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.home-featured-card:hover {
+  border-color: var(--accent-color);
+  transform: translateY(-2px);
+}
+
+.home-featured-cat {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--accent-color);
+  letter-spacing: 0.02em;
+}
+
+.home-featured-title {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.35;
+}
+
+.home-featured-desc {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.coffee-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.42rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--accent-color);
+  color: var(--accent-color);
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.coffee-cta-btn:hover {
+  background-color: var(--accent-color);
+  color: #ffffff;
+}
+
+.timeline-work-link {
+  display: inline-block;
+  margin-top: 0.55rem;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+.timeline-work-link:hover {
+  text-decoration: underline;
+}
+
+/* Desktop flowchart arrow connectors */
+@media (min-width: 721px) {
+  .workflow-nodes {
+    gap: 0.9rem;
+  }
+  .workflow-node:not(:last-child)::after {
+    content: "→";
+    position: absolute;
+    right: -0.75rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text-tertiary);
+    pointer-events: none;
+  }
+}
+
+/* Native <dialog> Lightbox */
+dialog.img-lightbox {
+  border: none;
+  background: transparent;
+  padding: 0;
+  max-width: 92vw;
+  max-height: 90vh;
+  margin: auto;
+  outline: none;
+}
+
+dialog.img-lightbox::backdrop {
+  background: rgba(12, 10, 9, 0.82);
+  backdrop-filter: blur(4px);
+}
+
+dialog.img-lightbox img {
+  display: block;
+  max-width: 92vw;
+  max-height: 88vh;
+  width: auto;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  cursor: zoom-out;
+}
+
+.journal-img,
+.article-body-content img {
+  cursor: zoom-in;
+}
+
+/* Mobile 4-tab header spacing & Featured Grid stacking */
+@media (max-width: 720px) {
+  .home-featured-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 440px) {
+  header.sticky-nav nav {
+    gap: 0.85rem;
+  }
+  header.sticky-nav .nav-link {
+    font-size: 0.86rem;
+  }
+}

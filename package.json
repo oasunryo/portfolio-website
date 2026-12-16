@@ -5,7 +5,8 @@
   "main": "main.js",
   "scripts": {
     "compile": "node scripts/build.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "audit": "node scripts/audit.js",
+    "test": "node scripts/audit.js"
   },
   "repository": {
     "type": "git",
