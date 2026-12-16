@@ -11,5 +11,9 @@
     "title": "The Writing Engineer: How Personal Tech Blogs Drive Career Breakthroughs",
     "description": "Why maintaining an open-source technical blog creates overwhelming credibility for engineering job candidates during resume reviews.",
     "content": "<h2>Engineers Who Write Are Rare and Valuable</h2>\n<p>While many candidates stack certificates and test scores, hiring managers desperately seek engineers who can clearly translate complex technical problems into well-structured written documentation.</p>\n<hr>\n<h2>3 Major Impacts of an Engineering Portfolio Blog</h2>\n<ol>\n  <li><strong>Tangible Proof of Mastery:</strong> Linking 20 deep-dive technical articles carries far more weight than stating 'I understand FC-BGA processing' on a resume.</li>\n  <li><strong>Demonstrated Communication Skills:</strong> Clearly explaining intricate failure mechanisms proves your ability to collaborate with cross-functional engineering teams.</li>\n  <li><strong>Inbound Career Opportunities:</strong> Industry recruiters and engineering leads discovering your technical posts via Google or LinkedIn often reach out with direct job offers.</li>\n</ol>\n<hr>\n<h2>Starting Small with Technical Writing</h2>\n<p>You don't need to publish ground-breaking papers. Start by documenting a single engineering concept learned today or a quick debugging note from your lab workbench.</p>"
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

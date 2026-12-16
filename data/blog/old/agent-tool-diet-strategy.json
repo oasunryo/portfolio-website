@@ -11,5 +11,9 @@
     "title": "Maximizing AI Agent Efficiency via the \"Tool Diet\" Strategy",
     "description": "Why overloading LLM agents with too many APIs degrades performance, and how minimalist toolkits build smarter assistants.",
     "content": "\n        <h2>AI agents suffer from choice overload too</h2>\n        <p>Giving a developer agent terminal access, web searching, file editing, and databases all at once seems optimal, but it is counter-productive. With too many tool choices, agents waste tokens choosing which tools to use rather than thinking about the coding task. Decisional paralysis happens in silicon too.</p>\n        \n        <hr>\n        \n        <h2>Fewer tools yield smarter reasoning</h2>\n        <p>Applying a <strong>\"Tool Diet\"</strong> improves success rates. By provisioning only 2 or 3 critical APIs needed for the immediate sub-task, we keep decision trees small. This focuses the LLM's reasoning purely on logical verification and output quality.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

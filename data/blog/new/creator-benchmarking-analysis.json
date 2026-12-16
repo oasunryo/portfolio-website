@@ -11,5 +11,8 @@
     "title": "Benchmarking Top Tech Creators: Steve Surfing, Biz Cafe, Jay Choi",
     "description": "Dissecting visual cues, visual desk setups, and storytelling methods to design a unique brand voice.",
     "content": "\n        <h2>Decoding Successful Content Formulas</h2>\n        <p>To launch a tech channel, dissect established models and combine their visual and narrative hooks into your format.</p>\n        <hr>\n        <h2>Dissecting the Big Three</h2>\n        <ul>\n          <li><strong>Steve Surfing:</strong> Packages complex tools inside cozy, warm storytelling vlogs, reducing visual fatigue.</li>\n          <li><strong>Biz Cafe:</strong> Fast-paced edits demonstrating immediate ROI from daily software utilities.</li>\n          <li><strong>Jay Choi:</strong> Minimalist desk aesthetics and authoritative career coaching style.</li>\n        </ul>\n      "
-  }
+  },
+  "tracks": [
+    "biz"
+  ]
 }

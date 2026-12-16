@@ -11,5 +11,8 @@
     "title": "Designing a Bidirectional Google Sheets Sync AI Financial Assistant",
     "description": "How to build an automated asset ledger updated via interactive chat inputs, keeping spreadsheets synchronized.",
     "content": "\n        <h2>The Friction of Manual Ledger Updates</h2>\n        <p>Logging transactions inside cell rows gets annoying after long work shifts. We want an assistant that updates the sheet for us.</p>\n        <hr>\n        <h2>Bidirectional Synchronization Bridge</h2>\n        <p>Wiring Google Sheets API credentials to a Python bridge module enables real-time edits. Saying \"bought 10 TSMC shares at 150\" updates the holdings and cash reserves instantly.</p>\n      "
-  }
+  },
+  "tracks": [
+    "biz"
+  ]
 }

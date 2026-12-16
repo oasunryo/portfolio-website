@@ -11,5 +11,9 @@
     "title": "SEO Strategy for Engineers: Getting Recruited via Organic Google Searches",
     "description": "Configuring metadata, structured headers, and specific keyword taglines on your technical blog to attract engineering recruiters.",
     "content": "\n        <h2>Turn Your Portfolio Into an Inbound Job Funnel</h2>\n        <p>Instead of cold-emailing links, optimize your tech blog so managers looking for solutions to niche errors find your write-ups.</p>\n        <hr>\n        <h2>Technical Keyword Optimization</h2>\n        <p>Avoid generic titles like \"My Project.\" Use exact terms such as \"Cyclone II FPGA Verilog Debouncing Filter Design\" in H1 headers and meta descriptions. Registering a sitemap.xml ensures search bots crawl your write-ups.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

@@ -11,5 +11,8 @@
     "title": "Mechanical Stiffener Ring Engineering for Large-Body (>100x100mm) FC-BGA",
     "description": "Mitigating massive bending moments on ultra-large AI server packages via perimeter metal stiffener rings and high-Tg dispensing.",
     "content": "<h2>Massive Bending Moments in >100x100mm Substrates</h2>\n<p>As server AI accelerator packages expand beyond 100x100mm, thermal bending moments dwarf the intrinsic structural rigidity of organic substrates, risking total BGA solder joint shearing.</p>\n<hr>\n<h2>Perimeter Stiffener Ring Integration Steps</h2>\n<p>Mounting a solid copper or metal alloy perimeter ring provides essential mechanical reinforcement.</p>\n<ul>\n  <li><strong>Material Selection:</strong> Utilizing high thermal-conductivity Cu alloys matched to substrate expansion profiles.</li>\n  <li><strong>High-Tg Epoxy Dispensing:</strong> Applying high glass-transition temperature (Tg) structural adhesives.</li>\n  <li><strong>Thermal Curing Clamping:</strong> Applying uniform mechanical clamping force during thermal cure cycles to eliminate adhesive voids.</li>\n</ul>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

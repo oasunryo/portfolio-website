@@ -975,15 +975,17 @@ async function buildAll() {
       depthOffset: 0,
       dirRoot: ROOT,
       projects: projectsMeta.filter(p => !p.tracks || p.tracks.includes('semi')),
-      posts: allBlogPosts.filter(p => !p.tracks || p.tracks.includes('semi'))
+      posts: allBlogPosts.filter(p => Array.isArray(p.tracks) ? p.tracks.includes('semi') : true)
     },
     {
       id: 'biz',
       prefix: 'biz/',
       depthOffset: 1,
       dirRoot: bizDir,
-      projects: projectsMeta.filter(p => p.tracks && p.tracks.includes('biz')),
-      posts: allBlogPosts.filter(p => p.tracks ? p.tracks.includes('biz') : ['Career', 'Insight', 'Architecture'].includes(p.category))
+      projects: [12, 13, 14, 11, 5, 3, 10]
+        .map(id => projectsMeta.find(p => p.id === id))
+        .filter(Boolean),
+      posts: allBlogPosts.filter(p => Array.isArray(p.tracks) ? p.tracks.includes('biz') : ['Career', 'Insight', 'Architecture'].includes(p.category))
     }
   ];
 
@@ -1510,6 +1512,7 @@ async function buildAll() {
       <div style="display: flex; align-items: center; gap: 0.75rem;">
         <div class="projects-sort-container">
           <select id="projects-sort" class="sort-select-box" aria-label="Sort projects">
+            <option value="featured">${lang === 'ko' ? '추천순' : 'Featured'}</option>
             <option value="latest">${lang === 'ko' ? '최신순' : 'Latest'}</option>
             <option value="oldest">${lang === 'ko' ? '오래된순' : 'Oldest'}</option>
             <option value="alphabetical">${lang === 'ko' ? '제목순' : 'Alphabetical'}</option>

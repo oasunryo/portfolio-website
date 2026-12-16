@@ -11,5 +11,9 @@
     "title": "Version-Controlled Architecture: Introducing Mermaid.js in Markdown",
     "description": "Ditching static image mockups to write live, auto-rendering vector charts directly in raw markdown code.",
     "content": "\n        <h2>The Maintenance Pain of Image Diagrams</h2>\n        <p>Updating architecture drawings in powerpoint and re-exporting image attachments for wiki pages is tedious. Static images also block git diff tracking.</p>\n        <hr>\n        <h2>Mermaid.js: Diagrams as Code</h2>\n        <p>We declare diagram layouts using plain text within markdown files, rendering vector SVG charts via <strong>Mermaid.js</strong>.</p>\n        <pre><code>graph TD\n  A[System Client] -->|API Request| B(API Gateway)\n  B --> C{Verify Token}</code></pre>\n        <p>Because these blocks are text, they show line diffs in git and can be modified directly in the code editor, keeping documentation simple and up to date.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

@@ -11,5 +11,8 @@
     "title": "Simon Squibb-Style One-Person Business Canvas Blueprint",
     "description": "Designing knowledge business funnels by solving user career pain points and sharing the development process.",
     "content": "\n        <h2>Simon Squibb's Dream-Driven Startup Philosophy</h2>\n        <p>Simon Squibb focuses on one rule: \"Help people achieve their dreams, and solve their daily struggles through smart businesses.\"</p>\n        <hr>\n        <h2>The Knowledge Business Canvas</h2>\n        <p>Applying this model to an engineering career path: package study assets to solve career anxiety for juniors, building credit and monetization funnels.</p>\n      "
-  }
+  },
+  "tracks": [
+    "biz"
+  ]
 }

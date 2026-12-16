@@ -11,5 +11,9 @@
     "title": "Standardizing Obsidian Links via Better BibTeX Citekey Formulae",
     "description": "Configuring immutable citation keys in Zotero to prevent link rot when editing metadata or switching vaults.",
     "content": "\n        <h2>The Fragility of File-Name Links</h2>\n        <p>If your markdown references change filenames when a title gets corrected, links break. We need permanent citation keys (citekeys) to anchor references.</p>\n        <hr>\n        <h2>Configuring Better BibTeX Patterns</h2>\n        <p>In Zotero, set Better BibTeX's citation formula to: <code>auth.lower + year</code>. This automatically yields clean slugs like <code>@vaswani2017</code>, preserving stable cross-references.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

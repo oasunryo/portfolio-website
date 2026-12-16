@@ -11,5 +11,6 @@
     "title": "Filtering Out Unicode BOM and Whitespace from Sheet Parsers",
     "description": "Stripping invisible BOM headers (feff) and whitespaces during dataframe conversion to avoid ValueError exceptions.",
     "content": "\n        <h2>The Ghost in the Database: Unicode BOM</h2>\n        <p>Importing columns into Python Pandas dataframes occasionally causes KeyError, even though text in cell blocks looks identical. Invisible BOM bytes hide inside cell headers.</p>\n        <hr>\n        <h2>Implementing the Sanitize Function</h2>\n        <p>We deployed a header cleaning line: <code>[h.strip().replace('\\ufeff', '') for h in raw_headers]</code>. This cleans strings and stops value crashes.</p>\n      "
-  }
+  },
+  "tracks": []
 }

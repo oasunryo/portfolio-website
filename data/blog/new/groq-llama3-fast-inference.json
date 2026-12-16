@@ -11,5 +11,9 @@
     "title": "Building Sub-Second Summary Pipelines with Groq Llama-3 API",
     "description": "Connecting fast Groq LPU engine endpoints to parse text inputs and return abstract summaries under 500ms.",
     "content": "\n        <h2>UX Bottlenecks of Slow LLM Inference</h2>\n        <p>Even useful AI summaries degrade user experience if the interface locks up for 5 seconds waiting for standard cloud API responses.</p>\n        <hr>\n        <h2>Groq LPU API Integration</h2>\n        <p>By routing blog transcripts to the <strong>Groq LPU Engine</strong> running open-source Llama-3, generation speeds scale to hundreds of tokens per second. Complete text blocks are processed in <strong>under 400ms</strong>, delivering near-instant summarization outputs.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

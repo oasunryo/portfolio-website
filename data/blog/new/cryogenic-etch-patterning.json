@@ -11,5 +11,8 @@
     "title": "Preventing Pattern Collapse via Advanced Cryogenic Etching",
     "description": "Analyzing deep high-aspect ratio etching techniques and cryogenic freezing strategies by Lam and TEL.",
     "content": "<h2>Aspect Ratio Limits in Dry Etch</h2><p>Etching deep 3D NAND holes or High-NA EUV logic lines demands extreme aspect ratios. High-energy ions scrape side walls, causing profile bowing, throat clogging, and pattern tilting.</p><h2>Cryogenic Etching by Lam and TEL</h2><p>Lam Research and Tokyo Electron (TEL) introduce <strong>cryogenic etching</strong>, cooling the wafer chuck below -60°C to -100°C. Lower temperatures suppress spontaneous chemical reactions at the sidewalls, focusing ion impacts vertically to achieve highly anisotropic vertical profiles.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

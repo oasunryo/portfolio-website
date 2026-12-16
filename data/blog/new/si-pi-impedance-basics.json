@@ -11,5 +11,8 @@
     "title": "Signal & Power Integrity (SI-PI) Design Foundations in High-Speed Packaging",
     "description": "Understanding high-speed transmission lines, impedance matching, decoupling capacitor loops, and crosstalk reduction on package substrates.",
     "content": "\n        <h2>Traces are Transmission Lines at GHz Speeds</h2>\n        <p>When system clocks scale into GHz bands, copper lines cease to act as simple wires; they behave as distributed <strong>transmission lines</strong>. Any impedance mismatch reflects signals, degrading signal integrity (SI).</p>\n        <hr>\n        <h2>Resolving SI & PI Issues</h2>\n        <ul>\n          <li><strong>Signal Integrity (SI):</strong> Focuses on securing high eye diagram margins. Guard traces and matching 50-ohm impedances limit Crosstalk.</li>\n          <li><strong>Power Integrity (PI):</strong> Suppresses transient IR drop from simultaneous switching. Placing Decoupling Capacitors (Decaps) near the die lowers Power Distribution Network (PDN) impedance.</li>\n        </ul>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

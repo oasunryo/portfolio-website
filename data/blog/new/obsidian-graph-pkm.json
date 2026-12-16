@@ -11,5 +11,9 @@
     "title": "Ditching Folders for Backlinks: Neuro-Associative Personal Vaults",
     "description": "Building a web of notes inside Obsidian using double brackets and tags, mapping ideas like cognitive synapses.",
     "content": "\n        <h2>The Friction of Complex Folder Systems</h2>\n        <p>Choosing where to file a note is mental friction. It causes you to hesitate to write, ultimately halting your record-keeping loop.</p>\n        <hr>\n        <h2>Associative Memory Webs</h2>\n        <p>Reduce your folder hierarchy to an Inbox and Archive. Instead, use double brackets like <code>[[TSV Bonding]]</code> to connect notes. The Graph View visualizes these links, creating concept bridges.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

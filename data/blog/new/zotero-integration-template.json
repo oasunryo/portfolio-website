@@ -11,5 +11,9 @@
     "title": "Building Zotero Integration Templates for Obsidian Vaults",
     "description": "Injecting crop images directly into markdown and mapping selective PDF page URI links to jump back to sources.",
     "content": "\n        <h2>Ingesting Images and Text Simultaneously</h2>\n        <p>Copy-pasting formulas and SEM images manually wastes precious study cycles. Automated templating solves this import step.</p>\n        <hr>\n        <h2>How the Template Works</h2>\n        <p>Using Jinja2 loops inside Obsidian, the Zotero Integration plug-in grabs PDF area crops as local PNG files and embeds them via <code>![[imageRelativePath]]</code>. Appending the <code>{{zoteroSelectURI}}</code> parameter lets you click any quote to jump directly back to that exact line in Zotero.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

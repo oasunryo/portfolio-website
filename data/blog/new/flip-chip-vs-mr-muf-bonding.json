@@ -11,5 +11,8 @@
     "title": "Flip Chip Interconnects and the Rise of MR-MUF in HBM Stacking",
     "description": "Comparing traditional flip-chip bonding limits with Mass Reflow Molded Underfill (MR-MUF) in terms of thermal dissipation and assembly yields.",
     "content": "\n        <h2>Evolution of Die Interconnects and Underfill</h2>\n        <p>Flip-chip technology connects die pads to substrates directly using metal micro-bumps. After bonding, the narrow gap between the die and substrate must be filled with epoxy resin, a process known as <strong>underfill</strong>. Underfill absorbs thermomechanical stresses and shields active circuits from environmental degradation.</p>\n        <hr>\n        <h2>Limits of NCF/NCP and Rise of MR-MUF</h2>\n        <p>Conventional packaging relies on Non-Conductive Film (NCF) or paste (NCP) under thermal compression (TC) bonding. However, when stacking up to 12 DRAM layers for HBM, TC bonding extends cycle times and causes wafer warpage. <strong>Mass Reflow Molded Underfill (MR-MUF)</strong> solves this. MR-MUF stacks the dies first, melts all joints concurrently inside a mass reflow oven, and then injects a liquid compound to fill gaps and encapsulate the unit simultaneously.</p>\n        <hr>\n        <h2>Thermal Dissipation and Void Mitigation</h2>\n        <p>Compared to NCF, MR-MUF uses mold compounds blended with high-thermal-conductivity silica fillers, drastically enhancing heat dissipation. Eliminating film layering prevents micro-void formation and improves assembly throughput, making MR-MUF a dominant process for high-density stack reliability.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

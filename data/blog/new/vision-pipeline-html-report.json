@@ -11,5 +11,8 @@
     "title": "Automating Account Audits: Llama-Vision to HTML Email Pipeline",
     "description": "Parsing account screenshots using free Groq Llama-Vision APIs to trigger beautifully designed HTML financial diagnoses.",
     "content": "\n        <h2>Ditching Typing for Pure Computer Vision</h2>\n        <p>Manually keying in investment data blocks is a barrier. Automating verification via screenshots maximizes user retention.</p>\n        <hr>\n        <h2>The Vision to Email Architecture</h2>\n        <p>A folder listener detects screenshot uploads. A script triggers Groq Llama-3-Vision to convert images to JSON holdings, running calculations to dispatch a dynamic HTML balance report straight to the user's inbox.</p>\n      "
-  }
+  },
+  "tracks": [
+    "biz"
+  ]
 }

@@ -11,5 +11,8 @@
     "title": "Building a High-Output Daily Routine with Notion for Semiconductor Candidates",
     "description": "Structuring daily paper reading, cover letter polish, and technical study schedules inside Notion to combat burnout.",
     "content": "<h2>Burnout Stems from Uncontrollable Uncertainty</h2>\n<p>Receiving rejection emails drains focus. Rather than obsessing over outcomes you cannot control, focus on logging daily quantifiable inputs inside a Notion dashboard to maintain ironclad mental momentum.</p>\n<hr>\n<h2>The Ideal Candidate Daily Notion Routine</h2>\n<ul>\n  <li><strong>09:00 AM - 1st-Party Data Scan (30 mins):</strong> Bookmark one official tech whitepaper and extract 3 core metrics.</li>\n  <li><strong>02:00 PM - Conference Paper Skimming (60 mins):</strong> Perform a 3-pass skim on an IEEE paper and log notes into your database.</li>\n  <li><strong>07:00 PM - Portfolio Polish (45 mins):</strong> Refine one sentence on your 1-page portfolio deck based on newly learned terms.</li>\n</ul>\n<hr>\n<h2>Visual Progress Defeats Anxiety</h2>\n<p>Watching your daily Notion task database fill up converts job search anxiety into undeniable confidence during high-stakes technical interviews.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

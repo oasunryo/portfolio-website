@@ -11,5 +11,8 @@
     "title": "ALD (Atomic Layer Deposition) Process Mechanisms in 3D NAND Channel Hole Fabrication",
     "description": "An analysis of Atomic Layer Deposition (ALD) chemistry, self-limiting reactions, and their critical application in high-aspect-ratio 3D NAND flash memory.",
     "content": "\n        <h2>Self-Limiting Mechanisms in ALD Chemistry</h2>\n        <p>Atomic Layer Deposition (ALD) deposits ultra-thin films atomic layer by layer through sequential exposure of precursors and reactants. Unlike Chemical Vapor Deposition (CVD), ALD relies on <strong>self-limiting surface reactions</strong>, where the chemical reaction stops once all active surface sites are saturated. This enables precise thickness control at the angstrom scale.</p>\n        <hr>\n        <h2>3D NAND High-Aspect-Ratio Stacking & ALD</h2>\n        <p>As 3D NAND flash memory exceeds 200 vertical layers, the aspect ratio of memory channel holes surpasses 100:1. Depositing charge block layers, charge trap layers, and tunnel oxides inside these deep channels requires absolute thickness uniformity. ALD delivers exceptional step coverage, eliminating top-to-bottom thickness variations inside deep vias.</p>\n        <hr>\n        <h2>Process Challenges and Mitigation</h2>\n        <p>The primary constraint of ALD is its <strong>low throughput</strong> due to cyclic gas purging. Next-generation batch tools and high-speed gas delivery valves are utilized to reduce cycle time. Additionally, developing organometallic precursors that decompose fully at lower temperatures prevents impurity contamination within the films.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

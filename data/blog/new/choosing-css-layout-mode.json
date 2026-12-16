@@ -11,5 +11,9 @@
     "title": "A Decision Tree for Choosing Modern CSS Layout Modes",
     "description": "When to choose Flexbox, Grid, Subgrid, or Multi-column architectures for responsive and performant web interfaces.",
     "content": "\n        <h2>Leveraging the Browser Native Engines</h2>\n        <p>Avoid heavy media query calculations and hardcoded pixel sizes. Let the browser layout engines handle responsiveness dynamically.</p>\n        <hr>\n        <h2>Layout Selection Decision Tree</h2>\n        <ul>\n          <li><strong>1D single axis flows?</strong> ➡️ <strong>Flexbox</strong> (content-first distribution).</li>\n          <li><strong>Align nested elements across different columns/rows?</strong> ➡️ <strong>Subgrid</strong> (reconciles card contents).</li>\n          <li><strong>2D structural layouts?</strong> ➡️ <strong>Grid</strong> (skeleton-first definition).</li>\n          <li><strong>Flowing text like a newspaper?</strong> ➡️ <strong>Multi-column</strong>.</li>\n        </ul>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

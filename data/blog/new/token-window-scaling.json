@@ -11,5 +11,9 @@
     "title": "Context Window Scaling: Outperforming RAG in Personal Vaults",
     "description": "Leveraging Gemini million-token context windows to upload complete markdown notes for holistic and accurate synthesis.",
     "content": "\n        <h2>The Fragmented Limits of RAG Pipelines</h2>\n        <p>Chunking notes into vectorized bits misses global cross-references, failing when you ask to synthesize key concepts across all notebooks.</p>\n        <hr>\n        <h2>Harnessing Massive Context Windows</h2>\n        <p>Gemini's 2-million-token window lets you append dozens of markdown files as raw context directly. This ensures halluncination-free reasoning across your semester logs.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

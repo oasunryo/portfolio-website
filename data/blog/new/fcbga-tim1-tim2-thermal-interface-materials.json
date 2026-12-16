@@ -11,5 +11,8 @@
     "title": "Thermal Interface Materials (TIM1/TIM2) Engineering for High-Power FC-BGA",
     "description": "Evaluating Indium metal solders and Phase Change Materials (PCM) to eliminate thermal contact resistance in FC-BGA packages.",
     "content": "<h2>Air Pockets: The Ultimate Thermal Bottleneck</h2>\n<p>Even with advanced cooling fans, micro-roughness between silicon dies and package lids creates microscopic air gaps (thermal conductivity ~0.026 W/mK) that trap heat. Dispensing high-performance Thermal Interface Materials (TIM) is critical.</p>\n<hr>\n<h2>TIM1 vs TIM2 Classifications</h2>\n<ul>\n  <li><strong>TIM1 (Die-to-Lid):</strong> Applied directly between silicon dies and the package heat spreader. Requires extreme thermal conductivity, utilizing Indium Solder TIM1 (~86 W/mK) or polymer Phase Change Materials (PCM).</li>\n  <li><strong>TIM2 (Lid-to-Heatsink):</strong> Applied between the package lid and system heat sink, typically using thermal grease to allow field re-serviceability.</li>\n</ul>\n<hr>\n<h2>Preventing Thermal Pump-Out Defection</h2>\n<p>Repeated power cycling induces mechanical flexing that squeezes thermal grease outward—a failure mode known as Pump-Out. Applying cross-linked polymer gels prevents grease migration over long lifespans.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

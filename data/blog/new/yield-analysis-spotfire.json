@@ -11,5 +11,8 @@
     "title": "Wafer Test Yield Optimization Using TIBCO Spotfire Data Analytics",
     "description": "Using statistical visualization and bin maps in Spotfire to trace semiconductor production outliers back to faulty inline equipment steps.",
     "content": "\n        <h2>The Power of Yield Data Analytics</h2>\n        <p>Foundries generate millions of parametric test values (WAT) and Electrical Die Sorting (EDS) bin maps daily. Analyzing this data via spreadsheets is impossible. Yield engineers leverage <strong>Spotfire</strong> dashboards to stack wafer maps and uncover anomalous patterns.</p>\n        <hr>\n        <h2>Root-Cause Tracing Workflow</h2>\n        <ol>\n          <li><strong>Stacked Bin Maps:</strong> Overlaying bin coordinates reveals spatial failure modes, such as edge rings or radial damage.</li>\n          <li><strong>Multi-vari ANOVA Analysis:</strong> Splitting wafer data by tool chambers and photolithography scanners checks if specific assets correlate with defect outliers.</li>\n          <li><strong>Inline Correlation:</strong> Mapping electrical failures against physical measurements (gate oxide thickness, trace width) isolates critical process parameters.</li>\n        </ol>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

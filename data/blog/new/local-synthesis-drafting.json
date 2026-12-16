@@ -11,5 +11,9 @@
     "title": "From Literature Ingestion to Technical Drafting: A Complete Workflow",
     "description": "A 3-step writing protocol integrating bibliography notes and Obsidian Copilot to draft polished technical posts.",
     "content": "\n        <h2>Preventing the Orphan Note Problem</h2>\n        <p>Dozens of collected summaries are useless if they remain stored in isolated directories. We need to merge reading with immediate writing.</p>\n        <hr>\n        <h2>The Ingestion-to-Draft Protocol</h2>\n        <ol>\n          <li><strong>Extract:</strong> Pull structured literature notes directly into your Obsidian database.</li>\n          <li><strong>Link:</strong> Open your working draft and place bidirectional wiki-links like <code>[[@vaswani2017]]</code> to tie ideas together.</li>\n          <li><strong>Synthesize:</strong> Command Copilot: \"Read these references and outline a draft on semiconductor packaging trends.\" Copy the output and polish.</li>\n        </ol>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

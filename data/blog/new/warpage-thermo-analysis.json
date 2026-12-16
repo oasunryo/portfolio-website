@@ -11,5 +11,8 @@
     "title": "Thermo-Mechanical Warpage Failure Modes and Material Engineering",
     "description": "Analyzing warpage behavior in packages due to Coefficient of Thermal Expansion (CTE) mismatch and using Shadow Moire profiling.",
     "content": "\n        <h2>Unraveling Thermal Warpage in Layered Materials</h2>\n        <p>A semiconductor package aggregates disparate materials: Silicon (CTE ~3 ppm/°C), organic substrates (~15 ppm/°C), and Mold Compound (~10 ppm/°C). Thermal cycling through 260°C reflow ovens triggers differential expansion, resulting in bow and twist warpage.</p>\n        <hr>\n        <h2>Measuring Warpage: Shadow Moire Interferometry</h2>\n        <p>We trace out-of-plane displacement using Shadow Moire. Projecting grating patterns onto packages at high temperatures extracts Real-Time thermal profiles, charting smile (concave) and cry (convex) transitions.</p>\n        <hr>\n        <h2>Engineering Solutions for Flat Packages</h2>\n        <p>To curb warpage, layout engineers balance copper distribution within substrate layers. Selecting low-shrinkage Underfill epoxies and step-curing EMC reduces residual stress.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

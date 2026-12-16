@@ -11,5 +11,8 @@
     "title": "Achieving Atomic-Scale Precision via Atomic Layer Etching (ALE)",
     "description": "Exploring self-limiting atomic layer etch concepts and surface roughness improvements by AMAT and Lam.",
     "content": "<h2>The Atomic Tolerance Limit</h2><p>As device scaling reaches sub-2nm thresholds, traditional plasma etching damages delicate atomic grids. Precise thickness control at the monolayer level becomes mandatory, giving rise to Atomic Layer Etching (ALE).</p><h2>AMAT and Lam Research ALE Process</h2><p>ALE uses a self-limiting cyclic process: chemical adsorption of a reactant on the target surface, followed by mild physical sputtering to strip only the modified surface layer. Equipment from Applied Materials and Lam Research drastically reduces surface damage and line roughness, stabilizing sub-2nm patterning yields.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

@@ -11,5 +11,8 @@
     "title": "Single-Engineer OSMU Content Pipeline: From Second Brain to Shorts and Blog",
     "description": "Maximizing productivity by converting one engineering note into blog articles, LinkedIn insights, and 1-minute video scripts.",
     "content": "<h2>Squeezing Maximum Value from Limited Engineering Time</h2>\n<p>Engineers and students face tight time constraints. To build a strong digital presence without burning out, you must convert single study notes into multi-channel portfolio assets via a One Source Multi-Use (OSMU) pipeline.</p>\n<hr>\n<h2>The 4-Stage Content Cascade</h2>\n<ul>\n  <li><strong>Stage 1 (Source Markdown):</strong> Draft a technical summary on FC-BGA Warpage mechanics inside Obsidian.</li>\n  <li><strong>Stage 2 (Portfolio Blog):</strong> Run automated build scripts to render the markdown as a live post on your static portfolio site.</li>\n  <li><strong>Stage 3 (LinkedIn Insights):</strong> Refactor long-form paragraphs into high-impact 3-bullet points for professional networking feeds.</li>\n  <li><strong>Stage 4 (Short-form Video Script):</strong> Adapt the core takeaway into a 60-second CapCut hook script: \"Why Large Chiplet Substrates Warp During Reflow.\"</li>\n</ul>\n<hr>\n<h2>The Compound Branding Effect</h2>\n<p>A single technical study session compounds into four distinct digital assets, presenting verifiable expertise to hiring managers and industry peers alike.</p>"
-  }
+  },
+  "tracks": [
+    "biz"
+  ]
 }

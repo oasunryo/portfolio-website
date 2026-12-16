@@ -11,5 +11,8 @@
     "title": "Copywriting Rules for Threads and LinkedIn Tech Branding",
     "description": "Writing high-engagement text posts that combine career realities with practical engineering insights to drive organic shares.",
     "content": "\n        <h2>The Architecture of Text-Based Feeds</h2>\n        <p>LinkedIn and Threads audiences seek professional tips and career realities. Adapt your copywriting tone to match their reading habits.</p>\n        <hr>\n        <h2>The Copywriting Rules</h2>\n        <ul>\n          <li><strong>Clean Paragraph Splits:</strong> Eliminate excessive emoji spam. Keep lines spaced and tidy for mobile screens.</li>\n          <li><strong>Raw Real-World Value:</strong> Share daily learnings—such as OSAT warpage troubleshooting—packaged as personal tech notes.</li>\n        </ul>\n      "
-  }
+  },
+  "tracks": [
+    "biz"
+  ]
 }

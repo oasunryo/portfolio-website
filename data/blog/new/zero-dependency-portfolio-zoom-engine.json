@@ -11,5 +11,9 @@
     "title": "Building a Zero-Dependency Zoom-Scaling Canvas Renderer from Scratch",
     "description": "Implementing custom aspect-ratio scaling and transform-matrix properties using vanilla JavaScript without external web-flow engines.",
     "content": "\n        <h2>Discarding Framework Bloat for Clean Performance</h2>\n        <p>Instead of loading third-party layout libraries that bloat your bundle size, writing a custom <strong>Zero-Dependency Scaling Engine</strong> yields instant page loads.</p>\n        <hr>\n        <h2>Mathematical Resizing and Center Proportions</h2>\n        <p>By mapping layout coordinates against a virtual 1440x960 canvas and applying `ScaleRatio = Math.min(width/1440, height/960)`, we dynamically compute CSS transforms in main.js, keeping the visual board aligned on any monitor.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

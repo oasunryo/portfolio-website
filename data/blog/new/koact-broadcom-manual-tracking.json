@@ -11,5 +11,6 @@
     "title": "Manual Asset Overrides for Unfetchable Tickers",
     "description": "Coding custom pricing updates into python scripts to override broken formulas with static cell data seamlessly.",
     "content": "\n        <h2>The Challenge of Locked Pricing Fields</h2>\n        <p>Unfetchable active ETFs distort current allocations, rendering automated rebalancing calculations useless.</p>\n        <hr>\n        <h2>Custom Parameter Override Mechanism</h2>\n        <p>We built a script listener. Saying \"update Broadcom price to 28150\" instructs the backend to target the exact cell and write a static integer value, bypassing API errors.</p>\n      "
-  }
+  },
+  "tracks": []
 }

@@ -11,5 +11,8 @@
     "title": "Streamlined Paper Research Workflow Using IEEE, ECTC, and Zotero for Candidates",
     "description": "How engineering applicants can quickly skim and summarize top IEEE ECTC papers to extract high-value manufacturing insights.",
     "content": "<h2>Conference Papers Are Real-World Problem Collections</h2>\n<p>Students often assume paper reading is reserved for academia. In reality, IEEE ECTC proceedings are real-world case studies detailing how foundry engineers solved packaging yield bottlenecks.</p>\n<hr>\n<h2>3-Step Efficient Paper Reading Strategy</h2>\n<ol>\n  <li><strong>Zotero One-Click Capture:</strong> Save paper PDFs and bibtex metadata directly from Google Scholar via Zotero browser extensions.</li>\n  <li><strong>3-Pass Reading Technique:</strong><br>\n      - Pass 1 (5 mins): Read Abstract + Conclusion to identify target variables (e.g., Reflow profiles).<br>\n      - Pass 2 (10 mins): Inspect figures, SEM cross-sections, and data plots.<br>\n      - Pass 3: Extract actionable equations and process parameters.</li>\n  <li><strong>3-Sentence Executive Summaries:</strong> Record notes following: 'Root Issue → Applied Mechanism → Numerical Yield Lift.'</li>\n</ol>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

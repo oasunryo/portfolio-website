@@ -11,5 +11,8 @@
     "title": "BGA vs WLCSP: Packaging Architectures for Mobile AP and IoT Chips",
     "description": "Comparing Ball Grid Array (BGA) and Wafer-Level Chip Scale Package (WLCSP) architectures in terms of signal routing, thermal transfer, and footprint.",
     "content": "\n        <h2>Substrate Elimination Reshaping the Footprint</h2>\n        <p>Form factor constraints in mobile devices and IoT sensors have driven packaging minimization. <strong>Ball Grid Array (BGA)</strong> and <strong>Wafer Level Chip Scale Package (WLCSP)</strong> differ fundamentally on substrate use.</p>\n        <ul>\n          <li><strong>BGA:</strong> Mounts the silicon die onto a laminated PCB substrate, connecting them via wire bonding or flip-chip bumps, encapsulated in Mold Compound (EMC). Ideal for high I/O density application processors (AP).</li>\n          <li><strong>WLCSP:</strong> Routes signals directly on the wafer using Redistributed Layers (RDL) and solder bumps without a substrate. Offers the smallest footprint for PMICs and RF ICs.</li>\n        </ul>\n        <hr>\n        <h2>Thermal & Electrical Integrity</h2>\n        <p>BGA design offers flexible routing through substrate layers but introduces higher parasitic inductance. WLCSP minimizes trace loops for lower insertion loss but exposes bare silicon edges, making it fragile to dynamic drops and thermo-mechanical stress on printed boards.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

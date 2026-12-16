@@ -11,5 +11,8 @@
     "title": "Analog Frequency Crossover Networks and Load Impedance Correction",
     "description": "Designing passive LC crossover filters and matching Zobel networks to compensate for dynamic speaker impedance shifts.",
     "content": "\n        <h2>Splitting Audio Frequencies In Analog</h2>\n        <p>Speakers combine multi-driver arrays: Woofers for bass and Tweeters for treble. A passive <strong>Crossover network</strong> utilizing inductors (L) and capacitors (C) splits the source signal.</p>\n        <hr>\n        <h2>Dynamic Impedance & Zobel Compensation</h2>\n        <p>Loudspeakers are not static resistors; their impedance spikes at high frequencies due to voice coil inductance. This shifts filter cutoff points. Adding a parallel <strong>Zobel network</strong> flattens the load curve for smooth frequency transitions.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

@@ -11,5 +11,9 @@
     "title": "Single-Responsibility Tasking: Splitting Large Coding Missions",
     "description": "How to divide complex developer requirements into isolated milestones, helping AI perform perfectly on each turn.",
     "content": "\n        <h2>The Disaster of Massive Multi-tasking Prompts</h2>\n        <p>Commanding an agent to build a login page, integrate payment gateways, and setup notification hooks all in one go leads to bugs and messy outputs.</p>\n        <hr>\n        <h2>Isolate and Clean Context</h2>\n        <p>Divide tasks logically. Make the agent complete the UI mock-up first, run a compiler check, and reset the chat thread before introducing the backend integration. This saves token overhead and guarantees clean results.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

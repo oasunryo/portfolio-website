@@ -11,5 +11,8 @@
     "title": "The 1-Page Engineering Portfolio Standard for Undergraduate Students",
     "description": "Designing a high-impact 1-page project summary deck for semiconductor job applications focused on data plots and engineering outcomes.",
     "content": "<h2>Long Decks Get Ignored</h2>\n<p>Submitting a 20-slide presentation forces busy interviewers to skim aimlessly. To instantly capture attention, condense your engineering work into a 1-Page Technical Portfolio.</p>\n<hr>\n<h2>The 4 Essential Blocks of a 1-Page Portfolio</h2>\n<ol>\n  <li><strong>Header & Overview:</strong> Project title, timeline, individual contribution %, and 3 technical tags.</li>\n  <li><strong>Problem Statement & Goal:</strong> The specific engineering bottleneck targeted (e.g., 'Identifying root causes of 20% signal noise').</li>\n  <li><strong>Setup & Visual Data Plots:</strong> Equipment photos, OriginPro/Python analytical graphs, and SEM/Cadence screenshots.</li>\n  <li><strong>Outcome & Engineering Insights:</strong> Quantified achievements (e.g., 'Achieved -18dB return loss via trace tuning') and lessons learned.</li>\n</ol>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

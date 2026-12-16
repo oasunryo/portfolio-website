@@ -11,5 +11,8 @@
     "title": "Building a Personal Brand After Hours: Junior Engineer Strategies",
     "description": "Creating a digital presence beyond your day job title by archiving your learning curves and tech notes online.",
     "content": "\n        <h2>Your Brand Beyond Your Corporate Business Card</h2>\n        <p>Employment is temporary; your professional brand is permanent. Documenting your learning curves and engineering notes creates a digital paper trail that opens doors outside standard corporate ladders.</p>\n        <hr>\n        <h2>Low-Friction Tech Content Creation</h2>\n        <p>Don't wait until you are an expert. Summarize HBM papers or detail a hardware debugging case study. Publishing this logs your expertise, attracting peers and future collaborators.</p>\n      "
-  }
+  },
+  "tracks": [
+    "biz"
+  ]
 }

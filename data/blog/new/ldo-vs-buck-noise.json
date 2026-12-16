@@ -11,5 +11,8 @@
     "title": "LDO vs Buck Converters: Decoupling Noise from Sensitive Analog Rails",
     "description": "Comparing the noise spectrum, efficiency tradeoffs, and PSRR of linear LDOs against high-efficiency buck switchers.",
     "content": "\n        <h2>The Analog Power Supply Dilemma</h2>\n        <p>Power rail design balances efficiency and noise. Designers select between high-efficiency <strong>Buck Converters</strong> and low-noise <strong>LDO (Linear Regulators)</strong> based on circuit sensitivity.</p>\n        <ul>\n          <li><strong>LDO Regulators:</strong> Drop voltages via linear transistor resistance. While inefficient under high voltage differentials, they offer excellent Power Supply Rejection Ratio (PSRR) and microvolt-level ripple.</li>\n          <li><strong>Buck Converters:</strong> Convert voltages using LC energy storage and switching circuits. They deliver 90%+ efficiency but introduce high-frequency switching ripple.</li>\n        </ul>\n        <hr>\n        <h2>Implementing Hybrid Power Trees</h2>\n        <p>To power low-noise analog stages, designers use a <strong>Buck + LDO hybrid</strong> setup. The buck stage handles the primary voltage drop efficiently, while a downstream LDO filters out switching ripple for quiet analog rails.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

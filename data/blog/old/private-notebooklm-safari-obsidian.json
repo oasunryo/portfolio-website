@@ -11,5 +11,9 @@
     "title": "Building a Private Local \"NotebookLM\" on an 8GB RAM MacBook",
     "description": "How to build a low-resource private research pipeline by integrating Zotero 7, Safari, and Obsidian (Copilot + Gemini API).",
     "content": "\n        <h2>No need to exhaust your local GPU for LLM inference</h2>\n        <p>Running heavy offline models on an 8GB RAM Mac causes thermal throttling and lags your workflow. Alternatively, uploading intellectual property to third-party web apps is tedious. The solution is integrating <strong>Zotero 7, Safari, and Obsidian with Gemini APIs</strong>.</p>\n        \n        <hr>\n        \n        <h2>The 3-Step Research Loop</h2>\n        <ol>\n          <li><strong>Zotero 7 & Stoplight Reading</strong>: Save articles in Safari directly to Zotero, highlighting critical sections in Red (foundational), Yellow (citation candidate), or Green (context).</li>\n          <li><strong>Obsidian Sync</strong>: Pull annotations dynamically using Zotero integration and local CSS snippets, syncing highlighted notes directly into neat callouts.</li>\n          <li><strong>Gemini Reasoning</strong>: Wire your free Gemini 2.0 API key to Obsidian Copilot. With a 1-to-2 million token context window, Gemini reads your entire note library, generating outlines in seconds without using local memory.</li>\n        </ol>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

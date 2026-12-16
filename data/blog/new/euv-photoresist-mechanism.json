@@ -11,5 +11,8 @@
     "title": "EUV Photolithography & Photoresist Molecular Processing Mechanisms",
     "description": "Comparing Chemically Amplified Resists (CAR) and Tin-based Metal Oxide Resists (MOR) for high-resolution 13.5nm EUV patterning.",
     "content": "\n        <h2>EUV Lithography Photon Shot Noise Limits</h2>\n        <p>Transitioning from 193nm DUV to 13.5nm Extreme Ultraviolet (EUV) light enabled sub-10nm circuit features. However, higher photon energy means fewer photons land per unit area, exacerbating Photon Shot Noise and causing Line Edge Roughness (LER) anomalies.</p>\n        <hr>\n        <h2>Limits of Chemically Amplified Resists (CAR)</h2>\n        <p>CAR relies on Photoacid Generators (PAG) to trigger a chemical reaction cascade. But as pattern sizes shrink below the acid diffusion length, the borders blur, hindering fine resolution.</p>\n        <hr>\n        <h2>Metal Oxide Resists (MOR) Resolution</h2>\n        <p>Tin (Sn)-based Metal Oxide Resists (MOR) offer a solution. Lacking acid diffusion steps, MOR molecules resolve finer boundaries, acting as a sturdy mask for vertical etching profiles.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

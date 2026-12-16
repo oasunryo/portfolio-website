@@ -11,5 +11,8 @@
     "title": "Technical Crossroads: EUV Single vs. Double Patterning (DPT)",
     "description": "An analysis of the limits of 0.33 NA EUV single patterning and the transition to EUV-DPT (LELE, SADP) amid High-NA EUV delays.",
     "content": "<h2>Limits of 0.33 NA EUV Single Exposure</h2><p>ASML's 0.33 NA EUV lithography enabled single exposure patterning down to 7nm and 5nm nodes. However, as scaling pushes below 3nm, physical resolution boundaries (Rayleigh Criterion) cause pattern bridging and necking when the metal pitch drops below 30nm.</p><h2>EUV-DPT and High-NA Delays</h2><p>With high acquisition costs and ecosystem delays for next-gen 0.55 NA High-NA systems, leading foundries like TSMC and Samsung are implementing <strong>EUV Double Patterning (EUV-DPT)</strong> on existing 0.33 NA scanners. By splitting dense layouts into two separate exposure passes, they successfully extend resolution limits.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

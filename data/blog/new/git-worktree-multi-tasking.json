@@ -11,5 +11,9 @@
     "title": "Leveraging Git Worktree to Handle Emergency Hotfixes Seamlessly",
     "description": "How to create parallel working directories inside a single git repository to bypass git stash context-switching bottlenecks.",
     "content": "\n        <h2>The Overhead of Git Stash Context Switching</h2>\n        <p>Interrupting a long-running feature branch to fix an urgent production bug often involves running `git stash`, checking out branches, and reloading local setups. This flow is prone to manual errors.</p>\n        <hr>\n        <h2>Parallel Workspaces: Git Worktree</h2>\n        <p>Using `git worktree` creates multiple checkout directories linked to the same local git repository.</p>\n        <pre><code>git worktree add ../hotfix-branch-dir hotfix-branch</code></pre>\n        <p>This command checks out the target branch to a parallel folder. You can fix the bug in a separate window, push the hotfix, and delete the worktree without stashing or disrupting your primary development workspace.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

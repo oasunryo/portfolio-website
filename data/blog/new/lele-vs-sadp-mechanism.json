@@ -11,5 +11,8 @@
     "title": "LELE vs. SADP Multi-Patterning Process Comparison",
     "description": "Comparing Litho-Etch-Litho-Etch (LELE) and Self-Aligned Double Patterning (SADP) mechanisms and their yield differences.",
     "content": "<h2>Two Paths to Pitch Splitting</h2><p>Litho-Etch-Litho-Etch (LELE) and Self-Aligned Double Patterning (SADP) are the primary routes to double patterning. LELE runs two full lithography and etch steps sequentially, offering high layout design flexibility but demanding extreme overlay accuracy between the two exposures.</p><h2>The Self-Aligned Advantage of SADP</h2><p>SADP, enabled by advanced deposition and etching tools from Applied Materials and Lam Research, deposits conformable spacers on sacrificial mandrel patterns. The spacer acts as an etch mask to halve the pitch. Because it requires only a single lithography step, overlay errors are intrinsically mitigated, making SADP essential for sub-10nm pitch control.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

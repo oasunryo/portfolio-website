@@ -11,5 +11,8 @@
     "title": "Signal Integrity Optimization: Curbing Crosstalk and Insertion Loss in FC-BGA",
     "description": "Mitigating high-frequency attenuation and trace crosstalk in 112G SerDes and PCIe Gen 6 FC-BGA substrate designs.",
     "content": "<h2>High-Speed Signal Degradation Bottlenecks</h2>\n<p>As transmission speeds reach 112Gbps PAM4, FC-BGA signal traces suffer from severe Insertion Loss (attenuation) and Crosstalk (electromagnetic interference), collapsing signal Eye Diagrams.</p>\n<hr>\n<h2>Key Substrate Signal Integrity (SI) Factors</h2>\n<ul>\n  <li><strong>Ultra-Low Dk/Df ABF Dielectrics:</strong> Lowering dielectric constant (Dk) and loss tangent (Df) to minimize high-frequency signal absorption.</li>\n  <li><strong>Differential Pair Shielding:</strong> Encasing differential traces with Ground Via Fences to isolate radiated EMI.</li>\n  <li><strong>Smooth Copper Profile Control:</strong> Reducing copper surface roughness to eliminate high-frequency resistance spikes caused by the Skin Effect.</li>\n</ul>\n<hr>\n<h2>Securing Eye Margin via 3D EM Simulation</h2>\n<p>Extracting accurate S-parameters and running 3D Electro-Magnetic (EM) simulations are essential steps to guarantee open Eye Margins prior to substrate manufacturing.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

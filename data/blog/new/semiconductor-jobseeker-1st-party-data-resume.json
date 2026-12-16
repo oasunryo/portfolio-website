@@ -11,5 +11,8 @@
     "title": "Boost Resume Pass Rates Using Official 1st-Party Technical Datasheets",
     "description": "Ditch generic news summaries and harness official engineering whitepapers, tech blogs, and datasheets to craft high-impact semiconductor resumes.",
     "content": "<h2>Interviewers See Through Generic News Recaps</h2>\n<p>Most semiconductor job applicants cite mainstream news headlines or broker research when writing cover letters. However, tech recruiters reviewing hundreds of applications instantly ignore repetitive statements like 'HBM is booming in the AI era.'</p>\n<hr>\n<h2>Unlocking the Power of 1st-Party Data</h2>\n<p>The key to standing out lies in leveraging <strong>1st-Party Engineering Data</strong> published directly by target companies.</p>\n<ul>\n  <li><strong>Official Tech Blogs & Newsrooms:</strong> Deep-dive interviews and tech whitepapers from TSMC, Samsung, SK Hynix, and Amkor.</li>\n  <li><strong>Product Datasheets:</strong> Exact thermal resistance metrics, ball pitch tolerances, and package warpage specs.</li>\n  <li><strong>Conference Papers:</strong> Technical proceedings presented by corporate engineers at IEEE ECTC and ISSCC.</li>\n</ul>\n<hr>\n<h2>Actionable Resume Sentence Transformation</h2>\n<p><strong>[Generic Draft]:</strong> \"I applied to Amkor because advanced packaging is becoming crucial for HBM3E chips.\"</p>\n<p><strong>[1st-Party Enhanced Draft]:</strong> \"Driven by the 2.5x thermal resistance optimization detailed in official MR-MUF technical whitepapers, I leveraged my undergraduate ANSYS fluid dynamics experience to analyze epoxy resin flows...\"</p>\n<p>Injecting precise numbers and 1st-party technical terms instantly builds undeniable credibility.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

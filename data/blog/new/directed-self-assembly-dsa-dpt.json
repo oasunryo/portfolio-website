@@ -11,5 +11,8 @@
     "title": "Directed Self-Assembly (DSA) and DP Hybrid Patterning Trends",
     "description": "Explaining the hybrid integration of block copolymers self-assembly guided by traditional lithographic templates.",
     "content": "<h2>Breaking Physics via Chemistry: Directed Self-Assembly</h2><p>Directed Self-Assembly (DSA) uses block copolymers (BCPs) that phase-separate spontaneously into nanoscale patterns. Rather than relying solely on optical projection, chemical alignment shapes the target circuitry.</p><h2>TEL Hybrid Patterning Concept</h2><p>Leading equipment providers like Tokyo Electron (TEL) and Brewer Science deploy hybrid processes where coarse guide templates are defined by lithography (DP), and BCPs fill the template to double the density. This drastically offsets mask costs while achieving uniform sub-10nm pitch line-space arrays.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

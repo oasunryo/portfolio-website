@@ -11,5 +11,8 @@
     "title": "Short-form Content Writing Formulas for Engineering Students",
     "description": "Designing high-retention 1-minute video templates with strong opening hooks and clean subtitle chunks.",
     "content": "\n        <h2>The Ruthless 1-Second Scrolling Filter</h2>\n        <p>If your shorts do not address the viewer's personal pain points within the first 3 seconds, they swipe away instantly.</p>\n        <hr>\n        <h2>The Video Layout Blueprint</h2>\n        <ul>\n          <li><strong>3-Second Opening Hook:</strong> \"Still letting ChatGPT draft your cover letters? Here is why recruiters bin them.\"</li>\n          <li><strong>15-Second Value Show:</strong> Display the working AI tool UI running in real-time.</li>\n          <li><strong>Caption Chunk Rules:</strong> Cap subtitle lengths under 10 characters per line, never exceeding two text lines on screen.</li>\n        </ul>\n      "
-  }
+  },
+  "tracks": [
+    "biz"
+  ]
 }

@@ -478,12 +478,15 @@ function initProjectsSort() {
   if (!sortSelect || !grid) return;
 
   const cards = Array.from(grid.children);
+  cards.forEach((card, idx) => card.dataset.featuredOrder = idx);
 
   function sortProjects() {
     const sortBy = sortSelect.value;
 
     cards.sort((a, b) => {
-      if (sortBy === 'latest') {
+      if (sortBy === 'featured') {
+        return Number(a.dataset.featuredOrder) - Number(b.dataset.featuredOrder);
+      } else if (sortBy === 'latest') {
         return new Date(b.getAttribute('data-date')) - new Date(a.getAttribute('data-date'));
       } else if (sortBy === 'oldest') {
         return new Date(a.getAttribute('data-date')) - new Date(b.getAttribute('data-date'));

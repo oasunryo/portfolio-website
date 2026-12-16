@@ -11,5 +11,9 @@
     "title": "Eliminating Dark-Mode Flash (FOUC) via Blocking Head Scripts",
     "description": "Injecting inline system theme checks before browser render trees compile to prevent irritating white flashes on startup.",
     "content": "\n        <h2>The White Flash of Unstyled Content (FOUC)</h2>\n        <p>Waiting for DOMContentLoaded to check dark mode classes causes the browser to render a white screen first, followed by a sudden black inversion. This flash harms the UX.</p>\n        <hr>\n        <h2>The Solution: Inline Blocking Class Injections</h2>\n        <p>To eliminate this, place a tiny, dependency-free inline script at the top of your `<head>`. It reads localStorage and media preferences, applying classes to documentElement before rendering the body.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

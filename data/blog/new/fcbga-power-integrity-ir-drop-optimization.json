@@ -11,5 +11,8 @@
     "title": "Power Integrity and IR-Drop Suppression in High-Pinout FC-BGA Substrates",
     "description": "Engineering low-impedance Power Delivery Networks (PDN) to curb DC IR-drop in high-current AI and server chip packages.",
     "content": "<h2>The Threat of DC IR-Drop in High-Power Accelerators</h2>\n<p>Modern AI GPUs operate below 0.8V while drawing transient currents exceeding 500A. Resistance across FC-BGA copper planes induces severe DC IR-Drop, lowering supply voltages at the silicon die pads and triggering logic instability or clock throttling.</p>\n<hr>\n<h2>3 Core Power Integrity (PI) Strategies</h2>\n<ol>\n  <li><strong>Solid Power/Ground Copper Planes:</strong> Replacing discrete traces with continuous copper planes across build-up layers to minimize DC plane resistance.</li>\n  <li><strong>Embedded Decoupling Capacitors:</strong> Mounting ultra-low ESL MLCC capacitors directly beneath the substrate (Land-Side Caps) to suppress high-frequency transient noise loops.</li>\n  <li><strong>Interleaved Pinout Arrays:</strong> Alternating VDD and GND pins in a checkerboard configuration to mutual inductance cancellation and uniform current spreading.</li>\n</ol>\n<hr>\n<h2>PDN Impedance Validation via Simulation</h2>\n<p>Substrate layout engineers rely on Ansys SIwave or Cadence Sigrity to simulate DC voltage drops and AC PDN impedance profiles before releasing designs to panel fabrication.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

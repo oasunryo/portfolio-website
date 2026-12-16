@@ -11,5 +11,8 @@
     "title": "Die Attach Film (DAF) Interface Void Control in Thin Multi-Die Stacking",
     "description": "Managing bonding pressure profiles to eliminate interface voids and prevent delamination in thin memory stacks.",
     "content": "\n        <h2>Securing Thin Stacks with Die Attach Film (DAF)</h2>\n        <p>DRAM memory stacks require thin interface layers to manage package heights. <strong>Die Attach Film (DAF)</strong> is laminated onto wafer backfaces prior to dicing, acting as a solid adhesive interface between dies.</p>\n        <hr>\n        <h2>Interface Voiding and Delamination Risks</h2>\n        <p>If microscopic air pockets are trapped under the DAF during die placement, they form interface <strong>Voids</strong>. Thermal cycles expand these voids, risking delamination and open circuits.</p>\n        <hr>\n        <h2>Optimizing Force Profiles</h2>\n        <p>To eliminate voids, die bonders use multistage force profiles that ramp pressure gradually, allowing trapped air to escape. High-pressure post-bond curing runs collapse residual micro-voids.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

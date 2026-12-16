@@ -11,5 +11,9 @@
     "title": "Visual Callout Syncing via Custom CSS Highlight Snippets",
     "description": "Wiring raw HTML highlight colors to match custom Obsidian callouts with colored borders and relevant icons.",
     "content": "\n        <h2>Enhancing Visual Hierarchies</h2>\n        <p>Importing annotated text as generic quotes leaves files looking unreadable. Categorizing them visually boosts scanning efficiency.</p>\n        <hr>\n        <h2>Zotero-Colors CSS Design</h2>\n        <p>Create a <code>callout[data-callout=\"red-highlight\"]</code> configuration using CSS styling. Mapping custom RGB values and warning icons ensures critical red annotations draw the eyes first.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

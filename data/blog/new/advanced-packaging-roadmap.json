@@ -11,5 +11,8 @@
     "title": "IRDS Roadmap: Emerging Packaging Milestones Towards 2030",
     "description": "Understanding Hybrid Cu-to-Cu bonding integrations and the shift to Glass Substrates for ultra-dense packaging layers.",
     "content": "\n        <h2>Continuing Moore's Law via Packaging Innovation</h2>\n        <p>With front-end lithography scaling costs soaring, the International Roadmap for Devices and Systems (IRDS) highlights advanced packaging. Key inflection points are <strong>Hybrid Bonding</strong> and <strong>Glass Substrates</strong>.</p>\n        <hr>\n        <h2>Bumpless Connectivity: Hybrid Bonding</h2>\n        <p>Solder ball connections fail when scaled below a 10μm pitch. Hybrid bonding directly joins dielectric oxide and copper surfaces atomically, bringing pitches sub-1μm for maximum density.</p>\n        <hr>\n        <h2>The Case for Glass Substrates</h2>\n        <p>Organic substrates suffer from warp deflections at scale. Glass offers excellent flatness and low thermal expansion coefficient (CTE), enabling ultra-fine line routing and thin, high-performance designs.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

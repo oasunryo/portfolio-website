@@ -11,5 +11,8 @@
     "title": "OSAT Engineering Interview Prep: Core Packaging and Assembly Questions",
     "description": "A complete guide to technical interview questions asked by top OSAT companies (Amkor, ASE) covering Bump, Underfill, and FC-BGA processes.",
     "content": "<h2>The Distinct Focus of OSAT Technical Interviews</h2>\n<p>While IDM foundry interviews emphasize Fab front-end transistor physics, OSAT firms (Amkor, ASE, JCET) drill down on heterogeneous integration, thermal dissipation, failure analysis (FA), and assembly yield optimization.</p>\n<hr>\n<h2>TOP 4 OSAT Interview Questions & Answer Blueprints</h2>\n<ol>\n  <li><strong>Q: Differentiate Wire Bonding from Flip-Chip Interconnects.</strong><br>\n  <em>Key Points:</em> Highlight that wire bonding uses perimeter pads, while Flip-Chip utilizes area-array solder bumps, enabling 10x higher I/O density and lower signal latency.</li>\n  <li><strong>Q: Explain the Mechanism of Reflow Warpage.</strong><br>\n  <em>Key Points:</em> Frame the answer around CTE Mismatch across silicon and ABF layers, distinguishing dynamic Smile and Crying bowing shapes.</li>\n  <li><strong>Q: How Do Underfill Voids Impact Long-Term Reliability?</strong><br>\n  <em>Key Points:</em> Explain moisture trapping leading to Popcorn Effect delamination and stress concentration causing solder bump fatigue cracks.</li>\n  <li><strong>Q: Why Is ABF (Ajinomoto Build-up Film) Standard in FC-BGA Substrates?</strong><br>\n  <em>Key Points:</em> Cite superior laser micro-via drillability, high dielectric insulation, and stable low Dk/Df properties.</li>\n</ol>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

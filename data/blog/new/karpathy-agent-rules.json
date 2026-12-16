@@ -11,5 +11,9 @@
     "title": "Andrej Karpathy-Style Rules for Communicating with AI Agents",
     "description": "Stripping away conversational filler to command LLM agents via clean, structured, and predictable interfaces.",
     "content": "\n        <h2>Define the Interface, Do Not Beg</h2>\n        <p>Polite prompts like \"please do your best\" add token noise. AI agents respond far better to clear, mathematical constraints.</p>\n        <hr>\n        <h2>Three Core Rules</h2>\n        <ul>\n          <li><strong>Hard Constraints:</strong> Specify max code lines or forbidden libraries in bullet points.</li>\n          <li><strong>Single-Responsibility Goal:</strong> Tackle one feature at a time to prevent compound logical mistakes.</li>\n          <li><strong>Orchestrate, Do Not Query:</strong> Ask for summaries and options instead of letting the AI make architect decisions.</li>\n        </ul>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

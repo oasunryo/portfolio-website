@@ -11,5 +11,9 @@
     "title": "Extreme Scoping for AI Agents via Project Rules",
     "description": "Limiting context sizes and reducing token consumption to dramatically increase agent precision and coding success rates.",
     "content": "\n        <h2>The Shadow of Massive Context Windows</h2>\n        <p>Allowing an AI agent to read your entire directory wastes tokens and dilutes reasoning power. Keep the scope targeted on the task at hand.</p>\n        <hr>\n        <h2>Setting Hard Sandbox Rules</h2>\n        <p>Define rules in a configuration file like .antigravity/rules.md to block reading bulky logs, node_modules, or build directories. Focus the agent strictly on 1 to 3 files to edit.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

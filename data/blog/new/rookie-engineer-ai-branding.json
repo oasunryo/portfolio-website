@@ -11,5 +11,8 @@
     "title": "Branding \"A Semiconductor Rookie's AI Survival Log\" Career Funnel",
     "description": "Ditching broad AI theories to offer relatable, high-value career counseling for engineering students.",
     "content": "\n        <h2>The Fatigue of Tech Prophet Predictions</h2>\n        <p>Heavy industry talks leave students anxious. What students actually seek is raw advice from a junior peer who successfully landed a role.</p>\n        <hr>\n        <h2>The Rookie Persona</h2>\n        <p>Establish \"A Semiconductor Rookie's AI Survival Log\". Sharing actual daily developer flows inside OSAT engineering builds relatable mentorship channels.</p>\n      "
-  }
+  },
+  "tracks": [
+    "biz"
+  ]
 }

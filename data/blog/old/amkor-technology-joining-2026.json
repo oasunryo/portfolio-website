@@ -11,5 +11,8 @@
     "title": "Preparing to Join Global OSAT Amkor Technology",
     "description": "Reflecting on backend process packaging and testing knowledge built as an undergraduate before joining Amkor Technology Korea in July 2026.",
     "content": "\n        <h2>Semiconductor packaging is now leading performance scaling</h2>\n        <p>As front-end lithography hits physical boundaries, packaging technologies hold the key to performance boosts. I chose to join Amkor Technology Korea, a premier global OSAT leader, and have focused on laying down practical backend fundamentals.</p>\n        <p>I researched capillary dimensions in wire bonding to see how variables affect first-bond reliability, studied TSV interconnections for HBM, and modeled high-frequency signal integrity impedance matchings on PCBs.</p>\n        \n        <hr>\n        \n        <h2>My Mission at Amkor</h2>\n        <p>I will target defect rates in ultra-fine pitch bond lines under 50μm. By utilizing statistics and data tools like Spotfire and OriginPro, I aim to map parameter correlations to improve manufacturing yields, growing into a data-driven troubleshooter.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

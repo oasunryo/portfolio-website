@@ -11,5 +11,8 @@
     "title": "FOWLP Stacking Architectures and Production Yield Optimization",
     "description": "Understanding Fan-Out Wafer-Level Packaging (FOWLP) redistribution layer (RDL) processing steps and molding deflection control.",
     "content": "\n        <h2>Eliminating Substrates for Ultra-Thin Profiles</h2>\n        <p>Fan-Out Wafer-Level Packaging (FOWLP) displaces laminated PCB substrates. By molding silicon dies inside an epoxy wafer and routing electrical lines outward (Fan-Out) using fine Redistribution Layers (RDL), FOWLP minimizes package heights and path parasitics.</p>\n        <hr>\n        <h2>The FOWLP Fabrication Flow</h2>\n        <ul>\n          <li><strong>Die Placement:</strong> Verified good silicon dies are pick-and-placed onto a carrier tape with micro-meter accuracy.</li>\n          <li><strong>Molding:</strong> Liquid or granular Epoxy Mold Compound (EMC) encapsulates the discrete dies into a single reconstructed wafer.</li>\n          <li><strong>RDL Formation:</strong> Removing the carrier exposes the contact terminals, where multi-level metalization runs establish interconnections.</li>\n          <li><strong>Balling & Dicing:</strong> Solder spheres are attached to the RDL terminals before singulation into discrete chips.</li>\n        </ul>\n        <hr>\n        <h2>Curbing Die Shift and Thermo-Mechanical Warp</h2>\n        <p>FOWLP yield faces two main bottlenecks: <strong>Die Shift</strong> during molding compression and circular wafer <strong>Warpage</strong> during EMC cure cycles. Die shift causes via alignment failures, leading to open connections. Optimizing EMC chemistries and balancing curing profiles are essential to suppress these issues.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

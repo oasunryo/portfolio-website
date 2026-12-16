@@ -11,5 +11,8 @@
     "title": "FC-BGA Solder Joint Reliability: Thermal Cycling and Drop Shock Standards",
     "description": "Assessing JEDEC test standards (-40°C to 125°C) and Coffin-Manson strain-life fatigue prediction models for BGA solder joints.",
     "content": "<h2>Dual Pillars of Reliability Qualification</h2>\n<p>To ensure FC-BGA packages endure 10+ year lifespans in automotive and server environments, units must undergo rigorous JEDEC Standard Reliability Testing.</p>\n<hr>\n<h2>Key Test Conditions & Failure Modes</h2>\n<ul>\n  <li><strong>Thermal Cycling (-40°C to 125°C):</strong> Subjecting packages to 1,000+ thermal cycles induces thermo-mechanical strain, causing solder joint fatigue cracking.</li>\n  <li><strong>Drop Shock Testing (1,500G / 0.5ms):</strong> Simulating accidental drops forces dynamic board flexing, triggering brittle fractures across pad-to-IMC interfaces.</li>\n</ul>\n<hr>\n<h2>Fatigue Life Prediction via Coffin-Manson Equations</h2>\n<p>Engineers apply Coffin-Manson strain-life models to extrapolate accelerated test results into real-world operational lifespan limits.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

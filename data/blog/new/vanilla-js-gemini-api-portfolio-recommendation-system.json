@@ -11,5 +11,9 @@
     "title": "Building a Static Portfolio Recommendation Engine with Vanilla JS and Gemini API",
     "description": "A developer retrospective on creating a zero-framework static website equipped with a Gemini API embedding recommendation engine.",
     "content": "<h2>Why Build a Portfolio Without Frameworks?</h2>\n<p>While React and Next.js are popular, static portfolios benefit greatly from lightweight speed. By relying strictly on HTML5, Vanilla CSS, and Pure ES6+ JS, I achieved blazing-fast load times and zero dependency bloat.</p>\n<hr>\n<h2>Building a Gemini Embeddings Recommendation Engine</h2>\n<ul>\n  <li><strong>Gemini Embedding Integration:</strong> During build time (build.js), extract 768-dimensional vector embeddings for all technical posts.</li>\n  <li><strong>Cosine Similarity Calculation:</strong> Compute vector similarities to surface the top 3 most relevant articles automatically.</li>\n  <li><strong>Rate-Limit Handling & Disk Caching:</strong> Implement 650ms delays and filesystem caching to guarantee 100% build reliability under free-tier limits.</li>\n  <li><strong>TF-IDF Fallback:</strong> Provide local TF-IDF vector fallback when API connections are unavailable.</li>\n</ul>\n<hr>\n<h2>A Live Demonstration of Engineering Rigor</h2>\n<p>The portfolio platform itself serves as a live demonstration of software engineering skills during technical job interviews.</p>"
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

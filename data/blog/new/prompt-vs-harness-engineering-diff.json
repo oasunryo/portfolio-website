@@ -11,5 +11,9 @@
     "title": "Prompt Engineering vs Harness Engineering: Architectural Control of LLMs",
     "description": "Differentiating between soft natural language instructions and hard software constraints configured inside agent sandboxes.",
     "content": "\n        <h2>Vague Prompts Cannot Control Large Repositories</h2>\n        <p>Adding phrases like \"be concise\" is what we call <strong>Prompt Engineering</strong>. It lacks the teeth needed to control autonomous agents that modify enterprise codebases.</p>\n        <hr>\n        <h2>Harness Engineering as Hard Architectural Constraints</h2>\n        <p>Harness Engineering constructs the execution environment itself. It sets up strict workspace sandboxes, ties real-time compilers to the agent loop, and runs automatic linters after edits. Harnesses act as physical boundaries, keeping AI actions safe.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

@@ -11,5 +11,8 @@
     "title": "MCU Firmware Optimization: Implementing Interrupt-Driven Deep Sleep States",
     "description": "Structuring firmware loops around low-power wake-up interrupts rather than polling delays to extend battery lifetimes.",
     "content": "\n        <h2>Constant CPU Polling Drains Battery Life</h2>\n        <p>In low-power IoT hardware, running a busy-wait loop inside `while(1)` keeps the MCU core drawing milliamperes constantly, draining cells in days. The solution is sleeping.</p>\n        <hr>\n        <h2>Interrupt-Driven Execution Cycles</h2>\n        <p>The MCU spends 99% of its runtime in a microampere Deep Sleep state. On internal Low-Power Timer overflows or GPIO events, hardware triggers an Interrupt Service Routine (ISR) to wake up the system briefly.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

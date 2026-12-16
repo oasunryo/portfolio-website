@@ -11,5 +11,9 @@
     "title": "\"Build with, not for\": Why Human-Centered Engineering Matters",
     "description": "Focusing on solving real user inconveniences rather than showing off technical complexity.",
     "content": "\n        <h2>Speed of solving pain points beats technology hype</h2>\n        <p>My guiding rule is: <strong>\"Build with, not for.\"</strong> Developers often fall in love with complex algorithms, ignoring the user's friction. Technology holds value only when complexity is hidden, delivering a fast solution to the operator.</p>\n        \n        <hr>\n        \n        <h2>The engineer's true mindset</h2>\n        <p>Whether tracing defect trends or visualizing yield diagnostics on a factory line, creating a dashboard that machine operators can action instantly is far more impactful than pitching deep neural networks. Engineering is always about human utility.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

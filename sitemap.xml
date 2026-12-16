@@ -86,16 +86,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://junseo.site/ko/blog/creator-business-strategy-roadmap/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/creator-business-strategy-roadmap/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://junseo.site/ko/blog/fpga-verilog-digital-design/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -132,16 +122,6 @@
   </url>
   <url>
     <loc>https://junseo.site/en/blog/thinking-vs-understanding-karpathy/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/vibe-coding-to-harness-engineering/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/vibe-coding-to-harness-engineering/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -192,16 +172,6 @@
   </url>
   <url>
     <loc>https://junseo.site/en/blog/ai-tools-study-efficiency/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/ai-wealth-manager-intro/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/ai-wealth-manager-intro/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -316,52 +286,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://junseo.site/ko/blog/bom-unicode-strip-value-error/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/bom-unicode-strip-value-error/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://junseo.site/ko/blog/buck-converter-ringing-noise/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://junseo.site/en/blog/buck-converter-ringing-noise/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/capcut-draft-json-automation/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/capcut-draft-json-automation/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/capcut-json-automation-semiconductor-shorts-workflow/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/capcut-json-automation-semiconductor-shorts-workflow/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/cash-row-last-position/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/cash-row-last-position/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -406,16 +336,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://junseo.site/ko/blog/community-manager-engineer-story/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/community-manager-engineer-story/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://junseo.site/ko/blog/container-queries-fluid/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -442,26 +362,6 @@
   </url>
   <url>
     <loc>https://junseo.site/en/blog/copper-pillar-bump-electromigration/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/creator-benchmarking-analysis/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/creator-benchmarking-analysis/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/creator-brand-semiconductor-rookie/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/creator-brand-semiconductor-rookie/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -526,26 +426,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://junseo.site/ko/blog/discord-semiconductor-news-bot/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/discord-semiconductor-news-bot/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/dividend-calendar-ocr-future/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/dividend-calendar-ocr-future/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://junseo.site/ko/blog/emc-transfer-molding-parameters/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -572,16 +452,6 @@
   </url>
   <url>
     <loc>https://junseo.site/en/blog/engineer-portfolio-github-blog-personal-branding/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/etf-google-finance-na-fix/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/etf-google-finance-na-fix/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -786,26 +656,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://junseo.site/ko/blog/financial-sub-agents-orchestrator/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/financial-sub-agents-orchestrator/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/first-viral-script-mindset/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/first-viral-script-mindset/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://junseo.site/ko/blog/flip-chip-vs-mr-muf-bonding/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -862,26 +712,6 @@
   </url>
   <url>
     <loc>https://junseo.site/en/blog/git-worktree-multi-tasking/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/google-sheets-api-404-fix/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/google-sheets-api-404-fix/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/google-sheets-api-asset-management/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/google-sheets-api-asset-management/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -956,16 +786,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://junseo.site/ko/blog/human-pivot-storytelling/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/human-pivot-storytelling/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://junseo.site/ko/blog/i2c-pullup-resistor-sizing/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -982,16 +802,6 @@
   </url>
   <url>
     <loc>https://junseo.site/en/blog/ieee-ectc-paper-research-zotero-workflow-students/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/inbound-lead-magnet-strategy/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/inbound-lead-magnet-strategy/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1052,16 +862,6 @@
   </url>
   <url>
     <loc>https://junseo.site/en/blog/keyboard-ergonomics-split-layout/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/koact-broadcom-manual-tracking/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/koact-broadcom-manual-tracking/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1276,16 +1076,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://junseo.site/ko/blog/private-notebooklm-obsidian/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/private-notebooklm-obsidian/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://junseo.site/ko/blog/prompt-vs-harness-engineering-diff/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1302,26 +1092,6 @@
   </url>
   <url>
     <loc>https://junseo.site/en/blog/resource-saving-local-ai/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/rookie-engineer-ai-branding/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/rookie-engineer-ai-branding/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/running-community-retention-funnel-2001runners/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/running-community-retention-funnel-2001runners/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1386,26 +1156,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://junseo.site/ko/blog/sheet-formula-division-error/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/sheet-formula-division-error/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/shorts-production-formula-students/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/shorts-production-formula-students/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://junseo.site/ko/blog/si-pi-impedance-basics/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1426,52 +1176,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://junseo.site/ko/blog/simon-squibb-business-canvas/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/simon-squibb-business-canvas/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/single-creator-content-pipeline/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/single-creator-content-pipeline/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/single-engineer-content-pipeline-osmu/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/single-engineer-content-pipeline-osmu/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://junseo.site/ko/blog/single-responsibility-tasking/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://junseo.site/en/blog/single-responsibility-tasking/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/six-golden-rules-portfolio/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/six-golden-rules-portfolio/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1492,16 +1202,6 @@
   </url>
   <url>
     <loc>https://junseo.site/en/blog/step-sawing-blade-margin-doe-methodology/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/stevesurfing-storytelling-productivity/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/stevesurfing-storytelling-productivity/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1532,16 +1232,6 @@
   </url>
   <url>
     <loc>https://junseo.site/en/blog/tdd-agent-guardrails/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/threads-linkedin-text-branding/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/threads-linkedin-text-branding/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1592,16 +1282,6 @@
   </url>
   <url>
     <loc>https://junseo.site/en/blog/vanilla-js-gemini-api-portfolio-recommendation-system/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/blog/vision-pipeline-html-report/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/blog/vision-pipeline-html-report/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

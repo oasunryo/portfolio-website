@@ -11,5 +11,8 @@
     "title": "Mastering Technical Reverse-Questions to Impress Semiconductor Interviewers",
     "description": "How to use 1st-party engineering data to craft high-impact technical questions during the final minutes of engineering interviews.",
     "content": "<h2>The 'Final Question' Opportunity</h2>\n<p>Most candidates waste the final 'Do you have any questions for us?' segment on generic topics like work culture or training programs. In a technical interview, this moment is your highest-leverage chance to prove engineering depth.</p>\n<hr>\n<h2>The 1st-Party Reverse Question Blueprint</h2>\n<ol>\n  <li><strong>[Cite 1st-Party Data]:</strong> \"I recently read your company's whitepaper highlighting the 2.5x thermal resistance drop in TIM2 materials for FC-BGA substrates.\"</li>\n  <li><strong>[Add Personal Technical Insight]:</strong> \"During my undergraduate thermal analysis projects, I noticed a distinct tradeoff where thinning thermal interface layers increased void formation risks.\"</li>\n  <li><strong>[Ask High-Level Engineering Question]:</strong> \"In mass production, which process parameter takes priority when balancing TIM thickness against void suppression?\"</li>\n</ol>\n<hr>\n<h2>Shifting the Interview Dynamic</h2>\n<p>Asking precise technical questions transforms you from an average candidate into a peer ready to solve real engineering bottlenecks on day one.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

@@ -11,5 +11,6 @@
     "title": "From Vibe Coding to Harness Engineering: Pushing AI Coding Limits",
     "description": "Moving past lazy chat-based vibe coding to design rigorous execution sandboxes (Harnesses) that force AI agents to perform reliably.",
     "content": "\n        <h2>Natural language pleas have clear limits</h2>\n        <p>Asking an LLM chat screen to \"write this code\" is what Andrej Karpathy calls <strong>\"Vibe Coding.\"</strong> Vibe coding lifts the entry floor for non-developers, but fails to raise the execution ceiling when engineering large-scale enterprise systems, as agents repeatedly commit logic bugs.</p>\n        \n        <hr>\n        \n        <h2>Force AI agents to stay on course</h2>\n        <p>A harness acts like a horse's reins, locking the AI agent within a controlled execution sandbox. Instead of giving agents unlimited scope and vague requests, we must build automated test runners (TDD) and strict code structure guidelines. Designing constraint architectures is the modern software developer's real role.</p>\n      "
-  }
+  },
+  "tracks": []
 }

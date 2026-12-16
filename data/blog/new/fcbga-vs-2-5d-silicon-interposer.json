@@ -11,5 +11,8 @@
     "title": "FC-BGA vs 2.5D Silicon Interposer: Bandwidth and Cost-Performance Tradeoffs",
     "description": "Comparing silicon interposer architectures (TSMC CoWoS) against high-density organic FC-BGA substrates for AI accelerators.",
     "content": "<h2>Pillars of AI Processor Integration</h2>\n<p>Integrating AI logic dies alongside multi-stack HBM memories relies on two primary packaging backbones: 2.5D Silicon Interposers (e.g., TSMC CoWoS) and High-Density Organic FC-BGA Substrates.</p>\n<hr>\n<h2>Architectural and Cost Comparison</h2>\n<ul>\n  <li><strong>Line/Space Interconnect Pitch:</strong> Silicon interposers achieve sub-micron 0.8/0.8um features, supporting maximum I/O density. FC-BGA substrates operate around 5/5um limits.</li>\n  <li><strong>Manufacturing Cost:</strong> Silicon interposers require expensive wafer fab processing. FC-BGA substrates utilize large panel processing, offering superior cost-per-area scalability.</li>\n  <li><strong>Signal Delay & Parasitics:</strong> Silicon interposers minimize RC latency through ultra-short RDL runs and silicon TSVs.</li>\n</ul>\n<hr>\n<h2>Emergence of Organic Interposers (2.1D / 2.3D)</h2>\n<p>To bridge the cost gap of pure silicon interposers, manufacturers are deploying Organic Interposers—laminating micro-RDL layers directly onto FC-BGA substrates to balance high bandwidth with panel-level cost savings.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

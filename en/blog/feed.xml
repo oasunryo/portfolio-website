@@ -14,13 +14,6 @@
     <description><![CDATA[Why residual stress, Total Thickness Variation (TTV), and sub-surface damage control during backgrinding define downstream yield in stacked DRAM and NAND.]]></description>
   </item>
   <item>
-    <title><![CDATA[How Operational Structure Drove an 83.3% Renewal Rate and Brand Partnerships at 2001Runners]]></title>
-    <link>https://junseo.site/en/blog/running-community-retention-funnel-2001runners/index.html</link>
-    <guid>https://junseo.site/en/blog/running-community-retention-funnel-2001runners/index.html</guid>
-    <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[Turning an ad-hoc running crew into a structured onboarding funnel and closing collaborations with four major sports and lifestyle brands.]]></description>
-  </item>
-  <item>
     <title><![CDATA[DOE Principles for Z1/Z2 Blade Margin and Cut Depth in Dual Dicer Step Cutting]]></title>
     <link>https://junseo.site/en/blog/step-sawing-blade-margin-doe-methodology/index.html</link>
     <guid>https://junseo.site/en/blog/step-sawing-blade-margin-doe-methodology/index.html</guid>
@@ -91,13 +84,6 @@
     <description><![CDATA[Evaluating Indium metal solders and Phase Change Materials (PCM) to eliminate thermal contact resistance in FC-BGA packages.]]></description>
   </item>
   <item>
-    <title><![CDATA[Automating 1-Minute Semiconductor Tech Shorts via CapCut JSON and AI Voice]]></title>
-    <link>https://junseo.site/en/blog/capcut-json-automation-semiconductor-shorts-workflow/index.html</link>
-    <guid>https://junseo.site/en/blog/capcut-json-automation-semiconductor-shorts-workflow/index.html</guid>
-    <pubDate>Tue, 15 Sep 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[A streamlined video generation workflow using Python draft scripts and AI voice generators to output technical short-form videos.]]></description>
-  </item>
-  <item>
     <title><![CDATA[Thermal Dissipation and Power Delivery in Chiplet-based MCM FC-BGA Packages]]></title>
     <link>https://junseo.site/en/blog/fcbga-cowos-chiplet-multichip-module-thermal-dissipation/index.html</link>
     <guid>https://junseo.site/en/blog/fcbga-cowos-chiplet-multichip-module-thermal-dissipation/index.html</guid>
@@ -145,6 +131,20 @@
     <guid>https://junseo.site/en/blog/fcbga-bga-solder-joint-electromigration-imc/index.html</guid>
     <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
     <description><![CDATA[Analyzing high current-density electron wind forces causing Electromigration (EM) voiding and IMC brittle fracture in FC-BGA solder spheres.]]></description>
+  </item>
+  <item>
+    <title><![CDATA[OSAT Engineering Interview Prep: Core Packaging and Assembly Questions]]></title>
+    <link>https://junseo.site/en/blog/osat-semiconductor-packaging-interview-questions/index.html</link>
+    <guid>https://junseo.site/en/blog/osat-semiconductor-packaging-interview-questions/index.html</guid>
+    <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[A complete guide to technical interview questions asked by top OSAT companies (Amkor, ASE) covering Bump, Underfill, and FC-BGA processes.]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Underfill Dispensing Mechanics: Capillary Flow Dynamics and Void Suppression]]></title>
+    <link>https://junseo.site/en/blog/fcbga-underfill-capillary-flow-void-analysis/index.html</link>
+    <guid>https://junseo.site/en/blog/fcbga-underfill-capillary-flow-void-analysis/index.html</guid>
+    <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Investigating fluid flow dynamics under Washburn equations and root causes of trapped air voids during Flip-Chip underfill encapsulation.]]></description>
   </item>
 </channel>
 </rss>

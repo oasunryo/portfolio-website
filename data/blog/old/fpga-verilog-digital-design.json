@@ -11,5 +11,8 @@
     "title": "Verilog HDL Debouncer Design & Gate Propagation Delay Verification",
     "description": "Using a multi-stage shift register debouncer to eliminate switch bounce noise on a Cyclone II FPGA board and verifying a 5ns gate propagation delay with ModelSim.",
     "content": "\n        <h2>Physical switches are incredibly noisy</h2>\n        <p>When you press a tactile switch, the metal contacts bounce rapidly for milliseconds. On a 50MHz FPGA, this mechanical chatter is read as hundreds of rapid inputs. An analog-to-digital filtering buffer is required.</p>\n        \n        <hr>\n        \n        <h2>Debouncer Architecture & ModelSim Timing</h2>\n        <p>I designed a 3-stage D-FF shift register debouncer in Verilog HDL. It delays the switch logic until the signal remains stable for a set clock duration, suppressing mechanical bounce.</p>\n        <p>Using gate-level simulations in ModelSim, I verified a 5ns wire propagation delay, confirming how physical lines affect digital signals.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

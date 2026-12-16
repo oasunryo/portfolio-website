@@ -11,5 +11,8 @@
     "title": "Orchestrating 4 Specialized Financial Sub-agents Parallelized",
     "description": "How a financial orchestrator triggers financial, news sentiment, semiconductor industry, and trading strategy sub-agents.",
     "content": "\n        <h2>The Need for Multi-faceted Market Research</h2>\n        <p>Trading based purely on news headlines is risky. We need concurrent pipelines checking technical and macro variables simultaneously.</p>\n        <hr>\n        <h2>Orchestrator and Sub-Agent Systems</h2>\n        <p>We trigger a <strong>Financial Analyst</strong>, <strong>Sentiment Analyst</strong>, and <strong>Industry Researcher</strong> in parallel. The aggregate results route to the <strong>Trading Strategist</strong>, calculating rebalancing orders.</p>\n      "
-  }
+  },
+  "tracks": [
+    "biz"
+  ]
 }

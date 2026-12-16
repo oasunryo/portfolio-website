@@ -11,5 +11,8 @@
     "title": "FC-BGA Thermal Warpage Mechanics and CTE Mismatch Mitigation",
     "description": "Examining thermal strain differentials during reflow between silicon dies and organic ABF layers, and structural remedies for warpage.",
     "content": "<h2>Root Cause of Warpage: Coefficient of Thermal Expansion Mismatch</h2>\n<p>FC-BGA assemblies merge materials with vastly different thermal behavior: Silicon dies (CTE 2.6 ppm/°C), organic ABF dielectric layers (CTE 10-15 ppm/°C), and PCB motherboards (CTE 14-17 ppm/°C). Exposing this multi-material stack to peak 260°C reflow temperatures induces severe thermo-mechanical stress and dynamic warpage.</p>\n<hr>\n<h2>Warpage Deformation Modes: Smile vs Crying Shapes</h2>\n<ul>\n  <li><strong>Smile Warpage (Corners Up):</strong> Occurs during room-temperature cooling when the organic substrate shrinks faster than the silicon die, lifting package corners.</li>\n  <li><strong>Crying Warpage (Center Up):</strong> Convex bowing at elevated temperatures caused by thermal expansion gradients.</li>\n</ul>\n<hr>\n<h2>Engineering Solutions for Large-Body Substrates</h2>\n<p>To control warpage on >100x100mm FC-BGA substrates, packaging engineers implement three core design rules:</p>\n<ol>\n  <li><strong>Low-CTE ABF Formulations:</strong> Increasing silica filler content inside dielectric films to drop effective CTE below 8 ppm/°C.</li>\n  <li><strong>Symmetric Copper Distribution:</strong> Balancing copper trace densities across top and bottom build-up layers to equalize stress vectors.</li>\n  <li><strong>Stiffener Ring Attachment:</strong> Bonding a perimeter metal stiffener ring using high-Tg adhesive to mechanically reinforce package rigidity.</li>\n</ol>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

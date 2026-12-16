@@ -11,5 +11,8 @@
     "title": "Managing Intra-pair Skew in High-Speed Differential Signals",
     "description": "Adjusting differential trace lengths on PCBs to prevent phase shifts and secure signal integrity margins.",
     "content": "\n        <h2>Differential Noise Integrity Constraints</h2>\n        <p>High-speed interfaces (PCIe, USB, HDMI) utilize <strong>Differential Signaling</strong> (two lines with opposite phases) to suppress common-mode noise. Maintaining phase alignment requires eliminating <strong>Intra-pair Skew</strong> (arrival time delta).</p>\n        <hr>\n        <h2>Impacts of Trace Mismatches</h2>\n        <p>Mismatched trace lengths disrupt phase symmetry, converting differential signals into common-mode noise. This closes the signal eye diagram, increasing Bit Error Rates (BER) and electromagnetic emission levels.</p>\n        <hr>\n        <h2>PCB Skew Compensation Layouts</h2>\n        <p>Layout designers use <strong>Serpentine</strong> or phase tuning serpentine traces on the shorter line of the pair. This matches trace lengths within picosecond arrival targets, securing signal integrity.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

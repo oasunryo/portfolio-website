@@ -11,5 +11,9 @@
     "title": "The Limits of Vibe Coding and the Necessity of Harness Engineering",
     "description": "Moving beyond conversational code generation to design environment constraints (Harnesses) that force AI agents to perform reliably.",
     "content": "\n        <h2>The Pitfalls of Vibe Coding</h2>\n        <p>Simply asking an LLM to \"write this code\" works for tiny scripts, but fails on enterprise codebases. AI agents lose track of deep contexts and break existing structures.</p>\n        <hr>\n        <h2>What is Harness Engineering?</h2>\n        <p>Harness engineering means designing a strict runtime execution sandbox for AI. By narrowing down file access scopes and restricting available tools, we keep AI actions predictable.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

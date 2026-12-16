@@ -11,5 +11,8 @@
     "title": "Automating Semiconductor Study and Blog Publishing with Obsidian Second Brain",
     "description": "Building an automated knowledge pipeline that transforms daily paper reading and engineering study notes into static blog posts.",
     "content": "<h2>Transforming Fading Memories into Content Pipelines</h2>\n<p>Engineering study notes tucked away in isolated folders quickly lose value. To maximize retention and personal branding, engineers need a pipeline that connects study notes directly to live portfolio platforms.</p>\n<hr>\n<h2>3-Step Obsidian Second Brain Architecture</h2>\n<ul>\n  <li><strong>1. Zotero to Obsidian Sync:</strong> Automatically import IEEE paper metadata, citekeys, and annotated excerpts into markdown notes.</li>\n  <li><strong>2. PARA Structuring:</strong> Organize concepts across Projects and Resources while connecting semiconductor packaging topics via bidirectional Wikilinks.</li>\n  <li><strong>3. Automated Build Triggers:</strong> Run custom Node.js scripts (build.js) to compile markdown entries into structured blog JSON files for static website deployment.</li>\n</ul>\n<hr>\n<h2>Building Proof of Engineering Expertise</h2>\n<p>Consistently logging 15 minutes of study daily yields over 100 deep-dive blog posts, serving as verifiable proof of technical mastery during engineering job interviews.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

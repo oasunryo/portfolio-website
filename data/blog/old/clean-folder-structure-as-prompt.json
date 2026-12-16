@@ -11,5 +11,9 @@
     "title": "Folder Structure is a Giant Prompt: The Broken Windows Theory in AI Coding",
     "description": "Dirty workspace directories breed messy code generations. Why neat physical architectures dictate AI quality.",
     "content": "\n        <h2>A messy workspace guides AI to generate messy code</h2>\n        <p>If your project root is littered with temp files and inconsistent naming conventions, the AI agent will follow suit and generate poor quality code. The <strong>Broken Windows Theory</strong> applies directly to AI development. Agents absorb the workspace layout as context before beginning their task.</p>\n        \n        <hr>\n        \n        <h2>Clean files drive high-quality outputs</h2>\n        <p>Keeping directory structures logical acts as a continuous silent prompt. When an agent reads clean components and unified CSS variables, it mimics that neat coding style. Tidying up your directories is the highest leverage prompt engineering.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

@@ -11,5 +11,8 @@
     "title": "Automating 1-Minute Semiconductor Tech Shorts via CapCut JSON and AI Voice",
     "description": "A streamlined video generation workflow using Python draft scripts and AI voice generators to output technical short-form videos.",
     "content": "<h2>Cutting Video Edit Times by 90%</h2>\n<p>Manually cutting clips and aligning subtitles for short-form videos takes over 2 hours per episode. By leveraging CapCut Draft JSON Automation scripts, engineers can generate polished short-form videos in under 10 minutes.</p>\n<hr>\n<h2>3-Step Video Pipeline</h2>\n<ol>\n  <li><strong>AI Voice Generation:</strong> Export clean audio tracks from tech scripts using ElevenLabs or Vrew text-to-speech models.</li>\n  <li><strong>JSON Draft Injection:</strong> Run Python scripts to parse audio timestamps and subtitle strings, auto-generating a CapCut project file (draft_content.json).</li>\n  <li><strong>Audio Mixing & Graphic Sync:</strong> BGM is auto-leveled to -25dB while technical slide graphics swap in sync with voiceovers.</li>\n</ol>"
-  }
+  },
+  "tracks": [
+    "biz"
+  ]
 }

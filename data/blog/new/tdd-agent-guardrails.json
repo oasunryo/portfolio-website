@@ -11,5 +11,9 @@
     "title": "TDD and Automated Test Guardrails for AI Self-Correction",
     "description": "Forcing AI agents to write and run unit tests inside the terminal, creating a closed self-debugging loop before declaring completion.",
     "content": "\n        <h2>Eliminating Human-in-the-Loop Overhead</h2>\n        <p>Telling an agent to fix a bug after running the code manually wastes developer time. AI needs a self-verifying feedback loop to correct itself.</p>\n        <hr>\n        <h2>Automated Feedback Loop</h2>\n        <p>Instruct the agent to write test definitions first and execute them using the terminal. The agent analyzes test failure logs and fixes its own logic, eliminating manual verification cycles.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

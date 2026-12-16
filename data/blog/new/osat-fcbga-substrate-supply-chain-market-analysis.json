@@ -11,5 +11,8 @@
     "title": "Global FC-BGA Substrate Supply Chain: Key Manufacturers and Tech Differentiation",
     "description": "Analyzing technological competitive advantages and manufacturing capacities of Ibiden, Shinko, Unimicron, and Samsung Electro-Mechanics.",
     "content": "<h2>The Oligopolistic FC-BGA Substrate Market</h2>\n<p>Because FC-BGA substrate manufacturing demands hundreds of millions of dollars in capital expenditure and secured ABF film supplies, less than a dozen global vendors control the market.</p>\n<hr>\n<h2>Key Global Substrate Manufacturers</h2>\n<ul>\n  <li><strong>Ibiden & Shinko (Japan):</strong> Industry leaders supplying top-tier AI server clients (Nvidia, Intel) with 20+ layer ultra-high-count build-up substrates.</li>\n  <li><strong>Unimicron & Nan Ya (Taiwan):</strong> Massive volume panel capacity tightly integrated into the Taiwanese foundry packaging ecosystem.</li>\n  <li><strong>Samsung Electro-Mechanics & Daeduck (Korea):</strong> Expanding high-value server/network FC-BGA lines to capture growing AI substrate demands.</li>\n</ul>\n<hr>\n<h2>Implications for OSAT Assembly Engineers</h2>\n<p>Assembly engineers must understand the specific CTE profiles and warpage metrics of each substrate vendor to tailor reflow and underfill parameters for maximum yield.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

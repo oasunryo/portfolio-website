@@ -11,5 +11,8 @@
     "title": "Panel Level Packaging (PLP): Warpage Control in 600mm Plates",
     "description": "Overcoming the mechanical warpage limits of large square panels to capture 3x yield gains over 300mm wafer processes.",
     "content": "\n        <h2>Transitioning to Square Form Factors for Cost Reduction</h2>\n        <p><strong>Panel Level Packaging (PLP)</strong> processes large 600mm square panels. This format utilizes 95%+ of the panel surface, eliminating edge wastage found on circular wafers and boosting chip counts over 3x.</p>\n        <hr>\n        <h2>The 600mm Panel Warpage Challenge</h2>\n        <p>Scaling packaging carriers to 600mm x 600mm amplifies CTE mismatch stress, which can cause panel edges to warp by centimeters, hindering handling tools and lithography systems.</p>\n        <hr>\n        <h2>Mitigating Warpage</h2>\n        <p>Process teams implement sequential pressure molding and apply post-mold flat curing. Adding dummy copper patterns to balance metal density within the panel layers helps suppress thermal deflections.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

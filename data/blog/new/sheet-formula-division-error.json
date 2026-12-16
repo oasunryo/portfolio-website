@@ -11,5 +11,6 @@
     "title": "Fixing Division Parsing Errors in Asset Allocation Columns",
     "description": "How to redesign division formulas in Excel/Google Sheets using sum vectors instead of static dashboard total variables.",
     "content": "\n        <h2>The Fragility of Hardcoded Division Denominators</h2>\n        <p>If target weights are formatted as text string \"10.0%\" instead of decimal integers (0.10), subtraction equations fail with #VALUE! errors.</p>\n        <hr>\n        <h2>Dynamic SUM Denominator Method</h2>\n        <p>We normalized weight targets to clean floating numbers. Then, we updated the current weight column formula to divide by the vector sum <code>=J6/SUM(J$6:J$23)</code> instead of pointing to static dashboard cells.</p>\n      "
-  }
+  },
+  "tracks": []
 }

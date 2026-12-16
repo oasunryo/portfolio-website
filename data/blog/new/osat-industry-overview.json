@@ -11,5 +11,8 @@
     "title": "Global OSAT Market Trends and 2.5D/3D Advanced Stacking Solutions",
     "description": "Analyzing the OSAT supply chain landscape and 2.5D silicon interposer scaling critical for high-performance computing cards.",
     "content": "\n        <h2>The Semiconductor Value Chain and OSAT</h2>\n        <p>As IDMs and Foundries offload final processing steps, <strong>OSAT (Outsourced Semiconductor Assembly and Test)</strong> suppliers have grown vital. Integrating multi-die modules inside a single package is key to AI scaling.</p>\n        <hr>\n        <h2>2.5D Stacking and Silicon Interposers</h2>\n        <p>2.5D packaging stacks functional chiplets and HBMs side-by-side over a micro-routed Silicon Interposer. By linking micro-bumps with high spatial density, physical routing delays drop, powering high-performance hardware.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

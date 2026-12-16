@@ -11,5 +11,9 @@
     "title": "The Ultimate macOS Research Pipeline: Zotero 7 ⇄ Safari ⇄ Obsidian",
     "description": "Bridging source collection, structured metadata indexing, and local markdown formatting into a zero-friction knowledge loop.",
     "content": "\n        <h2>Zeroing Out Research Friction</h2>\n        <p>A high-performance research workflow requires seamless transitions between gathering papers and compiling study vaults. Here is our setup.</p>\n        <hr>\n        <h2>The 3-Step Pipeline</h2>\n        <ol>\n          <li><strong>Safari Zotero Connector:</strong> Save preprints and articles with metadata directly into local libraries via a single click.</li>\n          <li><strong>Zotero 7 Annotation:</strong> Read PDFs locally, highlighting concepts via categorized color tags.</li>\n          <li><strong>Obsidian Ingestion:</strong> Fetch highlights and bibliographic markdown formatted neatly through automated Zotero Integration rules.</li>\n        </ol>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

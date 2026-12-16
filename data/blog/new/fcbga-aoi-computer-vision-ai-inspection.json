@@ -11,5 +11,8 @@
     "title": "Deep Learning and Computer Vision for Automated Optical Inspection in FC-BGA",
     "description": "Deploying CNN anomaly detection models to replace rule-based AOI systems for inspecting sub-5um line/space substrate defects.",
     "content": "<h2>The Limits of Rule-Based AOI Inspection</h2>\n<p>Traditional Automated Optical Inspection (AOI) relies on pixel intensity thresholding. However, on sub-5um FC-BGA patterns, microscopic ABF surface roughness causes false-alarm rates to exceed 30%, overwhelming quality control teams.</p>\n<hr>\n<h2>AI-Powered Computer Vision Defect Classification</h2>\n<ul>\n  <li><strong>CNN Defect Classifiers:</strong> Training Convolutional Neural Networks to categorize Open, Short, Protrusion, and Pit defects with >99% accuracy.</li>\n  <li><strong>Autoencoder Anomaly Detection:</strong> Training unsupervised models purely on good substrate patterns to flag rare, unseen manufacturing anomalies.</li>\n</ul>\n<hr>\n<h2>Integrating 3D White-Light Interferometry</h2>\n<p>Combining 2D computer vision with 3D White-Light Interferometry (WSI) allows AI models to verify copper plating fill depth inside micro-vias.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

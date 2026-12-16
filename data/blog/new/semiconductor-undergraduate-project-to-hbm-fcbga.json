@@ -11,5 +11,8 @@
     "title": "Bridging Undergraduate Projects to HBM3 and FC-BGA Technical Specs",
     "description": "Connecting fundamental lab experiments in circuits, PCB layout, and materials science to high-end semiconductor packaging demands.",
     "content": "<h2>Don't Underestimate Undergraduate Lab Projects</h2>\n<p>Many students wonder how breadboard circuits or simple PCB projects relate to cutting-edge technologies like HBM3 or FC-BGA. Recruiters aren't expecting undergraduate foundry-scale projects; they are looking for engineering problem-solving rigor.</p>\n<hr>\n<h2>The 3-Step Experience Mapping Formula</h2>\n<ol>\n  <li><strong>[Extract Core Engineering Principle]:</strong> \"Optimizing heat sink layout to prevent thermal throttling in an audio amplifier design.\"</li>\n  <li><strong>[Identify Parallel Semiconductor Bottleneck]:</strong> \"Managing TIM (Thermal Interface Material) contact thermal resistance in high-power FC-BGA packages.\"</li>\n  <li><strong>[Construct Bridge Statement]:</strong> \"Applying my thermal resistance analysis from amplifier lab projects, I am prepared to optimize TIM2 coverage and thermal conductivity profiles in advanced FC-BGA packaging.\"</li>\n</ol>\n<hr>\n<h2>Keyword Alignment Guide</h2>\n<p>Map basic circuit labs to SI/PI impedance matching, 3D CAD coursework to 3D Chiplet alignment and Warpage control, and material annealing labs to Solder Joint Intermetallic Compound (IMC) growth dynamics.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

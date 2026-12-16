@@ -11,5 +11,9 @@
     "title": "The AI Design Harness: Using 4-Document Frameworks to Contain LLMs",
     "description": "Structuring execution steps in implementation plans, tasks, and walkthroughs to prevent context drifts and coding errors.",
     "content": "\n        <h2>Preventing LLM Hallucinations via Documentation Anchors</h2>\n        <p>Without structured guardrails, AI agents write messy code. A <strong>4-Document Harness</strong> establishes strict boundaries, forcing predictable completions.</p>\n        <hr>\n        <h2>Roles of the Four Control Documents</h2>\n        <p>The `implementation_plan.md` locks down the code architecture. The `task.md` serves as a real-time progress tracker. The `walkthrough.md` documents verification tests. Isolating dataset files like `newBlogPosts.js` preserves token counts, reducing API timeouts.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

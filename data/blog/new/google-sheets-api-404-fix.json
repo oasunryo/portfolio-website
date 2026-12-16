@@ -11,5 +11,6 @@
     "title": "Solving Google Sheets API 404 Errors via Spreadsheet ID Recovery",
     "description": "Bypassing web-publish hash traps by extracting the actual spreadsheet ID and provisioning service accounts.",
     "content": "\n        <h2>The Published Web Hash Trap</h2>\n        <p>Linking Python engines to a published spreadsheet link results in 404 API exceptions because web-publish URLs contain randomized hash IDs.</p>\n        <hr>\n        <h2>Targeting the Original Document ID</h2>\n        <p>Find the key located between <code>/d/</code> and <code>/edit</code> in your URL. Register this key in your scripts and invite your GCP service account email as an Editor.</p>\n      "
-  }
+  },
+  "tracks": []
 }

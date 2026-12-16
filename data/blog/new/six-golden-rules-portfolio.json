@@ -11,5 +11,6 @@
     "title": "Six Golden Rules for Operating Spreadsheet Portfolio Sheets Safely",
     "description": "Essential guidelines to prevent human modification errors from crashing backend synchronizer databases.",
     "content": "\n        <h2>Why Sheet Automation Code Breaks</h2>\n        <p>Over 90% of database crashes occur when users overwrite calculation formulas or change raw column names on their phone screens.</p>\n        <hr>\n        <h2>The Operational Rules</h2>\n        <ul>\n          <li><strong>K-Column Protection:</strong> Protect user-entered weight allocations from programmatic API overwrite runs.</li>\n          <li><strong>CASH Row is the Anchor:</strong> The cash row must sit at the absolute bottom to keep automatic summation formulas correct.</li>\n          <li><strong>Trade via Chat:</strong> Logging buying/selling through natural language prevents typing errors.</li>\n        </ul>\n      "
-  }
+  },
+  "tracks": []
 }

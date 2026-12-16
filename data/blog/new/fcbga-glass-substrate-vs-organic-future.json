@@ -11,5 +11,8 @@
     "title": "Glass Substrates vs Organic Substrates: The Future of AI Chip Packaging",
     "description": "Analyzing Glass Substrate innovations—ultra-flatness, low CTE matching, and Through Glass Vias (TGV)—over traditional ABF organic layers.",
     "content": "<h2>Hitting Physical Limits with Organic Substrates</h2>\n<p>Traditional ABF organic FC-BGA substrates flex and warp severely as package sizes surpass 100x100mm. To overcome these mechanical boundaries, industry leaders (Intel, SKC, Samsung Electro-Mechanics) are pioneering Glass Substrate technology.</p>\n<hr>\n<h2>3 Breakthrough Advantages of Glass Substrates</h2>\n<ul>\n  <li><strong>Ultra-Flat Surface:</strong> Glass provides extraordinary surface planarity, enabling sub-2um Line/Space patterning without lithographic DOF degradation.</li>\n  <li><strong>Near-Zero Warpage:</strong> Matching silicon's low CTE (3-8 ppm/°C) eliminates severe thermo-mechanical bowing during high-temperature reflow.</li>\n  <li><strong>Through Glass Vias (TGV):</strong> Laser-etched TGVs support high-aspect-ratio, micro-pitch vertical power and signal interconnects.</li>\n</ul>\n<hr>\n<h2>Overcoming Commercialization Bottlenecks: Glass Brittleness</h2>\n<p>Due to intrinsic glass brittleness, edge chipping and micro-cracking during panel singulation pose yield risks. Developing chemical edge-fortification and specialized panel handling equipment is vital to unlocking mass production.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

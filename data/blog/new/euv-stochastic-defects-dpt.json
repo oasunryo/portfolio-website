@@ -11,5 +11,8 @@
     "title": "Mitigating EUV Stochastic Defects via DP Process Splitting",
     "description": "How to handle random defect formation under photon shot noise using split double-patterning configurations.",
     "content": "<h2>The Achilles' Heel of EUV: Stochastic Effects</h2><p>As EUV features shrink, the count of incoming photons per unit area drops. This photon shot noise causes stochastic defects like localized micro-bridging, line breaks, and elevated line edge roughness (LER) due to uneven photon distribution on the photoresist.</p><h2>Defect Control via DPT Dose Distribution</h2><p>To mitigate stochastics, foundries process defect telemetry via KLA and Lasertec tools. Splitting layouts into two exposures (DPT) allows engineers to increase the exposure dose per pass, ensuring sufficient photon density to smooth out resist profiles and expand yield margins.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

@@ -11,5 +11,9 @@
     "title": "First 90 Days: Habits for Rookie Engineers to Build Credibility",
     "description": "Practical advice for newly hired engineers to manage task logs, structure questions, and optimize documentation.",
     "content": "\n        <h2>Survival Guide for the Critical Onboarding Phase</h2>\n        <p>New engineers often get bogged down in simple file formatting. However, the first 90 days establish your reputation in the team.</p>\n        <hr>\n        <h2>Three Rules for Early Career Success</h2>\n        <ol>\n          <li><strong>Organized Repositories:</strong> Keep your internal project logs clean. Being able to retrieve references instantly signals competence.</li>\n          <li><strong>Structure Questions with Options:</strong> Don't just ask \"What do I do?\" Present options: \"I evaluated options A and B. I recommend A because of reason X. Do you agree?\"</li>\n          <li><strong>Document a Daily Worklog:</strong> Spend 10 minutes recording parameters adjusted or errors resolved. This becomes your personal handbook.</li>\n        </ol>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

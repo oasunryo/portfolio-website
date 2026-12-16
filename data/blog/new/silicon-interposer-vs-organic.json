@@ -11,5 +11,8 @@
     "title": "2.5D Packaging Substrates: Silicon vs Organic Interposers",
     "description": "Evaluating high-density Silicon interposers (CoWoS-S) against fine-pitch organic RDL interposers (CoWoS-R) on performance and cost.",
     "content": "\n        <h2>The Substrate Medium Shaping Interconnect Density</h2>\n        <p>2.5D packaging arrays utilize an <strong>Interposer</strong> substrate to route sub-micron pitch traces between compute dies and HBMs. Designs select either silicon-based structures (e.g., TSMC's CoWoS-S) or organic build-up films (e.g., CoWoS-R).</p>\n        <hr>\n        <h2>Silicon Interposers: Extreme Density and Cost</h2>\n        <p>Silicon interposers employ sub-micron lithography tools, delivering routing densities for maximum bandwidth and impedance control. However, scaling interposer areas beyond the reticle limit requires stitching exposures, driving fabrication costs up.</p>\n        <hr>\n        <h2>Organic Interposers: Elasticity and Scaling</h2>\n        <p>Organic interposers leverage build-up laminates and fine-line RDL. This medium lowers cost, removes complex TSV processes, and handles warp stress well. While layout pitch margins are wider than silicon, organic solutions serve as cost-effective options for large accelerators.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

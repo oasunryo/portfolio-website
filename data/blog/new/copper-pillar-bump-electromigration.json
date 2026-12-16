@@ -11,5 +11,8 @@
     "title": "Electromigration (EM) Reliability in Copper Pillar Bumps",
     "description": "How high current densities displace copper and tin atoms, leading to bump void failures under thermal load.",
     "content": "\n        <h2>High Current Density Stress in Micro-Bumps</h2>\n        <p>Shrinking bump dimensions increases current densities per unit area. When current density exceeds $10^4 \\text{ A/cm}^2$, electron momentum transfers to metal ions, causing <strong>Electromigration (EM)</strong>.</p>\n        <hr>\n        <h2>Failure Modes: Voids and Hillocks</h2>\n        <p>At the cathode, atom depletion forms <strong>Voids</strong>, reducing contact area and spiking path resistance. At the anode, metal accumulation forms <strong>Hillocks</strong>, risking short circuits.</p>\n        <hr>\n        <h2>Engineering for EM Mitigation</h2>\n        <p>Engineers design barrier metal stacks (e.g., Nickel barriers) between the copper pillar and solder cap to limit IMC growth and shape bump geometries to distribute current flows.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

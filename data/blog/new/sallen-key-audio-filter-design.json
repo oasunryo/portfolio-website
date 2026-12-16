@@ -11,5 +11,8 @@
     "title": "Designing a 2nd-Order Sallen-Key Active Low-Pass Filter with Op-Amps",
     "description": "Deriving cut-off frequency formulations and analyzing component tolerance effects on transfer functions in audio signal paths.",
     "content": "\n        <h2>Filtering Out-of-Band Audio Noise</h2>\n        <p>To roll off high-frequency noise from audio DAC outputs, engineers choose active filters. The <strong>Sallen-Key topology</strong> balances low component counts with customizable gain settings.</p>\n        <hr>\n        <h2>Mathematical Modeling and Q-Factor Control</h2>\n        <p>Cutoff points follow $F_c = 1 / (2\\pi \\sqrt{R_1 R_2 C_1 C_2})$. Using matching resistor and capacitor values simplifies component sourcing, but requires careful tuning of feed-forward ratios to secure flat Butterworth passbands (Q=0.707).</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

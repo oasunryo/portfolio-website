@@ -11,5 +11,9 @@
     "title": "Building a Developers Second Brain in Obsidian: Principles and Tips",
     "description": "Moving away from hierarchical folder structures to link-based associative memory structures in local markdown vaults.",
     "content": "\n        <h2>The Trap of Complex Folder Structures</h2>\n        <p>Structuring notes into rigid nested folders breeds friction: \"Which directory does this note belong in?\" This hesitation halts the writing flow.</p>\n        <hr>\n        <h2>Associative Backlinks Over Folders</h2>\n        <p>Reduce folders to an Inbox and Archive. Instead, use double bracket `[[Backlinks]]` to tie relevant notes together. This builds a web of concepts that mirrors cognitive thinking.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

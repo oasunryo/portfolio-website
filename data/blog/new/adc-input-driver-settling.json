@@ -11,5 +11,8 @@
     "title": "OP-AMP Input Driver Design for High-Precision SAR ADCs",
     "description": "Calculating Charge-Kickback filter parameters and OP-AMP bandwidths to secure complete voltage settling before conversion.",
     "content": "\n        <h2>The Mechanics of SAR ADC Charge Kickback</h2>\n        <p>High-resolution Successive Approximation Register (SAR) ADCs utilize a capacitive DAC (CDAC) network to sample signals. Toggling the sampling switch triggers a <strong>Charge Kickback</strong>—a transient current spike that destabilizes the input voltage.</p>\n        <hr>\n        <h2>Securing Signal Settling Times</h2>\n        <p>The input signal must settle back to within 1/2 LSB of its true value before the conversion window closes. Designers deploy an RC low-pass filter between the driver op-amp and the ADC to absorb this current kickback and stabilize the signal.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

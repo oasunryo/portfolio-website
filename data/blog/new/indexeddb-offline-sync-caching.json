@@ -11,5 +11,9 @@
     "title": "Building Offline-First Web Apps via Browser IndexedDB Architectures",
     "description": "Designing transactional sync pipelines in IndexedDB to preserve client application state and maintain reliability during network dropouts.",
     "content": "\n        <h2>Browser Storage Trade-offs</h2>\n        <p>Modern web apps must remain functional in offline scenarios. Standard localStorage is synchronous and blocks the UI thread during heavy reads. For caching structured records, binary assets, and larger datasets, developers must utilize <strong>IndexedDB</strong>, an asynchronous transactional database.</p>\n        <hr>\n        <h2>Transactional Architecture & Network Synchronization</h2>\n        <p>IndexedDB structures records in object stores and handles writes inside database transactions. When the client is offline, all write operations queue safely within IndexedDB. When the service worker detects the navigator is online, it initiates background synchronization to push these queued mutations to the server.</p>\n        <hr>\n        <h2>Resolving Sync Conflicts</h2>\n        <p>Offline modifications introduce state divergence. Establishing deterministic conflict resolution strategies, like Last-Write-Wins (LWW) timestamping or interactive merging UI, is necessary to keep client and backend data stores synchronized without losing user inputs.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

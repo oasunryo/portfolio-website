@@ -11,5 +11,8 @@
     "title": "BGA Solder Joint Reliability: Electromigration and Intermetallic Compound Dynamics",
     "description": "Analyzing high current-density electron wind forces causing Electromigration (EM) voiding and IMC brittle fracture in FC-BGA solder spheres.",
     "content": "<h2>Electromigration Threat in High-Current Packages</h2>\n<p>When current densities across FC-BGA solder joints exceed 10^4 A/cm^2, momentum transfer from flowing electrons (Electron Wind Force) physically pushes Sn and Cu metal atoms along the current path—a failure mode known as Electromigration (EM).</p>\n<hr>\n<h2>Intermetallic Compound (IMC) Interfacial Dynamics</h2>\n<p>Solder-to-pad reflow forms Intermetallic Compounds (IMC) such as Cu6Sn5 and Cu3Sn at the interface.</p>\n<ul>\n  <li><strong>Optimal IMC Layer:</strong> Essential for establishing a strong chemical solder-to-pad bond.</li>\n  <li><strong>Excessive IMC Growth:</strong> Thermal aging thickens IMC layers, rendering the joint brittle and highly susceptible to Brittle Fracture under mechanical shock.</li>\n</ul>\n<hr>\n<h2>Mitigation via Barrier Metallurgy</h2>\n<p>Engineers apply ENEPIG (Electroless Nickel Electroless Palladium Immersion Gold) surface finishes on substrate pads to create a diffusion barrier against Cu migration, alongside Ni/Bi micro-alloyed solders to extend EM fatigue life.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

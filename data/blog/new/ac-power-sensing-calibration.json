@@ -11,5 +11,8 @@
     "title": "AC Power Sensing: Non-Contact CT Sensor Circuits and Analog Calibration",
     "description": "Designing current transformer bias networks for single-supply microcontrollers to measure high-voltage alternating currents safely.",
     "content": "\n        <h2>Safe Measurement of High-Voltage Alternating Currents</h2>\n        <p>Tapping directly into AC power lines is hazardous. Using a <strong>Current Transformer (CT) sensor</strong> leverages induction fields to scale down alternating currents proportionally, without stripping wires.</p>\n        <hr>\n        <h2>DC Biasing & ADC Sample Routines</h2>\n        <p>Because CT outputs are sinusoidal, they swing below 0V. Standard 3.3V microcontrollers cannot process negative inputs. An offset bias network shifts the AC wave midpoint to 1.65V, keeping the signal within safe boundaries.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

@@ -11,5 +11,9 @@
     "title": "The Engineer's LinkedIn Optimization Roadmap for Recruiter Visibility",
     "description": "How junior engineers can optimize LinkedIn headlines, featured project cards, and portfolio links to attract top semiconductor recruiters.",
     "content": "<h2>LinkedIn Is a Live Career Storefront</h2>\n<p>Many junior engineers create a LinkedIn account and leave it dormant. Meanwhile, global semiconductor recruiters (ASML, Lam, Applied Materials, Amkor) actively search LinkedIn daily for prospective talent.</p>\n<hr>\n<h2>4 Elements of a High-Converting Engineering Profile</h2>\n<ol>\n  <li><strong>Impactful Headline:</strong> Replace 'Student at XYZ University' with Junior Packaging Engineer | FC-BGA & SI/PI Analysis | Portfolio: junseo.site.</li>\n  <li><strong>Targeted About Section:</strong> Summarize your core skill matrix (ANSYS, Spotfire, Assembly Yield Analysis) and problem-solving focus in 3 tight paragraphs.</li>\n  <li><strong>Featured Cards:</strong> Pin direct links to your portfolio site, top technical blog articles, and presentation decks.</li>\n  <li><strong>Quantified Experience:</strong> Pair every project listing with numerical outcomes (e.g., 'Reduced simulated thermal warpage by 15%').</li>\n</ol>"
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

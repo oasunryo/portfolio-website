@@ -11,5 +11,8 @@
     "title": "Underfill Dispensing Mechanics: Capillary Flow Dynamics and Void Suppression",
     "description": "Investigating fluid flow dynamics under Washburn equations and root causes of trapped air voids during Flip-Chip underfill encapsulation.",
     "content": "<h2>The Essential Role of Underfill</h2>\n<p>In Flip-Chip assemblies, solder bump gaps between silicon dies and FC-BGA substrates measure a mere 30-50um. Injecting epoxy Underfill resin is mandatory to redistribute thermo-mechanical bump stresses and block moisture ingress.</p>\n<hr>\n<h2>Capillary Underfill (CUF) Flow Dynamics</h2>\n<p>Liquid underfill flows beneath the die driven by capillary pressure, governed by Washburn's Equation.</p>\n<ul>\n  <li><strong>Viscosity Dynamics:</strong> Higher dispense temperatures lower fluid viscosity, accelerating flow rates but risking premature epoxy gelation.</li>\n  <li><strong>Wettability & Contact Angle:</strong> Surface contamination on substrates degrades resin wettability, stalling fluid propagation.</li>\n</ul>\n<hr>\n<h2>Void Defect Categories and Remedies</h2>\n<ol>\n  <li><strong>Filler Trapping Voids:</strong> Silica filler particles within the resin clump around micro-bumps, blocking fluid fronts and trapping air pockets.</li>\n  <li><strong>Outgassing Voids:</strong> Residual substrate moisture vaporizes during dispense heating (prevented by mandatory pre-bake steps).</li>\n</ol>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

@@ -11,5 +11,8 @@
     "title": "Micro-Bump Bonding Precision and Sub-Micron Alignment in 3D Chiplet Assemblies",
     "description": "Controlling thermo-compression bonding (TCB) alignment tolerances to prevent micro-bump solder bridging on sub-30um pitch interconnects.",
     "content": "<h2>Assembly Bottlenecks of Sub-30um Micro-Bumps</h2>\n<p>As micro-bump pitches between HBM stacks and GPU dies shrink below 25um, mechanical pick-and-place precision reaches physical limits. A placement misalignment of just 2um risks severe micro-bump solder bridging.</p>\n<hr>\n<h2>Thermo-Compression Bonding (TCB) Optimization</h2>\n<p>TCB tools apply controlled heat and downward force, demanding precise calibration:</p>\n<ul>\n  <li><strong>In-situ Thermal Expansion Compensation:</strong> Real-time laser feedback compensates for bonding head tool expansion during rapid thermal ramps.</li>\n  <li><strong>Multi-Stage Force Profiling:</strong> Tapering downward bonding force during solder reflow prevents liquid solder squeeze-out.</li>\n</ul>\n<hr>\n<h2>The Ultimate Horizon: Direct Cu-Cu Hybrid Bonding</h2>\n<p>Eliminating solder bumps entirely to fuse copper pads directly at atomic levels (Hybrid Bonding) represents the future of sub-10um interconnect scaling.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

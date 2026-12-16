@@ -11,5 +11,9 @@
     "title": "Thinking Can Be Outsourced, But Understanding Cannot",
     "description": "In the Software 3.0 era where LLMs handle coding logistics, what is the irreplaceable value of a human engineer?",
     "content": "\n        <h2>Outsource the coding logistics, keep the system vision</h2>\n        <p>Andrej Karpathy delivered a powerful quote: <strong>\"Thinking can be outsourced, but Understanding cannot.\"</strong> The heavy cognitive load of writing boilerplate, fixing logic errors, and compiling data can now be shifted to AI. In 2026, AI coders write syntax faster than humans.</p>\n        \n        <hr>\n        \n        <h2>The core of real engineering</h2>\n        <p>What is left for the human engineer? It is <strong>\"Systemic Understanding.\"</strong> Why this architecture fits the business logic, how real-world safety policies map to database schemas—this cannot be delegated. Engineers who master this understanding will orchestrate teams of AI agents.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

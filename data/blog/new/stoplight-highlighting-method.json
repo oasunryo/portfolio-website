@@ -11,5 +11,9 @@
     "title": "The Stoplight Annotation Method: Speed Reading PDFs via Color Taxonomy",
     "description": "Mapping Red, Yellow, and Green highlighting markers to logical paper constructs for instant knowledge retrieval.",
     "content": "\n        <h2>The Trap of Monolithic Highlighting</h2>\n        <p>Using a single yellow marker makes it hard to distinguish core thesis statements from baseline background context when reviewing notes.</p>\n        <hr>\n        <h2>Stoplight Color Classifications</h2>\n        <ul>\n          <li><strong>🔴 Red (Stop & Process):</strong> Core thesis statements, novel findings, and fundamental mathematical formulas.</li>\n          <li><strong>🟡 Yellow (Slow Down):</strong> Complex definitions, questions for follow-ups, and raw quotes for citation.</li>\n          <li><strong>🟢 Green (Smooth Reading):</strong> Background literature reviews, historical context, and supporting examples.</li>\n        </ul>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

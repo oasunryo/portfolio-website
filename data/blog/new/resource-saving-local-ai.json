@@ -11,5 +11,9 @@
     "title": "Hardware Optimization for AI Coders: Preventing SSD Swap Wearout",
     "description": "How cloud API integrations shield low-RAM MacBooks from excessive virtual memory swapping and thermal wear.",
     "content": "\n        <h2>The Threat of Extreme SSD Swapping</h2>\n        <p>Running LLMs locally on basic hardware forces macOS to swap RAM data to the SSD, degrading your drive's life expectancy (TBW) through relentless writes.</p>\n        <hr>\n        <h2>API Integration as a Hardware Shield</h2>\n        <p>Keeping the editor lightweight while delegating reasoning to Gemini API endpoints keeps local CPU utilization near 0%, shielding your SSD from swap wearing.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

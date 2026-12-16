@@ -11,5 +11,6 @@
     "title": "Resolving Google Finance #N/A Errors on Special Active ETFs",
     "description": "Fixing cell math crashes by writing fallback substitute formulas and implementing manual updates for recalcitrant ticker targets.",
     "content": "\n        <h2>The Cascading #N/A Cell Error</h2>\n        <p>Using <code>=GOOGLEFINANCE(\"KRX:0051A0\")</code> on Korean active ETFs fails, outputting #N/A errors that break sum totals.</p>\n        <hr>\n        <h2>Building the Formula Shield</h2>\n        <p>Use <code>SUBSTITUTE</code> functions to strip the \"KRX:\" prefix automatically. For unresponsive active ETFs, we configure the sheet to accept manual pricing overrides via chat instructions.</p>\n      "
-  }
+  },
+  "tracks": []
 }

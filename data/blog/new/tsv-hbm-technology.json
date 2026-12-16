@@ -11,5 +11,8 @@
     "title": "TSV Process Mechanisms and Defect Modes in HBM Stacking",
     "description": "An analysis of Through Silicon Via (TSV) etching, deposition, plating, and bonding processes critical for High Bandwidth Memory (HBM) stacking.",
     "content": "\n        <h2>3D Stacking and TSV Dictating HBM Performance</h2>\n        <p>High Bandwidth Memory (HBM) stacks DRAM dies vertically to maximize data transfer bandwidth. Through Silicon Via (TSV) technology etches thousands of micro-channels through these dies to connect them. Compared to traditional wire bonding, TSV shortens signal paths, enabling low-power and high-speed operation.</p>\n        <hr>\n        <h2>Key TSV Process Flow</h2>\n        <ul>\n          <li><strong>Via Etching:</strong> Deep Reactive Ion Etching (DRIE) is used to drill high-aspect-ratio micro-holes uniformly into silicon.</li>\n          <li><strong>Insulation & Barrier Layer:</strong> Depositing insulation oxide (SiO2) to prevent current leakage and barrier metal (Ti/TiN) to block copper diffusion.</li>\n          <li><strong>Cu Filling:</strong> Filling vias with copper using electroplating. Precise chemistry control is required to prevent void formation.</li>\n          <li><strong>CMP & Reveal:</strong> Backside thinning grinds the wafer down to expose the buried copper vias.</li>\n        </ul>\n        <hr>\n        <h2>Defect Modes and Process Challenges</h2>\n        <p>Common failures include <strong>Cu voids</strong> in plated vias and uneven protrusion heights after CMP. Voids cause impedance mismatches at high frequencies, leading to return losses or thermo-mechanical cracking due to Coefficient of Thermal Expansion (CTE) mismatches.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

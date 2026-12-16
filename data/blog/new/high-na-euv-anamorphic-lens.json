@@ -11,5 +11,8 @@
     "title": "Anamorphic Optics and Patterning Innovation in High-NA EUV (0.55 NA)",
     "description": "Examining 0.55 NA numerical aperture changes and anamorphic lens designs utilized to bypass mask shadowing effects.",
     "content": "<h2>Optics Re-engineering for 0.55 NA</h2><p>ASML's High-NA EUV scanners elevate numerical aperture from 0.33 to 0.55, improving physical resolution down to 8nm. To bypass extreme mask shadowing caused by high light incident angles, ASML engineered <strong>anamorphic lenses</strong> with unequal magnification ratios (4x in X, 8x in Y).</p><h2>Foundry Roadmaps and Implementation</h2><p>Intel led early installations at its D1X Oregon fab, accelerating its 1.4nm (Intel 14A) roadmap. Although the anamorphic lens restricts the exposure field to half-size, the elimination of complex multi-patterning passes stabilizes overall fab throughput and process simplicity.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

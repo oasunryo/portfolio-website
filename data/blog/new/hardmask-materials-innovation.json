@@ -11,5 +11,8 @@
     "title": "Hardmask Material Innovations for High-Aspect-Ratio Etching",
     "description": "Investigating carbon hardmask technology and material shifts driven by DuPont, Merck, and Dongjin Semichem.",
     "content": "<h2>Etch Buffers in Multi-Patterning</h2><p>In DP or QP schemes, thin photoresists lack the etch selectivity to transfer deep layouts into substrates. A structural buffer, or hardmask, must be inserted beneath the resist to shield target features during prolonged plasma exposures.</p><h2>ACL and SOC Evolution by DuPont and Merck</h2><p>High-carbon <strong>Amorphous Carbon Layers (ACL)</strong> and spin-on carbon (SOC) compounds address this. Chem manufacturers like DuPont, Merck, and Dongjin Semichem formulate hardmasks with enhanced mechanical strength and etch resistance, maintaining fidelity in high-aspect structures.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

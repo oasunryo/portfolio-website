@@ -11,5 +11,8 @@
     "title": "Thermal Dissipation and Power Delivery in Chiplet-based MCM FC-BGA Packages",
     "description": "Engineering challenges of heterogeneous integration uniting GPU logic and 8+ HBM stacks onto multi-chip module FC-BGA substrates.",
     "content": "<h2>The Paradigm Shift to Chiplets</h2>\n<p>To bypass monolithic reticle limits, semiconductor designers disaggregate large dies into smaller functional Chiplets reassembled at the package level, positioning FC-BGA substrates as the ultimate integration host.</p>\n<hr>\n<h2>3 Technical Bottlenecks in MCM FC-BGA Packages</h2>\n<ul>\n  <li><strong>Localized Hotspots:</strong> GPU logic dies consume >300W, generating intense thermal gradients that risk degrading adjacent heat-sensitive HBM stacks.</li>\n  <li><strong>Non-Uniform Assembly Pressure:</strong> Bonding chiplets of varying silicon thicknesses risks uneven tilt and solder bridging.</li>\n  <li><strong>Micro-Bump Alignment:</strong> Aligning hundreds of thousands of sub-55um micro-bumps across multiple chiplets demands sub-micron placement accuracy.</li>\n</ul>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

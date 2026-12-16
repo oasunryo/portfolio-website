@@ -11,5 +11,8 @@
     "title": "How Non-Profit Community Management Enhanced My EE Collaboration Skills",
     "description": "Translating human feedback into system requirements: Lessons learned from community coordinating roles.",
     "content": "\n        <h2>Collaboration Languages Beyond Code and Circuits</h2>\n        <p>Engineering doesn't happen in a vacuum. Projects succeed when we translate technical specs to clients, line operators, and business partners. Coordinating volunteers in non-profits honed my human-centric problem-solving skills.</p>\n        <hr>\n        <h2>Translating Human Feedback into Systems</h2>\n        <p>Converting chaotic field feedback into structured system requirements for development teams taught me clear communication, a trait that makes engineers invaluable on cross-functional factory teams.</p>\n      "
-  }
+  },
+  "tracks": [
+    "biz"
+  ]
 }

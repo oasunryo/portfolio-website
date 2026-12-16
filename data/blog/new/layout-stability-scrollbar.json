@@ -11,5 +11,9 @@
     "title": "Preventing Cumulative Layout Shifts via scrollbar-gutter: stable",
     "description": "Reserving dedicated scrollbar tracks in modern CSS to stop annoying page jumps when dynamic content triggers overflow.",
     "content": "\n        <h2>The Layout Shift Caused by Dynamic Scrollbars</h2>\n        <p>When page content scales vertically, the scrollbar appears, shrinking the available viewport width and nudging centered elements sideways.</p>\n        <hr>\n        <h2>The Solution: scrollbar-gutter: stable</h2>\n        <p>Declaring <code>scrollbar-gutter: stable</code> forces browsers to reserve empty scrollbar tracks. Layout columns remain locked, ensuring zero layout shift when users load long articles.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

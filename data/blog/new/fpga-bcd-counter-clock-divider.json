@@ -11,5 +11,8 @@
     "title": "FPGA Logic Foundations: Clock Dividers and BCD Counters in Verilog",
     "description": "Slowing down 50MHz board clocks to 1Hz pulses using counter registers to drive a seven-segment digital display.",
     "content": "\n        <h2>Scaling MHz Down to Human Time</h2>\n        <p>FPGA oscillators run in the megahertz range, but humans interact with seconds. A <strong>Clock Divider</strong> counts system pulses up to a threshold to emit a slower 1Hz trigger.</p>\n        <hr>\n        <h2>Verilog BCD Decoder & Seven-Segment Pin Maps</h2>\n        <p>We build a 4-bit Binary Coded Decimal (BCD) counter that increments on 1Hz signals. A combinational decoder routes the output to the cathode pins of seven-segment displays.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

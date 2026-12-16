@@ -2,7 +2,9 @@
   "slug": "running-community-retention-funnel-2001runners",
   "date": "2026-11-11",
   "category": "Career",
-  "tracks": ["biz", "semi"],
+  "tracks": [
+    "biz"
+  ],
   "ko": {
     "title": "러닝 커뮤니티 2001Runners에서 재등록률 83.3%와 브랜드 협업을 만든 운영 구조",
     "description": "즉흥적 동호회 운영의 이탈 문제를 표준화된 온보딩 퍼널로 해결하고, 4개 스포츠·라이프스타일 브랜드 파트너십을 성사시킨 현장 기록.",

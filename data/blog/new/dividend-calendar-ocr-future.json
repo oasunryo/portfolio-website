@@ -11,5 +11,6 @@
     "title": "Future Roadmap: Dividend Calendars and Mobile OCR Screenshot Ingestion",
     "description": "Designing automated dividend trackers and leveraging Llama-Vision to sync portfolios directly from MTS screenshots.",
     "content": "\n        <h2>Scaling the Asset Manager Capabilities</h2>\n        <p>With basic ledger sync running, we layout the blueprints for next-generation automated finance modules.</p>\n        <hr>\n        <h2>Two Key Roadmap Milestones</h2>\n        <ul>\n          <li><strong>Dividend Calendars:</strong> Processing payout records to plot monthly passive income dashboards automatically.</li>\n          <li><strong>MTS Screenshot OCR:</strong> Uploading account captures to chat, letting Llama-Vision parse stock values to run snapshot sync routines immediately.</li>\n        </ul>\n      "
-  }
+  },
+  "tracks": []
 }

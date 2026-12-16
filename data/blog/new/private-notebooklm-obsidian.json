@@ -11,5 +11,6 @@
     "title": "Building a Private Local \"NotebookLM\" on an 8GB RAM MacBook",
     "description": "Linking your Obsidian knowledge base to free Gemini API endpoints to build a resource-friendly private brain.",
     "content": "\n        <h2>The Physical Limits of Local LLM Hardware</h2>\n        <p>Hosting models locally on an 8GB memory MacBook causes thermal throttling. We need a low-impact hybrid architecture.</p>\n        <hr>\n        <h2>Obsidian Copilot + Gemini API</h2>\n        <p>Wire your free Gemini API key into the Obsidian Copilot plugin. Offloading computing to Google Cloud servers saves your MacBook RAM while executing fast QA search across your entire vault.</p>\n      "
-  }
+  },
+  "tracks": []
 }

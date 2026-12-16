@@ -11,5 +11,8 @@
     "title": "Warm Tech Storytelling: Applying Steve Surfing Cozy Formats",
     "description": "Transforming dry software tutorials into comforting storytelling blogs using warm studio lighting and relaxed narration.",
     "content": "\n        <h2>The Enemy of Tech Content: Dry Screens</h2>\n        <p>Reading code documentation over recorded screen captures causes viewers to bounce instantly. Technical logs must carry emotional hooks.</p>\n        <hr>\n        <h2>Cozy Production Variables</h2>\n        <p>Use warm ambient background lights, low-volume Lo-Fi acoustic tracks, and a conversational narration style. Frame learning as a relaxing ritual.</p>\n      "
-  }
+  },
+  "tracks": [
+    "biz"
+  ]
 }

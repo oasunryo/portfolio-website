@@ -11,5 +11,9 @@
     "title": "Component-Driven Layouts via Modern CSS Container Queries",
     "description": "Designing modular elements that adapt their styles based on parent box widths instead of global viewport media queries.",
     "content": "\n        <h2>The Limit of Global Media Queries</h2>\n        <p>Viewport queries measure whole-screen widths. They cannot detect local width shifts, such as when a main article column narrows due to sidebar toggles.</p>\n        <hr>\n        <h2>Container Queries (Baseline 2023)</h2>\n        <p>Declaring <code>container-type: inline-size</code> on a wrapper enables descendants to query its local width via <code>@container</code>. Components become self-contained units that style themselves correctly wherever they are dropped.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

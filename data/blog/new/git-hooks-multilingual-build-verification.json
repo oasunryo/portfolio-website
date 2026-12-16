@@ -11,5 +11,9 @@
     "title": "Automating Multilingual Static Build Verification via Git Hooks",
     "description": "Implementing pre-commit hooks to automatically validate file integrity and relative path resolution in a multilingual static compilation system.",
     "content": "\n        <h2>Path Resolution Risks in Static Multilingual Sites</h2>\n        <p>In a compiled static environment with multiple languages, swapping relative paths dynamically based on page depth is error-prone. Committing modified templates without testing the compiler output can lead to broken links or missing CSS stylesheets in production.</p>\n        <hr>\n        <h2>Local Validation with Git Hooks and Husky</h2>\n        <p>Deploying <strong>Git Hooks</strong> lets developers catch layout issues locally before pushing code. By linking the compiler script `node build.js` to a `pre-commit` hook, the system aborts the commit if the compiler throws an error. This ensures broken configurations never enter the repository history.</p>\n        <hr>\n        <h2>Integration with CI/CD Pipelines</h2>\n        <p>While local hooks secure individual workstations, integrating the same compilation checks into GitHub Actions provides an extra layer of defense. Automating compiler checks in the pull request phase guarantees that multilingual static files maintain correct routing and structure.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

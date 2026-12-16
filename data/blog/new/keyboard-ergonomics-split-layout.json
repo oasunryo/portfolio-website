@@ -11,5 +11,9 @@
     "title": "Split Ergonomic Keyboards: An Engineering Approach to RSI Prevention",
     "description": "How split board physical layouts and tenting angles prevent shoulder rolling and carpal tunnel syndrome.",
     "content": "\n        <h2>The Chronic Typing Strain of Engineers</h2>\n        <p>Programming long hours on standard keyboards forces hands inward, causing shoulder rolling and ulnar deviation of the wrist. This stress accumulates as Repetitive Strain Injury (RSI).</p>\n        <hr>\n        <h2>Anatomy of a Split Layout</h2>\n        <p>Split keyboards physically separate the left and right halves, allowing users to keep wrists straight and shoulders open. Tenting angles elevate the inner edges to match natural forearm resting angles, relieving muscle strain.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

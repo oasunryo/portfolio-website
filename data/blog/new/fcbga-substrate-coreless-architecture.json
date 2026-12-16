@@ -11,5 +11,8 @@
     "title": "FC-BGA Substrate Fundamentals and Core-less Architectural Trends",
     "description": "Analyzing the Build-up layers of FC-BGA substrates for AI server chips and the engineering tradeoffs of Core-less processing.",
     "content": "<h2>Role and Build-up Structure of FC-BGA Substrates</h2>\n<p>Flip-Chip Ball Grid Array (FC-BGA) substrates serve as the electrical and mechanical bridge connecting micro-pitch silicon dies with wide-pitch system PCBs. Using high-density Ajinomoto Build-up Film (ABF), multi-layer circuits are sequentially laminated onto a core dielectric layer to support tens of thousands of I/Os.</p>\n<hr>\n<h2>Conventional Core vs Core-less Substrates</h2>\n<p>Traditional FC-BGA designs rely on a central rigid core layer with Plated Through Holes (PTH). However, high-frequency signal degradation and thickness constraints have driven the industry toward <strong>Core-less Substrates</strong>.</p>\n<ul>\n  <li><strong>Path Parasitic Reduction:</strong> Eliminating PTH vias drastically lowers parasitic inductance, boosting high-speed signal integrity.</li>\n  <li><strong>Ultra-thin Form Factor:</strong> Overall substrate height drops by 30-50%, enabling ultra-dense chiplet integration.</li>\n  <li><strong>Thermo-mechanical Warpage Risk:</strong> Without the structural core, selecting low-CTE ABF materials is critical to prevent substrate warping during reflow.</li>\n</ul>\n<hr>\n<h2>Next-Generation Substrate Roadmap</h2>\n<p>As AI processors push package dimensions past 100x100mm, mastering fine laser via drilling and line/space scaling below 10/10um inside Core-less layers defines modern substrate manufacturing leadership.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

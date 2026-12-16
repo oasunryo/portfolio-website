@@ -14,13 +14,6 @@
     <description><![CDATA[HBM과 고적층 NAND 시대에 전공정과 후공정의 경계가 허물어지며 중요해진 박막 웨이퍼 잔류 응력, TTV 균일도 및 핸들링 수율 관리 포인트.]]></description>
   </item>
   <item>
-    <title><![CDATA[러닝 커뮤니티 2001Runners에서 재등록률 83.3%와 브랜드 협업을 만든 운영 구조]]></title>
-    <link>https://junseo.site/ko/blog/running-community-retention-funnel-2001runners/index.html</link>
-    <guid>https://junseo.site/ko/blog/running-community-retention-funnel-2001runners/index.html</guid>
-    <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[즉흥적 동호회 운영의 이탈 문제를 표준화된 온보딩 퍼널로 해결하고, 4개 스포츠·라이프스타일 브랜드 파트너십을 성사시킨 현장 기록.]]></description>
-  </item>
-  <item>
     <title><![CDATA[Dual Dicer Step Cutting에서 Z1/Z2 Blade 폭 마진과 절삭 깊이 DOE 설계 원리]]></title>
     <link>https://junseo.site/ko/blog/step-sawing-blade-margin-doe-methodology/index.html</link>
     <guid>https://junseo.site/ko/blog/step-sawing-blade-margin-doe-methodology/index.html</guid>
@@ -91,13 +84,6 @@
     <description><![CDATA[고발열 AI 실리콘 다이 상단과 히트싱크 사이의 열저항을 극소화하는 TIM1(Indium / Phase Change)과 TIM2 재료 분석.]]></description>
   </item>
   <item>
-    <title><![CDATA[CapCut JSON 자동화와 AI 목소리로 제작하는 1분 반도체 기술 숏폼 템플릿]]></title>
-    <link>https://junseo.site/ko/blog/capcut-json-automation-semiconductor-shorts-workflow/index.html</link>
-    <guid>https://junseo.site/ko/blog/capcut-json-automation-semiconductor-shorts-workflow/index.html</guid>
-    <pubDate>Tue, 15 Sep 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[텍스트 대본만 입력하면 CapCut 자막 타임라인과 BGM 레벨이 자동 조절되는 기술 숏폼 비디오 생산성 오토메이션 노하우.]]></description>
-  </item>
-  <item>
     <title><![CDATA[CoWoS & Chiplet 아키텍처에 필수적인 FC-BGA 멀티칩 모듈(MCM) 패키징]]></title>
     <link>https://junseo.site/ko/blog/fcbga-cowos-chiplet-multichip-module-thermal-dissipation/index.html</link>
     <guid>https://junseo.site/ko/blog/fcbga-cowos-chiplet-multichip-module-thermal-dissipation/index.html</guid>
@@ -145,6 +131,20 @@
     <guid>https://junseo.site/ko/blog/fcbga-bga-solder-joint-electromigration-imc/index.html</guid>
     <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
     <description><![CDATA[고전류 밀도 환경에서 솔더 볼 계면에 형성되는 IMC(Intermetallic Compound) 상과 일렉트로마이그레이션(EM)으로 인한 금속 원자 이동 결함.]]></description>
+  </item>
+  <item>
+    <title><![CDATA[OSAT 기업(앰코, ASE 등) 기술 면접 완벽 대비: 전공정 vs 후공정 핵심 족보]]></title>
+    <link>https://junseo.site/ko/blog/osat-semiconductor-packaging-interview-questions/index.html</link>
+    <guid>https://junseo.site/ko/blog/osat-semiconductor-packaging-interview-questions/index.html</guid>
+    <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[글로벌 OSAT 파운드리 기업 채용 면접에서 자주 나오는 Bump, Wire Bonding, Underfill, FC-BGA 관련 실전 면접 질문 모음 및 답변 프레임워크.]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Underfill Dispensing 공정에서의 Capillary Flow 및 Void 결함 분석]]></title>
+    <link>https://junseo.site/ko/blog/fcbga-underfill-capillary-flow-void-analysis/index.html</link>
+    <guid>https://junseo.site/ko/blog/fcbga-underfill-capillary-flow-void-analysis/index.html</guid>
+    <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Flip-Chip 본딩 후 다이와 기판 사이의 미세 갭을 메우는 언더필 수지의 모세관 유동 메커니즘과 보이드(Void) 발생 원인 규명.]]></description>
   </item>
 </channel>
 </rss>

@@ -11,5 +11,9 @@
     "title": "Study Hack: Learning Complex Engineering Concepts 10x Faster with AI Agents",
     "description": "How to use AI assistants to generate dynamic Q&As and run active recall loops for solid-state physics and packaging tests.",
     "content": "\n        <h2>Ditch the Passive Reading Mentality</h2>\n        <p>Highlighting textbook pages blindly is inefficient. Instead, transform AI agents into personal interactive professors using structured prompts.</p>\n        <hr>\n        <h2>The AI Pair Learning Routine</h2>\n        <p>Provide the AI with your course syllabus and ask: \"Act as a strict professor. Probe my knowledge on chapter 3, flag my logical gaps, and challenge my answers.\" This active recall loop builds solid mental models fast.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi",
+    "biz"
+  ]
 }

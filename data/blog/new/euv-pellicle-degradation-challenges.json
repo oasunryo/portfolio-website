@@ -11,5 +11,8 @@
     "title": "EUV Pellicle Degradation and Reliability Under DPT Exposures",
     "description": "How high-throughput double patterning loads affect pellicle degradation, and new material answers.",
     "content": "<h2>Shielding Masks in EUV Scanners</h2><p>EUV masks are prone to particle contamination. The <strong>pellicle</strong>, a thin membrane suspended above the photomask, keeps contaminants out of focus. With DPT doubling the exposure frequency on a single mask, pellicle duty cycles have surged.</p><h2>Thermal Wear and Material Innovations</h2><p>EUV light generates intense heat (above 1200°C) on the membrane. FST and Mitsui Chemicals engineer silicon carbide (SiC) and carbon nanotube (CNT) pellicles. These achieve over 80% EUV transmissivity while mitigating thermal deformation and oxidation during high-throughput runs.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

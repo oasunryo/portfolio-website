@@ -11,5 +11,8 @@
     "title": "Fine Pitch Patterning and mSAP Process Innovations in High-Density Substrates",
     "description": "Analyzing Modified Semi-Additive Process (mSAP) techniques to overcome undercut defect limits on sub-10um Line/Space patterns.",
     "content": "<h2>Overcoming Etch Undercut: Subtractive vs mSAP</h2>\n<p>Conventional subtractive processing etches thick copper foils, but fails below 20um Line/Space (L/S) due to severe <strong>Undercut defects</strong>. To fabricate fine-pitch interconnects on FC-BGA substrates, manufacturers rely on the Modified Semi-Additive Process (mSAP).</p>\n<hr>\n<h2>Step-by-Step mSAP Process Flow</h2>\n<ol>\n  <li><strong>Seed Layer Deposition:</strong> Thin electroless copper (~1um) is deposited over the ABF dielectric substrate.</li>\n  <li><strong>Dry Film Photolithography:</strong> Dry Film Resist (DFR) is laminated, exposed, and developed to define circuit channels.</li>\n  <li><strong>Copper Electroplating:</strong> High-purity copper is electroplated inside the photoresist trenches with micro-meter precision.</li>\n  <li><strong>DFR Stripping & Seed Etch:</strong> DFR is stripped away, followed by a rapid flash-etch to dissolve the thin seed layer without damaging circuit traces.</li>\n</ol>\n<hr>\n<h2>Scaling Challenges Below 5/5um Line/Space</h2>\n<p>Pushing circuit scaling below 5/5um risks trace delamination due to reduced interfacial adhesion. Engineering nanometer-scale surface roughness on ABF dielectrics while managing ultra-thin seed layer etching is critical to maintaining pattern integrity.</p>"
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

@@ -11,5 +11,8 @@
     "title": "Epoxy Mold Compound (EMC) Transfer Molding: Defect Prevention and Parameters",
     "description": "Controlling pressure, clamp forces, and viscosity limits to suppress wire sweep and void failures in mold processes.",
     "content": "\n        <h2>Encapsulating Silicon via Transfer Molding</h2>\n        <p>Semiconductor packaging uses Epoxy Mold Compound (EMC) to seal silicon chips. In <strong>Transfer Molding</strong>, solid EMC pellets are liquefied under high heat and injected under pressure into mold cavities.</p>\n        <hr>\n        <h2>Key Mold Process Parameters</h2>\n        <ul>\n          <li><strong>Transfer Speed & Pressure:</strong> The rate at which liquid EMC is pushed into the cavity. Excessive speed causes wire deflection (<strong>Wire Sweep</strong>), while low speed risks pre-cure solidification.</li>\n          <li><strong>Mold Curing Temperature:</strong> Typically set between 170°C and 180°C, managing EMC cross-linking speeds and viscosity windows.</li>\n          <li><strong>Clamping Force:</strong> High mechanical clamping forces hold mold halves closed to prevent resin leaks (<strong>Flash</strong>).</li>\n        </ul>\n        <hr>\n        <h2>Preventing Sticking Defects</h2>\n        <p>Regular maintenance runs mold release pellets through cavities to clean metal surfaces, preventing epoxy adhesion failures during ejection cycles.</p>\n      "
-  }
+  },
+  "tracks": [
+    "semi"
+  ]
 }

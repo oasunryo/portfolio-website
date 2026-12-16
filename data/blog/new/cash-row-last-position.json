@@ -11,5 +11,6 @@
     "title": "Keeping the CASH Row at the Bottom for Summation Integrity",
     "description": "Why inserts must occur above the cash baseline to preserve automatic Excel range calculations.",
     "content": "\n        <h2>The Boundary Limits of SUM Ranges</h2>\n        <p>Setting <code>=SUM(J6:J22)</code> means inserting new stock holdings underneath page row 22 excludes them from total assets calculations.</p>\n        <hr>\n        <h2>Dynamic Range Preservation</h2>\n        <p>The CASH row acts as a permanent range anchor. Always insert new stock lines directly above the CASH row, forcing the SUM boundaries to auto-expand.</p>\n      "
-  }
+  },
+  "tracks": []
 }
