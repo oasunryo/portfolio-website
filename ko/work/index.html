@@ -95,7 +95,7 @@
     </a>
     <header style="margin-bottom: 1.75rem;">
       <h1 style="font-family: var(--font-sans); font-size: 2.2rem; font-weight: 600; margin-bottom: 0.4rem;">실무 기록</h1>
-      <p style="font-size: 1.05rem; color: var(--text-secondary);">Amkor Technology Korea · 기술부문 기술1팀 (Updated 2026-12-16)</p>
+      <p style="font-size: 1.05rem; color: var(--text-secondary);">Amkor Technology Korea · 기술부문 기술1팀 (Updated 2026-12-17)</p>
     </header>
 
     <div class="nda-banner">보안 준수 안내: 본 페이지의 모든 실무 기록은 사내 보안 및 NDA 규정을 준수하여 고객사명, 디바이스 코드, 내부 레시피 수치를 완전히 비식별화하고 공학적 원리와 개인의 업무 체계·성찰 중심으로 정리했습니다.</div>
@@ -287,12 +287,41 @@
       <div class="worklog-tags-container" style="display: flex; gap: 0.5rem; margin-bottom: 1.1rem; flex-wrap: wrap;">
         <button class="tag-filter-btn active" data-tag="all">전체</button>
 <button class="tag-filter-btn" data-tag="Customer DRI">Customer DRI</button>
+<button class="tag-filter-btn" data-tag="Failure Analysis">Failure Analysis</button>
 <button class="tag-filter-btn" data-tag="Audit & Communication">Audit & Communication</button>
 <button class="tag-filter-btn" data-tag="Process DOE">Process DOE</button>
 <button class="tag-filter-btn" data-tag="Standardization">Standardization</button>
       </div>
       <div class="worklog-list">
         
+        <article class="worklog-card" data-tag="Customer DRI">
+          <div class="worklog-card-meta">
+            <span class="worklog-tag">Customer DRI</span>
+            <time class="worklog-date">2026-12-16</time>
+          </div>
+          <h3 class="worklog-card-title">메일 발송에서 끝내지 않는 현장 실물 확인과 대면 팔로업</h3>
+          <div class="worklog-grid">
+            <div class="worklog-row"><strong>상황</strong>치공구 공통성이 의심되는 외관 이슈를 유관 공정에 메일로 공유했으나, 현장 확인이 지연되면서 후속 인계 단계에서 홀드 문의가 재발한 상황.</div>
+            <div class="worklog-row"><strong>실행</strong>즉시 현장에 내려가 실물 자재의 눌림·변형 여부를 직접 육안 및 계측으로 대조 확인해 불필요한 지연을 막고, 긴급 이슈는 메일 발송 직후 담당 리더를 직접 찾아가 닫는 기준을 세움.</div>
+            <div class="worklog-row"><strong>회고</strong>업무에서 메일을 보냈다는 사실과 상대방에게 전달되어 조치가 끝났다는 사실은 전혀 다르며, 발로 뛰는 대면 확인이 가장 확실한 리스크 차단임을 체득함.</div>
+          </div>
+        </article>
+      
+
+        <article class="worklog-card" data-tag="Failure Analysis">
+          <div class="worklog-card-meta">
+            <span class="worklog-tag">Failure Analysis</span>
+            <time class="worklog-date">2026-12-15</time>
+          </div>
+          <h3 class="worklog-card-title">비파괴 검사 이상 징후를 성분 분석 데이터와 사양 기준으로 판정하기</h3>
+          <div class="worklog-grid">
+            <div class="worklog-row"><strong>상황</strong>초음파 비파괴 검사에서 방열 소재 내부 필러 응집 의심 패턴이 관찰되어 양불 판정과 원인 분리가 필요했던 상황.</div>
+            <div class="worklog-row"><strong>실행</strong>감으로 보류하거나 단정하지 않고 단면 관찰 및 SEM·EDX 성분 분석 결과를 확보한 뒤, 원자재 사양 기준선 및 과거 유사 이력과 대조해 객관적인 판정 근거를 정리함.</div>
+            <div class="worklog-row"><strong>회고</strong>품질 의사결정은 막연한 우려가 아니라 계측 장비가 보여주는 물리적 증거와 명확한 스펙 기준선 위에서 내려져야 함을 재확인함.</div>
+          </div>
+        </article>
+      
+
         <article class="worklog-card" data-tag="Customer DRI">
           <div class="worklog-card-meta">
             <span class="worklog-tag">Customer DRI</span>

@@ -7,6 +7,13 @@
   <language>ko-KR</language>
   <atom:link href="https://junseo.site/ko/blog/feed.xml" rel="self" type="application/rss+xml" />
   <item>
+    <title><![CDATA[메일을 보냈다는 것과 문제가 닫혔다는 것의 차이: 현장에서 배운 팔로업의 기준]]></title>
+    <link>https://junseo.site/ko/blog/closing-the-loop-beyond-email-in-field-ops/index.html</link>
+    <guid>https://junseo.site/ko/blog/closing-the-loop-beyond-email-in-field-ops/index.html</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[유관 부서 협업 과정에서 비동기 문서 전달만 믿다 겪은 지연을 통해 정리한 현장 대면 확인과 솔직한 커뮤니케이션 원칙.]]></description>
+  </item>
+  <item>
     <title><![CDATA[고적층 메모리 패키징에서 Thin Wafer Warpage와 Backgrinding TTV 제어가 수율에 미치는 영향]]></title>
     <link>https://junseo.site/ko/blog/memory-packaging-warpage-and-yield-control/index.html</link>
     <guid>https://junseo.site/ko/blog/memory-packaging-warpage-and-yield-control/index.html</guid>
@@ -138,13 +145,6 @@
     <guid>https://junseo.site/ko/blog/osat-semiconductor-packaging-interview-questions/index.html</guid>
     <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
     <description><![CDATA[글로벌 OSAT 파운드리 기업 채용 면접에서 자주 나오는 Bump, Wire Bonding, Underfill, FC-BGA 관련 실전 면접 질문 모음 및 답변 프레임워크.]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Underfill Dispensing 공정에서의 Capillary Flow 및 Void 결함 분석]]></title>
-    <link>https://junseo.site/ko/blog/fcbga-underfill-capillary-flow-void-analysis/index.html</link>
-    <guid>https://junseo.site/ko/blog/fcbga-underfill-capillary-flow-void-analysis/index.html</guid>
-    <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[Flip-Chip 본딩 후 다이와 기판 사이의 미세 갭을 메우는 언더필 수지의 모세관 유동 메커니즘과 보이드(Void) 발생 원인 규명.]]></description>
   </item>
 </channel>
 </rss>

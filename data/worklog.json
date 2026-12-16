@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "company": "Amkor Technology Korea",
     "team": {
       "ko": "기술부문 기술1팀",
@@ -149,6 +149,40 @@
     }
   ],
   "logs": [
+    {
+      "date": "2026-12-16",
+      "tag": "Customer DRI",
+      "tracks": ["semi", "biz"],
+      "ko": {
+        "title": "메일 발송에서 끝내지 않는 현장 실물 확인과 대면 팔로업",
+        "context": "치공구 공통성이 의심되는 외관 이슈를 유관 공정에 메일로 공유했으나, 현장 확인이 지연되면서 후속 인계 단계에서 홀드 문의가 재발한 상황.",
+        "action": "즉시 현장에 내려가 실물 자재의 눌림·변형 여부를 직접 육안 및 계측으로 대조 확인해 불필요한 지연을 막고, 긴급 이슈는 메일 발송 직후 담당 리더를 직접 찾아가 닫는 기준을 세움.",
+        "reflection": "업무에서 메일을 보냈다는 사실과 상대방에게 전달되어 조치가 끝났다는 사실은 전혀 다르며, 발로 뛰는 대면 확인이 가장 확실한 리스크 차단임을 체득함."
+      },
+      "en": {
+        "title": "Closing the Loop Beyond Email: On-Site Verification and Face-to-Face Follow-Up",
+        "context": "An email alert regarding a suspected fixture-related cosmetic issue went unread on the floor, leading to a hold inquiry during downstream handoff.",
+        "action": "Inspected physical units directly on the line to rule out recurring deformation and established a personal rule to follow up critical emails with immediate in-person alignment.",
+        "reflection": "Sending an email is not the same as closing an issue—walking to the floor and confirming face-to-face is the fastest way to prevent downstream bottlenecks."
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "tag": "Failure Analysis",
+      "tracks": ["semi"],
+      "ko": {
+        "title": "비파괴 검사 이상 징후를 성분 분석 데이터와 사양 기준으로 판정하기",
+        "context": "초음파 비파괴 검사에서 방열 소재 내부 필러 응집 의심 패턴이 관찰되어 양불 판정과 원인 분리가 필요했던 상황.",
+        "action": "감으로 보류하거나 단정하지 않고 단면 관찰 및 SEM·EDX 성분 분석 결과를 확보한 뒤, 원자재 사양 기준선 및 과거 유사 이력과 대조해 객관적인 판정 근거를 정리함.",
+        "reflection": "품질 의사결정은 막연한 우려가 아니라 계측 장비가 보여주는 물리적 증거와 명확한 스펙 기준선 위에서 내려져야 함을 재확인함."
+      },
+      "en": {
+        "title": "Grounding Non-Destructive Inspection Anomalies in SEM/EDX Data and Material Specs",
+        "context": "Acoustic inspection flagged a suspected filler-clustering pattern inside a thermal interface material, requiring clear disposition criteria.",
+        "action": "Cross-checked cross-sectional microscopy and SEM/EDX elemental analysis against raw-material specifications and historical baselines before making a disposition call.",
+        "reflection": "Quality engineering decisions must rest on measured physical evidence and specification thresholds rather than visual guesswork."
+      }
+    },
     {
       "date": "2026-12-10",
       "tag": "Customer DRI",

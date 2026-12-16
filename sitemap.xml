@@ -46,6 +46,16 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://junseo.site/ko/blog/closing-the-loop-beyond-email-in-field-ops/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://junseo.site/en/blog/closing-the-loop-beyond-email-in-field-ops/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://junseo.site/ko/blog/memory-packaging-warpage-and-yield-control/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

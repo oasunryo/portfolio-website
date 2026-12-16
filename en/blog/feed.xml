@@ -7,6 +7,13 @@
   <language>en-US</language>
   <atom:link href="https://junseo.site/en/blog/feed.xml" rel="self" type="application/rss+xml" />
   <item>
+    <title><![CDATA[Sending an Email Is Not Closing the Loop: Field Lessons on Direct Follow-Up]]></title>
+    <link>https://junseo.site/en/blog/closing-the-loop-beyond-email-in-field-ops/index.html</link>
+    <guid>https://junseo.site/en/blog/closing-the-loop-beyond-email-in-field-ops/index.html</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Why asynchronous messages stall on busy operations floors, and how walking to the line to verify physical units builds real cross-functional trust.]]></description>
+  </item>
+  <item>
     <title><![CDATA[Thin-Wafer Warpage and Backgrinding TTV Control in High-Stack Memory Packaging]]></title>
     <link>https://junseo.site/en/blog/memory-packaging-warpage-and-yield-control/index.html</link>
     <guid>https://junseo.site/en/blog/memory-packaging-warpage-and-yield-control/index.html</guid>
@@ -138,13 +145,6 @@
     <guid>https://junseo.site/en/blog/osat-semiconductor-packaging-interview-questions/index.html</guid>
     <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
     <description><![CDATA[A complete guide to technical interview questions asked by top OSAT companies (Amkor, ASE) covering Bump, Underfill, and FC-BGA processes.]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Underfill Dispensing Mechanics: Capillary Flow Dynamics and Void Suppression]]></title>
-    <link>https://junseo.site/en/blog/fcbga-underfill-capillary-flow-void-analysis/index.html</link>
-    <guid>https://junseo.site/en/blog/fcbga-underfill-capillary-flow-void-analysis/index.html</guid>
-    <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[Investigating fluid flow dynamics under Washburn equations and root causes of trapped air voids during Flip-Chip underfill encapsulation.]]></description>
   </item>
 </channel>
 </rss>
