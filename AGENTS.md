@@ -25,7 +25,7 @@
 - **Modification Targets**:
   - Markup structure and static layouts: Modify component templates inside [src/templates/](file:///Users/oasunryo/Files/Antigravity/portfolio_webstie_builer_v2/src/templates/) (`head.html`, `header.html`, `footer.html`, `noise.html`).
   - Data and metadata: Edit individual JSON files inside [data/projects/](file:///Users/oasunryo/Files/Antigravity/portfolio_webstie_builer_v2/data/projects/) and [data/blog/](file:///Users/oasunryo/Files/Antigravity/portfolio_webstie_builer_v2/data/blog/), and track/project metadata inside [scripts/build.js](file:///Users/oasunryo/Files/Antigravity/portfolio_webstie_builer_v2/scripts/build.js).
-- **Run Compilations**: After modifying code or data, run `node scripts/build.js` (or `npm run build`) in the project root to refresh all HTML files.
+- **Run Compilations**: After modifying code or data, run `node scripts/build.js` (or `npm run compile`) in the project root to refresh all HTML files. Do NOT add a `"build"` script to `package.json`, as Vercel deploys this repository directly as root static files without a `public/` output directory.
 
 ### 1.2. Strict Tech Stack Control
 - **No Frameworks**: Do NOT introduce frontend frameworks (e.g., React, Next.js, Vue) or utility-first CSS libraries (e.g., Tailwind CSS).

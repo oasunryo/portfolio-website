@@ -69,7 +69,7 @@ portfolio_webstie_builer_v2/
 GitHub `main` 브랜치에 push 하면 Vercel이 자동으로 프로덕션 배포합니다.
 
 ```bash
-npm run build   # 또는 node scripts/build.js
+node scripts/build.js   # 또는 npm run compile
 git add -A
 git commit -m "your message"
 git push origin main
