@@ -4,6 +4,7 @@
   "description": "> 반도체 후공정 엔지니어 오준서의 개인 포트폴리오 웹사이트",
   "main": "main.js",
   "scripts": {
+    "build": "node scripts/build.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {

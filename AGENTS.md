@@ -17,12 +17,15 @@
 
 ## 1. Core Constraints and Architecture Rules
 
-### 1.1. Build-First Static Compilation System
-- **No Direct Modification**: Do NOT modify HTML files directly under the `ko/` and `en/` directories. These folders are compiler outputs overwritten on every build execution.
+### 1.1. Build-First Dual-Track Static Compilation System
+- **No Direct Modification**: Do NOT modify HTML files directly under `ko/`, `en/`, `biz/ko/`, or `biz/en/`. These folders are compiler outputs overwritten on every build execution.
+- **Dual-Track Architecture**:
+  - **Root (`ko/`, `en/`) — Semiconductor Track (`semi`)**: Samsung Electronics / SK hynix Process & Yield Engineering portfolio (11 engineering projects, 163+ posts).
+  - **Subpath (`biz/ko/`, `biz/en/`, `biz/index.html`) — Startup / Customer-Facing Track (`biz`)**: BD, Technical Sales, Field Engineering, Community, PM portfolio (7 curated projects, 101+ posts). No cross-track header links.
 - **Modification Targets**:
-  - Markup structure and static layouts: Modify component templates inside [templates/](file:///Users/oasunryo/Files/Antigravity/portfolio_webstie_builer_v2/templates/) (such as `head.html`, `header.html`, `footer.html`, `noise.html`).
-  - Data and metadata: Edit list constants inside [projectsData.js](file:///Users/oasunryo/Files/Antigravity/portfolio_webstie_builer_v2/projectsData.js), [newBlogPosts.js](file:///Users/oasunryo/Files/Antigravity/portfolio_webstie_builer_v2/newBlogPosts.js), and [build.js](file:///Users/oasunryo/Files/Antigravity/portfolio_webstie_builer_v2/build.js).
-- **Run Compilations**: After modifying code or data, you must run `node build.js` in the project root to refresh the HTML files.
+  - Markup structure and static layouts: Modify component templates inside [src/templates/](file:///Users/oasunryo/Files/Antigravity/portfolio_webstie_builer_v2/src/templates/) (`head.html`, `header.html`, `footer.html`, `noise.html`).
+  - Data and metadata: Edit individual JSON files inside [data/projects/](file:///Users/oasunryo/Files/Antigravity/portfolio_webstie_builer_v2/data/projects/) and [data/blog/](file:///Users/oasunryo/Files/Antigravity/portfolio_webstie_builer_v2/data/blog/), and track/project metadata inside [scripts/build.js](file:///Users/oasunryo/Files/Antigravity/portfolio_webstie_builer_v2/scripts/build.js).
+- **Run Compilations**: After modifying code or data, run `node scripts/build.js` (or `npm run build`) in the project root to refresh all HTML files.
 
 ### 1.2. Strict Tech Stack Control
 - **No Frameworks**: Do NOT introduce frontend frameworks (e.g., React, Next.js, Vue) or utility-first CSS libraries (e.g., Tailwind CSS).
@@ -30,7 +33,7 @@
 - **Style Centralization**: All style declarations must reside inside [index.css](file:///Users/oasunryo/Files/Antigravity/portfolio_webstie_builer_v2/index.css) to maintain clean class-based layouts. Minimize inlining CSS properties inside HTML tags.
 
 ### 1.3. Localization and Relative Path Resolution
-- **Relative Path Swapping**: When compiling multilingual pages, relative paths (`${relPath}`) computed based on the page depth (`depth`) are dynamically referenced. If absolute paths (e.g., `/index.css`, `/logo/favicon.svg`) are hardcoded in templates, add them to the string substitution logic (`compilePage`) in [build.js](file:///Users/oasunryo/Files/Antigravity/portfolio_webstie_builer_v2/build.js) to compile them to relative paths.
+- **Relative Path Swapping**: When compiling multilingual and dual-track pages, relative paths (`${relPath}`) computed based on the page depth (`depth`) are dynamically referenced. If absolute paths (e.g., `/index.css`, `/logo/favicon.svg`) are hardcoded in templates, add them to the string substitution logic (`compilePage`) in [scripts/build.js](file:///Users/oasunryo/Files/Antigravity/portfolio_webstie_builer_v2/scripts/build.js) to compile them to relative paths.
 
 ---
 
@@ -104,7 +107,7 @@
 ### 4.1. GitHub + jsDelivr CDN Asset Hosting
 - **Keep Repositories Light**: Do NOT commit heavy image or chart assets to the web builder code repository.
 - **Standard Asset Repository**: Upload media assets to the public repository `oasunryo/portfolio-assets`.
-- **CDN Integration**: Reference assets using absolute `jsDelivr` URLs inside blog post data files (`newBlogPosts.js`):
+- **CDN Integration**: Reference assets using absolute `jsDelivr` URLs inside blog post JSON files (`data/blog/new/*.json`):
   ```text
   https://cdn.jsdelivr.net/gh/oasunryo/portfolio-assets@main/[path/filename]
   ```
@@ -126,7 +129,7 @@
 
 ## 6. Current Projects Reference List
 
-Here is the standardized list of projects implemented in the portfolio (`projectsData.js`):
+Here is the standardized list of projects implemented in the portfolio (`data/projects/*.json` + `scripts/build.js`):
 
 1. **Wire Bonding Capillary Reliability**
    - **KO Meta**: 반도체 / 와이어 본딩 캐필러리 신뢰성
@@ -178,10 +181,25 @@ Here is the standardized list of projects implemented in the portfolio (`project
     - **EN Meta**: Device Physics / OLED Fabrication & Characterization
     - **Title**: *ITO-based OLED Device Fabrication & Optoelectronic Performance Analysis*
 
-11. **AI Context Management**
+11. **AI Context Management** (`semi`, `biz`)
     - **KO Meta**: 소프트웨어 / AI 컨텍스트 관리
     - **EN Meta**: Software / AI Context Management
     - **Title**: *Context Relay: Zero-Loss Handover System for AI Coding Assistants*
+
+12. **Kkomsubuilder Content & Analytics Engine** (`biz`)
+    - **KO Meta**: 크리에이터 & 데이터 / 테크 커리어 미디어 성장 엔진
+    - **EN Meta**: Creator & Data / Tech Career Media Growth Engine
+    - **Title**: *Kkomsubuilder (@kkomsubuilder): Content Product Growth & Analytics Pipeline*
+
+13. **2001Runners Community & Partnerships** (`biz`)
+    - **KO Meta**: 커뮤니티 & 브랜드 파트너십 / 스포츠 BD 및 리텐션 설계
+    - **EN Meta**: Community & Brand Partnerships / Sports BD & Retention Design
+    - **Title**: *2001Runners: Running Community Leadership & Global Sports Brand Partnerships*
+
+14. **Huam-dong Local Commerce Revitalization** (`biz`)
+    - **KO Meta**: 로컬 마케팅 & 이해관계자 조율 / 오프라인 제휴 캠페인
+    - **EN Meta**: Local Marketing & Stakeholder Alignment / Offline Partnership Campaign
+    - **Title**: *Huam-dong Local Commerce Revitalization: Multi-Stakeholder Coordination & Cafe Tour Campaign*
 
 ---
 
@@ -201,9 +219,10 @@ Here is the standardized list of projects implemented in the portfolio (`project
    - 모든 스타일은 `index.css`에 관리하고, 동적 상호작용은 `main.js`에 구조적으로 작성합니다.
 
 2. **디렉토리 구조 (Directory Convention)**:
-   - 루트 디렉토리: `index.html` (UI 구조), `index.css` (스타일 및 테마), `main.js` (애플리케이션 로직)
-   - 프로젝트 데이터: `projectsData.js`에 모든 프로젝트 카드 데이터 및 메타데이터가 격리되어 있어야 합니다. 데이터를 UI 코드 내에 하드코딩하지 마십시오.
-   - 프로젝트 정적 문서/에셋: `projects/` 디렉토리에 관리합니다.
+   - 루트 디렉토리: `index.html` (루트 리다이렉트), `index.css` (스타일 및 테마), `main.js` (애플리케이션 로직)
+   - 빌드 및 템플릿: `scripts/build.js`, `src/embeddingHelper.js`, `src/templates/`
+   - 구조화 데이터 DB: `data/projects/*.json`, `data/blog/{new,old}/*.json`에 모든 프로젝트 및 블로그 데이터를 격리합니다.
+   - 원천 아카이브: `projects/` 디렉토리에 학부 원본 `.md`/`.pdf` 백업을 보관합니다.
 
 3. **토큰 절약 및 스코프 최소화 (Context Control)**:
    - 불필요한 대용량 파일 탐색을 금지합니다. 수정 및 분석이 필요한 파일만 타겟하여 `view_file` 또는 `replace_file_content`를 호출하십시오.
