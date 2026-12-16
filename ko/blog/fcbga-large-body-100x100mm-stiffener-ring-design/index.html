@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/fcbga-large-body-100x100mm-stiffener-ring-design/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/fcbga-large-body-100x100mm-stiffener-ring-design/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -164,7 +164,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"fcbga-substrate-coreless-architecture","category":"Semiconductor","title":"FC-BGA Substrate Fundamentals and Core-less Architectural Trends","description":"Analyzing the Build-up layers of FC-BGA substrates for AI server chips and the engineering tradeoffs of Core-less processing.","date":"2026-08-12","score":100},{"slug":"fcbga-thermal-warpage-cte-mismatch","category":"Semiconductor","title":"FC-BGA Thermal Warpage Mechanics and CTE Mismatch Mitigation","description":"Examining thermal strain differentials during reflow between silicon dies and organic ABF layers, and structural remedies for warpage.","date":"2026-08-17","score":100},{"slug":"panel-level-packaging-panel-warpage","category":"Semiconductor","title":"Panel Level Packaging (PLP): Warpage Control in 600mm Plates","description":"Overcoming the mechanical warpage limits of large square panels to capture 3x yield gains over 300mm wafer processes.","date":"2026-05-27","score":100}];
+            const recommended = [{"slug":"fcbga-thermal-warpage-cte-mismatch","category":"Semiconductor","title":"Thermal Warpage 메커니즘과 CTE Mismatch 극복 전략","description":"Reflow 공정 중 실리콘 다이, ABF 절연재, 솔더 볼 간의 열팽창 계수 차이로 발생하는 휨 현상의 물리적 원인과 억제 공정.","date":"2026-08-17","score":100},{"slug":"panel-level-packaging-panel-warpage","category":"Semiconductor","title":"PLP(Panel Level Packaging) 생산성과 600mm 대형 패널 휨 제어","description":"원형 300mm 웨이퍼 공정 대비 3배 이상의 면적 생산성을 얻는 대형 사각형 패널 패키징(PLP)의 대면적 수축률 및 리플로우 휨 한계 극복 기법.","date":"2026-05-27","score":94},{"slug":"fcbga-cowos-chiplet-multichip-module-thermal-dissipation","category":"Semiconductor","title":"CoWoS & Chiplet 아키텍처에 필수적인 FC-BGA 멀티칩 모듈(MCM) 패키징","description":"단일 칩(Monolithic)의 한계를 넘어 GPU와 8개 이상의 HBM 다이를 FC-BGA 패키지 위에 이종 집적할 때 발생하는 열 방출 및 파워 전력 설계.","date":"2026-09-13","score":89}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

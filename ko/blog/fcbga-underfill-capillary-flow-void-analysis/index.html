@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/fcbga-underfill-capillary-flow-void-analysis/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/fcbga-underfill-capillary-flow-void-analysis/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -169,7 +169,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"underfill-void-capillary-flow","category":"Semiconductor","title":"Capillary Underfill Dynamics and Void Prevention in Flip-Chip Stacking","description":"Analyzing fluid viscosities, dispensing patterns, and bump arrays to prevent micro-void formation during capillary underfill (CUF) processes.","date":"2026-05-23","score":100},{"slug":"wire-bonding-capillary-mechanism","category":"Semiconductor","title":"Capillary Geometry and Defect Mechanisms in Wire Bonding","description":"Analyzing capillary design parameters and thermosonic bonding process conditions for gold and copper wire interconnects.","date":"2026-05-10","score":100},{"slug":"die-attach-film-voids","category":"Semiconductor","title":"Die Attach Film (DAF) Interface Void Control in Thin Multi-Die Stacking","description":"Managing bonding pressure profiles to eliminate interface voids and prevent delamination in thin memory stacks.","date":"2026-05-29","score":92}];
+            const recommended = [{"slug":"underfill-void-capillary-flow","category":"Semiconductor","title":"플립칩 본딩에서 언더필(Underfill) 모세관 유동 동역학 및 Void 억제책","description":"칩 아래에 액상 봉지재를 밀어 넣는 Capillary Underfill 공정 시, 범프 배치 레이아웃과 액상 점도에 의해 발생하는 미세 기포(Void) 원인 분석.","date":"2026-05-23","score":100},{"slug":"wire-bonding-capillary-mechanism","category":"Semiconductor","title":"와이어 본딩 공정에서 캐필러리 형상과 불량 제어 매커니즘","description":"금(Au) 또는 구리(Cu) 와이어를 본딩 패드에 접합할 때 사용되는 초음파 열압착 캐필러리(Capillary) 형상 변수와 본드 신뢰성 분석.","date":"2026-05-10","score":97},{"slug":"die-attach-film-voids","category":"Semiconductor","title":"다이 부착 필름(DAF) 본딩 시 계면 미세 공기 갇힘(Voids) 예방 기법","description":"초박형 D램 다이를 다단 적층할 때 접착 매개체인 DAF 필름 내부 계면에 잔류 공기 방울이 생기는 원인 규명 및 압력 공정 튜닝.","date":"2026-05-29","score":84}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

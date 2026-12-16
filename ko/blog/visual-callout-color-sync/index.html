@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/visual-callout-color-sync/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/visual-callout-color-sync/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -161,7 +161,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"zotero-better-bibtex-obsidian","category":"Insight","title":"Zotero 7 Better BibTeX Citekey Unification and Local Obsidian Paper Highlight Sync","description":"Structuring literature notes, sync templates, and custom CSS callouts to bridge academics from Zotero reading sessions to the local brain.","date":"2026-06-23","score":91},{"slug":"stoplight-highlighting-method","category":"Insight","title":"The Stoplight Annotation Method: Speed Reading PDFs via Color Taxonomy","description":"Mapping Red, Yellow, and Green highlighting markers to logical paper constructs for instant knowledge retrieval.","date":"2026-05-18","score":87},{"slug":"zotero-integration-template","category":"Insight","title":"Building Zotero Integration Templates for Obsidian Vaults","description":"Injecting crop images directly into markdown and mapping selective PDF page URI links to jump back to sources.","date":"2026-05-16","score":86}];
+            const recommended = [{"slug":"zotero-better-bibtex-obsidian","category":"Insight","title":"Zotero 7 Better BibTeX 인용 키 통합 및 로컬 Obsidian 논문 하이라이트 동기화","description":"문헌 노트 구조화, 동기화 템플릿, 사용자 지정 CSS 콜아웃을 통해 Zotero 독서에서 로컬 지식 체계로 학술 정보를 연결합니다.","date":"2026-06-23","score":100},{"slug":"zotero-integration-template","category":"Insight","title":"Obsidian Zotero Integration 모듈형 템플릿 설계도","description":"Zotero 7에서 캡처한 이미지(Area Crop)를 마크다운에 자동 삽입하고, 클릭 시 해당 페이지로 즉시 타임워프하는 템플릿 코드.","date":"2026-05-16","score":99},{"slug":"ultimate-macos-research-pipeline","category":"Insight","title":"macOS 최강의 리서치 파이프라인: Zotero 7 ⇄ Safari ⇄ Obsidian","description":"논문 수집부터 독서 노트 정리, 그리고 AI 분석까지 이어지는 무부하 지식 관리 뉴런망을 연결하는 최적의 설계도.","date":"2026-05-22","score":93}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

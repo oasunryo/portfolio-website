@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/fcbga-3d-chiplet-micro-bump-assembly-alignment/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/fcbga-3d-chiplet-micro-bump-assembly-alignment/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -166,7 +166,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"fcbga-cowos-chiplet-multichip-module-thermal-dissipation","category":"Semiconductor","title":"Thermal Dissipation and Power Delivery in Chiplet-based MCM FC-BGA Packages","description":"Engineering challenges of heterogeneous integration uniting GPU logic and 8+ HBM stacks onto multi-chip module FC-BGA substrates.","date":"2026-09-13","score":100},{"slug":"flip-chip-vs-mr-muf-bonding","category":"Semiconductor","title":"Flip Chip Interconnects and the Rise of MR-MUF in HBM Stacking","description":"Comparing traditional flip-chip bonding limits with Mass Reflow Molded Underfill (MR-MUF) in terms of thermal dissipation and assembly yields.","date":"2026-07-15","score":100},{"slug":"tcb-vs-mrb-bonding","category":"Semiconductor","title":"Advanced Flip-Chip Interconnects: TCB vs Mass Reflow (MRB)","description":"Comparing thermal compression bonding (TCB) accuracy against mass reflow bonding (MRB) output yields.","date":"2026-05-25","score":100}];
+            const recommended = [{"slug":"tcb-vs-mrb-bonding","category":"Semiconductor","title":"첨단 적층 본딩 비교: TCB(열압착) vs MRB(매스 리플로우)","description":"50μm 이하 파인 피치 범프 접합을 형성할 때 쓰이는 열압착 본딩(TCB)과 대량 양산 리플로우 본딩(MRB)의 물리적 정밀도와 공정 처리량 차이.","date":"2026-05-25","score":100},{"slug":"fcbga-cowos-chiplet-multichip-module-thermal-dissipation","category":"Semiconductor","title":"CoWoS & Chiplet 아키텍처에 필수적인 FC-BGA 멀티칩 모듈(MCM) 패키징","description":"단일 칩(Monolithic)의 한계를 넘어 GPU와 8개 이상의 HBM 다이를 FC-BGA 패키지 위에 이종 집적할 때 발생하는 열 방출 및 파워 전력 설계.","date":"2026-09-13","score":94},{"slug":"advanced-packaging-roadmap","category":"Semiconductor","title":"국제 반도체 로드맵(IRDS)으로 읽는 2030 후공정 기술 로드맵","description":"미세 피치 축소 한계와 이를 극복하기 위한 하이브리드 본딩(Hybrid Bonding)의 도입 일정 및 패키징 기판의 차세대 유리 기판(Glass Substrate) 전환 연구.","date":"2026-03-18","score":84}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

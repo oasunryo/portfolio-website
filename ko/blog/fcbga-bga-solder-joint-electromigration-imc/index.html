@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/fcbga-bga-solder-joint-electromigration-imc/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/fcbga-bga-solder-joint-electromigration-imc/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -166,7 +166,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"copper-pillar-bump-electromigration","category":"Semiconductor","title":"Electromigration (EM) Reliability in Copper Pillar Bumps","description":"How high current densities displace copper and tin atoms, leading to bump void failures under thermal load.","date":"2026-05-28","score":100},{"slug":"fcbga-solder-joint-thermal-cycling-drop-shock-test","category":"Semiconductor","title":"FC-BGA Solder Joint Reliability: Thermal Cycling and Drop Shock Standards","description":"Assessing JEDEC test standards (-40°C to 125°C) and Coffin-Manson strain-life fatigue prediction models for BGA solder joints.","date":"2026-09-18","score":100},{"slug":"fcbga-tim1-tim2-thermal-interface-materials","category":"Semiconductor","title":"Thermal Interface Materials (TIM1/TIM2) Engineering for High-Power FC-BGA","description":"Evaluating Indium metal solders and Phase Change Materials (PCM) to eliminate thermal contact resistance in FC-BGA packages.","date":"2026-09-17","score":94}];
+            const recommended = [{"slug":"copper-pillar-bump-electromigration","category":"Semiconductor","title":"미세 구리 필러 범프(Cu Pillar Bump)의 일렉트로마이그레이션(Electromigration) 수명 분석","description":"고출력 칩 범프 배선에 고전류가 집중될 때 구리 및 주석(Sn) 원자가 이탈하여 접합부 보이드 및 단선 불량을 유발하는 물리 매커니즘.","date":"2026-05-28","score":100},{"slug":"fcbga-solder-joint-thermal-cycling-drop-shock-test","category":"Semiconductor","title":"Solder Ball Joint Failure Mode: Thermal Cycling 및 Drop Shock 테스트 규격","description":"JEDEC 표준에 따른 열충격(-40°C ~ 125°C) 및 낙하 충격 시험 환경에서 FC-BGA 솔더볼 균열(Crack) 발생과 수명 예측 모델.","date":"2026-09-18","score":96},{"slug":"fcbga-substrate-coreless-architecture","category":"Semiconductor","title":"FC-BGA Substrate 기본 구조와 Core-less 기술의 발전 방향","description":"고성능 AI 및 서버용 반도체에 필수적인 FC-BGA 기판의 Build-up 레이어 구조와 기계적 강도를 극복하는 Core-less 공정 기술 현황.","date":"2026-08-12","score":77}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

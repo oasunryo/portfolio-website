@@ -1,0 +1,16 @@
+{
+  "slug": "memory-packaging-warpage-and-yield-control",
+  "date": "2026-11-24",
+  "category": "Semiconductor",
+  "tracks": ["semi"],
+  "ko": {
+    "title": "고적층 메모리 패키징에서 Thin Wafer Warpage와 Backgrinding TTV 제어가 수율에 미치는 영향",
+    "description": "HBM과 고적층 NAND 시대에 전공정과 후공정의 경계가 허물어지며 중요해진 박막 웨이퍼 잔류 응력, TTV 균일도 및 핸들링 수율 관리 포인트.",
+    "content": "<h2>고적층 메모리가 박막 웨이퍼를 강제하는 이유</h2>\n<p>제한된 패키지 높이 안에 8단, 12단 이상의 DRAM이나 고적층 NAND 다이를 쌓아 올리려면 개별 웨이퍼 두께를 수십 마이크로미터 수준까지 얇게 연삭해야 한다. 두께가 줄어들수록 웨이퍼의 굽힘 강성은 두께의 세제곱에 비례해 급격히 떨어지기 때문에, 미세한 잔류 응력 차이만으로도 심각한 Warpage가 발생한다.</p>\n<hr>\n<h2>Backgrinding TTV와 잔류 응력 제어의 핵심</h2>\n<p>Backgrinding 공정은 단순히 목표 두께를 맞추는 작업이 아니라, 후속 Mounting, Laser Grooving, Dicing, Bonding 전 공정의 수율 바닥을 결정하는 단계다.</p>\n<ul>\n  <li><strong>TTV 균일도 관리:</strong> 웨이퍼 중앙과 외곽의 두께 편차가 커지면 후속 UV Laser 초점 위치가 틀어지거나, Blade Sawing 시 특정 구간에서 절삭 깊이 불균형이 발생한다.</li>\n  <li><strong>Coarse와 Fine 휠 손상층 제거:</strong> Coarse Grinding에서 형성된 Sub-surface Damage를 Fine Grinding과 Stress Relief 단계에서 충분히 제거하지 못하면, 열 사이클이나 핸들링 중 Crack으로 이어진다.</li>\n</ul>\n<hr>\n<h2>전공정과 패키징의 연계 관점</h2>\n<p>결국 양산 수율은 단위 설비 하나의 레시피만으로 지켜지지 않는다. 전공정 막질 응력과 Backgrinding TTV, 테이프 장력, 다이싱 공차까지 하나의 연속된 물성 흐름으로 이해하고 계측 데이터로 관리하는 시각이 메모리 양산 기술 엔지니어에게 필수적이다.</p>"
+  },
+  "en": {
+    "title": "Thin-Wafer Warpage and Backgrinding TTV Control in High-Stack Memory Packaging",
+    "description": "Why residual stress, Total Thickness Variation (TTV), and sub-surface damage control during backgrinding define downstream yield in stacked DRAM and NAND.",
+    "content": "<h2>Why High-Stack Memory Demands Ultra-Thin Wafers</h2>\n<p>Stacking 8-Hi, 12-Hi, or higher DRAM and NAND dies within strict package height limits requires grinding wafers down to tens of microns. Because bending stiffness drops with the cube of thickness, even small residual stress imbalances quickly manifest as severe Warpage.</p>\n<hr>\n<h2>Backgrinding TTV and Sub-Surface Damage Fundamentals</h2>\n<p>Backgrinding is not merely a thickness-reduction step; it sets the mechanical yield baseline for every downstream step from Wafer Mounting and Laser Grooving to Dicing and Bonding:</p>\n<ul>\n  <li><strong>Total Thickness Variation (TTV):</strong> Poor center-to-edge uniformity shifts UV laser focal planes and creates uneven blade cut depths across the wafer.</li>\n  <li><strong>Sub-Surface Damage Removal:</strong> Residual micro-fractures left behind by coarse grinding must be fully cleared during fine grinding and stress relief to prevent die cracking under thermal or pick-up stress.</li>\n</ul>\n<hr>\n<h2>Bridging Front-End Stress and Back-End Yield</h2>\n<p>High-volume memory yield cannot be protected in silos. Connecting front-end film stress, backgrinding TTV, mounting tape tension, and dicing margins as one continuous mechanical system is essential for mass-production process engineering.</p>"
+  }
+}

@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/git-hooks-multilingual-build-verification/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/git-hooks-multilingual-build-verification/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -164,7 +164,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"continuous-integration-static-pages","category":"Insight","title":"Continuous Integration Pipelines for Static Sites via GitHub Actions","description":"Automating compile scripts and static file deployments through cloud runner workflows.","date":"2026-06-08","score":100},{"slug":"multilingual-localization-compiler","category":"Architecture","title":"Designing a Lightweight Multilingual Static Compiler with Dynamic Relative Path Swapping","description":"Architecting a lightweight Node.js compiler. It automatically parses `ko`/`en` subdirectories and resolves relative links for robust multilingual localization without frameworks.","date":"2026-06-24","score":88},{"slug":"git-worktree-multi-tasking","category":"Insight","title":"Leveraging Git Worktree to Handle Emergency Hotfixes Seamlessly","description":"How to create parallel working directories inside a single git repository to bypass git stash context-switching bottlenecks.","date":"2026-06-04","score":59}];
+            const recommended = [{"slug":"continuous-integration-static-pages","category":"Insight","title":"GitHub Actions를 이용한 Zero-Dependency 정적 포트폴리오 사이트 자동 배포 파이프라인","description":"코드를 메인 브랜치에 푸시하면 빌드 검증을 거쳐 Vercel 또는 GitHub Pages 배포까지 1분 이내에 완료하는 CI/CD 가동 가이드.","date":"2026-06-08","score":90},{"slug":"multilingual-localization-compiler","category":"Architecture","title":"동적 상대 경로 교환을 통한 경량 다국어 정적 컴파일러 설계","description":"경량 Node.js 컴파일러 아키텍처. `ko`/`en` 서브디렉토리를 자동으로 파싱하고 상대 링크를 해결하여, 프레임워크 없이 강력한 다국어 지역화를 제공합니다.","date":"2026-06-24","score":85},{"slug":"citekey-standardization-bibtex","category":"Insight","title":"Better BibTeX를 활용한 옵시디언 영구 링크용 Citekey 설계안","description":"논문 메타데이터 변경에도 내 옵시디언 노트와 Zotero PDF 간의 양방향 링크가 절대 깨지지 않도록 식별 키를 규칙화하는 법.","date":"2026-05-20","score":54}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

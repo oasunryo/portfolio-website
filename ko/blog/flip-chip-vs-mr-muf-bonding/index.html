@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/flip-chip-vs-mr-muf-bonding/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/flip-chip-vs-mr-muf-bonding/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -164,7 +164,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"fcbga-3d-chiplet-micro-bump-assembly-alignment","category":"Semiconductor","title":"Micro-Bump Bonding Precision and Sub-Micron Alignment in 3D Chiplet Assemblies","description":"Controlling thermo-compression bonding (TCB) alignment tolerances to prevent micro-bump solder bridging on sub-30um pitch interconnects.","date":"2026-09-28","score":100},{"slug":"tcb-vs-mrb-bonding","category":"Semiconductor","title":"Advanced Flip-Chip Interconnects: TCB vs Mass Reflow (MRB)","description":"Comparing thermal compression bonding (TCB) accuracy against mass reflow bonding (MRB) output yields.","date":"2026-05-25","score":100},{"slug":"underfill-void-capillary-flow","category":"Semiconductor","title":"Capillary Underfill Dynamics and Void Prevention in Flip-Chip Stacking","description":"Analyzing fluid viscosities, dispensing patterns, and bump arrays to prevent micro-void formation during capillary underfill (CUF) processes.","date":"2026-05-23","score":100}];
+            const recommended = [{"slug":"tcb-vs-mrb-bonding","category":"Semiconductor","title":"첨단 적층 본딩 비교: TCB(열압착) vs MRB(매스 리플로우)","description":"50μm 이하 파인 피치 범프 접합을 형성할 때 쓰이는 열압착 본딩(TCB)과 대량 양산 리플로우 본딩(MRB)의 물리적 정밀도와 공정 처리량 차이.","date":"2026-05-25","score":100},{"slug":"underfill-void-capillary-flow","category":"Semiconductor","title":"플립칩 본딩에서 언더필(Underfill) 모세관 유동 동역학 및 Void 억제책","description":"칩 아래에 액상 봉지재를 밀어 넣는 Capillary Underfill 공정 시, 범프 배치 레이아웃과 액상 점도에 의해 발생하는 미세 기포(Void) 원인 분석.","date":"2026-05-23","score":87},{"slug":"fcbga-underfill-capillary-flow-void-analysis","category":"Semiconductor","title":"Underfill Dispensing 공정에서의 Capillary Flow 및 Void 결함 분석","description":"Flip-Chip 본딩 후 다이와 기판 사이의 미세 갭을 메우는 언더필 수지의 모세관 유동 메커니즘과 보이드(Void) 발생 원인 규명.","date":"2026-08-31","score":83}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

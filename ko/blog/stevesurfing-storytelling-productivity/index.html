@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/stevesurfing-storytelling-productivity/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/stevesurfing-storytelling-productivity/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -161,7 +161,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"human-pivot-storytelling","category":"Insight","title":"Humanizing Tech Content: The Power of Personal Storytelling","description":"Shifting from dry coding syntax to sharing real career struggles, building organic trust and authentic follower bases.","date":"2026-03-24","score":100},{"slug":"creator-benchmarking-analysis","category":"Insight","title":"Benchmarking Top Tech Creators: Steve Surfing, Biz Cafe, Jay Choi","description":"Dissecting visual cues, visual desk setups, and storytelling methods to design a unique brand voice.","date":"2026-04-08","score":98},{"slug":"first-viral-script-mindset","category":"Insight","title":"Writing Your First Viral Script around the AI Attitude Shift","description":"Focusing on mindset shifts—treating AI as a subordinate rather than a magical oracle—to hook premium audiences.","date":"2026-04-02","score":73}];
+            const recommended = [{"slug":"creator-benchmarking-analysis","category":"Insight","title":"테크 크리에이터 3인방(스티브서핑, 비즈까페, 제이최) 정밀 벤치마킹 분석","description":"생산성 도구, 코지(Cozy)한 브이로그 연출, 그리고 신뢰도 높은 전문가 카리스마를 결합해 나만의 고유 색채를 뽑아내는 융합 전략.","date":"2026-04-08","score":88},{"slug":"human-pivot-storytelling","category":"Insight","title":"하드웨어 엔지니어링 콘텐츠의 인간화(Human Pivot) 전략","description":"단순히 딱딱한 프로그램 코드나 공정 이론을 읊조리는 채널에서 탈피해, 주니어 엔지니어의 애환과 삶 중심의 이야기로 사람을 묶어두는 기술.","date":"2026-03-24","score":79},{"slug":"first-viral-script-mindset","category":"Insight","title":"첫 번째 유튜브 바이럴 대본 기획과 생각의 전환(Attitude) 연출","description":"도구의 작동법을 넘어, \"AI를 부하직원으로 다루는 주도적 마음가짐\"을 대중에게 조명하여 강렬한 첫인상을 주는 기획안.","date":"2026-04-02","score":70}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

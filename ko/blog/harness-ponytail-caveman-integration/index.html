@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/harness-ponytail-caveman-integration/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/harness-ponytail-caveman-integration/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -176,7 +176,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"antigravity-scoping-rules","category":"Architecture","title":"Extreme Scoping for AI Agents via Project Rules","description":"Limiting context sizes and reducing token consumption to dramatically increase agent precision and coding success rates.","date":"2026-06-03","score":100},{"slug":"karpathy-agent-rules","category":"Architecture","title":"Andrej Karpathy-Style Rules for Communicating with AI Agents","description":"Stripping away conversational filler to command LLM agents via clean, structured, and predictable interfaces.","date":"2026-06-01","score":97},{"slug":"agent-tool-diet-strategy","category":"Architecture","title":"Maximizing AI Agent Efficiency via the \"Tool Diet\" Strategy","description":"Why overloading LLM agents with too many APIs degrades performance, and how minimalist toolkits build smarter assistants.","date":"2026-06-01","score":95}];
+            const recommended = [{"slug":"karpathy-agent-rules","category":"Architecture","title":"안드레이 카파시 스타일 AI 에이전트와의 3대 소통 수칙","description":"장황한 자연어 부탁을 걷어내고, 명확하고 예측 가능한 인터페이스로 에이전트의 생산성을 통제하는 방법.","date":"2026-06-01","score":92},{"slug":"antigravity-scoping-rules","category":"Architecture","title":"antigravity-rules를 이용한 에이전트 스코프 극단적 축소 기법","description":"에이전트에게 전달되는 컨텍스트를 제한하고 토큰 소비를 획기적으로 줄여 코딩 정확도를 올리는 방법.","date":"2026-06-03","score":88},{"slug":"agent-tool-diet-strategy","category":"Architecture","title":"AI 에이전트의 효율을 극대화하는 \"도구 다이어트\" 설계 전략","description":"에이전트에게 너무 많은 스킬과 권한을 주면 왜 망가지는지, 왜 도구를 덜 쥐어주는 미니멀리즘이 작동하는지 알아봅니다.","date":"2026-06-01","score":87}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

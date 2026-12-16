@@ -64,6 +64,7 @@ const projectsMeta = [
     id: 1,
     slug: "capillary-bonding",
     type: "hardware",
+    tracks: ["semi"],
     initials: "01",
     image: "/assets/projects/capillary_bonding.png",
     tags: ["OSAT", "Wire-bonding", "SEM", "OriginPro"],
@@ -86,6 +87,7 @@ const projectsMeta = [
     id: 2,
     slug: "packaging-test",
     type: "hardware",
+    tracks: ["semi"],
     initials: "02",
     image: "/assets/projects/packaging_test.png",
     tags: ["BGA", "TSV", "SI-PI", "FEM"],
@@ -108,6 +110,7 @@ const projectsMeta = [
     id: 3,
     slug: "fpga-verilog",
     type: "software",
+    tracks: ["semi", "biz"],
     initials: "03",
     image: "/assets/projects/fpga_verilog.png",
     tags: ["Verilog", "ModelSim", "FPGA", "Debouncer"],
@@ -130,6 +133,7 @@ const projectsMeta = [
     id: 4,
     slug: "euv-photoresist",
     type: "hardware",
+    tracks: ["semi"],
     initials: "04",
     image: "/assets/projects/euv_photoresist.png",
     tags: ["EUV", "Photoresist", "FE-SEM", "AFM"],
@@ -152,6 +156,7 @@ const projectsMeta = [
     id: 5,
     slug: "spotfire-analytics",
     type: "software",
+    tracks: ["semi", "biz"],
     initials: "05",
     image: "/assets/projects/spotfire_analytics.png",
     tags: ["TIBCO-Spotfire", "EDA", "Stat-Analysis", "Yield"],
@@ -174,6 +179,7 @@ const projectsMeta = [
     id: 6,
     slug: "ac-power-meter",
     type: "hardware",
+    tracks: ["semi"],
     initials: "06",
     image: "/assets/projects/ac_power_meter.png",
     tags: ["MCU", "AC-Power", "Sensing", "Hardware"],
@@ -196,6 +202,7 @@ const projectsMeta = [
     id: 7,
     slug: "audio-level-meter",
     type: "hardware",
+    tracks: ["semi"],
     initials: "07",
     image: "/assets/projects/audio_level_meter.png",
     tags: ["Analog", "Filter-Design", "OP-AMP", "Orcad-Pspice"],
@@ -218,6 +225,7 @@ const projectsMeta = [
     id: 8,
     slug: "battery-charger",
     type: "hardware",
+    tracks: ["semi"],
     initials: "08",
     image: "/assets/projects/battery_charger.png",
     tags: ["CC-CV", "Power-Electronics", "ADC-Sensing", "Safety-Log"],
@@ -240,6 +248,7 @@ const projectsMeta = [
     id: 9,
     slug: "battery-soc-tester",
     type: "software",
+    tracks: ["semi"],
     initials: "09",
     image: "/assets/projects/battery_soc_tester.png",
     tags: ["SOC-Estimation", "OCV-CCV", "Embedded", "Calibration"],
@@ -262,6 +271,7 @@ const projectsMeta = [
     id: 10,
     slug: "ito-oled-analysis",
     type: "hardware",
+    tracks: ["semi", "biz"],
     initials: "10",
     image: "/assets/projects/ito_oled_analysis.png",
     tags: ["OLED", "Thin-Film", "Blade-Coating", "Optoelectronic", "Chart.js"],
@@ -284,6 +294,7 @@ const projectsMeta = [
     id: 11,
     slug: "context-relay",
     type: "software",
+    tracks: ["semi", "biz"],
     initials: "11",
     image: "/assets/projects/context_relay.png",
     tags: ["AI-Agent", "Prompt-Eng", "Token-Saving", "Context-Management"],
@@ -305,23 +316,70 @@ const projectsMeta = [
   {
     id: 12,
     slug: "kkomsubuilder-analytics",
-    type: "software",
+    type: "business",
+    tracks: ["biz"],
     initials: "12",
     image: "/assets/projects/kkomsubuilder_analytics.png",
-    tags: ["Tech-Creator", "Job-Description", "Shorts-Automation", "Meta-Analytics"],
-    date: "2026-06-01",
+    tags: ["Tech-Creator", "Growth", "Meta-Analytics", "Shorts-Automation"],
+    date: "2026-12-02",
     period: "2026. 06. 01. ~ 현재",
     ko: {
-      title: "Kkomsubuilder Content & Analytics Engine",
+      title: "Kkomsubuilder (@kkomsubuilder)",
       category: "크리에이터 & 데이터",
       hostname: "Kkomsubuilder Creator",
-      description: "반도체/IT 취업준비생을 위한 커리어 꼼수 브랜딩 채널 운영, 숏폼/카드뉴스 파이프라인 구축 및 Meta 성과 분석 엔진 개발 프로젝트입니다."
+      description: "0명에서 팔로워 4,945명·누적 조회수 210만 회를 달성한 테크 커리어 채널 운영 및 Meta KST 시차 보정 성과 분석 파이프라인 구축 프로젝트입니다."
     },
     en: {
-      title: "Kkomsubuilder Content & Analytics Engine",
+      title: "Kkomsubuilder (@kkomsubuilder)",
       category: "Creator & Analytics",
       hostname: "Kkomsubuilder Creator",
-      description: "Branding a tech career channel for semiconductor job seekers, implementing shorts/carousel rendering pipelines, and building Meta analytics engines."
+      description: "Scaled a tech career channel from 0 to 4,945 followers and 2.1M views, powered by a KST-calibrated Meta analytics pipeline."
+    }
+  },
+  {
+    id: 13,
+    slug: "2001runners-community",
+    type: "business",
+    tracks: ["biz"],
+    initials: "13",
+    image: "/assets/projects/2001runners.png",
+    tags: ["Community", "Brand-Partnership", "BD", "Retention"],
+    date: "2026-11-15",
+    period: "2024. 03. 01. ~ 현재",
+    ko: {
+      title: "2001Runners Community & Partnerships",
+      category: "커뮤니티 & 파트너십",
+      hostname: "2001Runners",
+      description: "2001년생 러닝 커뮤니티 총괄 회장으로서 NIKE Gangnam·Onyourmark·카스 라이트·아모레퍼시픽 협업을 성사시키고 재등록률 83.3%를 달성했습니다."
+    },
+    en: {
+      title: "2001Runners Community & Partnerships",
+      category: "Community & BD",
+      hostname: "2001Runners",
+      description: "Led 2001Runners as President, closing partnerships with NIKE Gangnam, Onyourmark, Cass Light, and Amorepacific with an 83.3% member renewal rate."
+    }
+  },
+  {
+    id: 14,
+    slug: "huam-dong-local",
+    type: "business",
+    tracks: ["biz"],
+    initials: "14",
+    image: "/assets/projects/huam_dong.png",
+    tags: ["Local-Marketing", "Stakeholder-Alignment", "Campaign", "Offline-BD"],
+    date: "2025-02-28",
+    period: "2024. 02. 01. ~ 2025. 02. 28.",
+    ko: {
+      title: "후암동 골목상권 활성화 프로젝트",
+      category: "로컬 마케팅 & 제휴",
+      hostname: "Huam-dong Local",
+      description: "상인·주민·유관 단체 소통 창구 구축과 특색 카페 3곳 투어 캠페인으로 전년 대비 SNS 도달율 2,860% 상승 및 재방문율 34%를 기록했습니다."
+    },
+    en: {
+      title: "Huam-dong Local Commerce Revitalization",
+      category: "Local Marketing & BD",
+      hostname: "Huam-dong Local",
+      description: "Aligned local merchants, residents, and partner agencies around a 3-cafe tour campaign, driving +2,860% YoY SNS reach and a 34% revisit rate."
     }
   }
 ];
@@ -338,25 +396,27 @@ const localeDict = {
     backToBlog: "← 블로그 목록으로",
     searchPlaceholder: "글 검색...",
     featuredTitle: "Featured Projects",
-    featuredSubtitle: "반도체 전/후공정, 디지털/아날로그 회로설계, 임베디드 핵심 프로젝트 10선",
+    featuredSubtitle: "반도체 전/후공정, 디지털/아날로그 회로설계, 임베디드 핵심 프로젝트 11선",
     viewDetails: "자세히 보기",
     careerTitle: "Career & Education",
     contactTitle: "Contact",
     contactSubtitle: "어떤 연결도 소중히 생각합니다. 언제든 편하게 연락해 주세요.",
     contactBtn: "연락하기",
-    blogGreeting: "반도체 전/후공정 기술 연구 및 엔지니어로서 기록하는 유용한 경험과 깊은 생각들",
+    blogGreeting: "반도체 전/후공정 기술 연구 및 양산 현장에서 기록하는 엔지니어링 인사이트",
     shareAndCopy: "공유 및 복사",
     copyForLlm: "페이지 복사 (LLM용)",
     shareOnLinkedin: "LinkedIn에 공유",
     sendViaEmail: "이메일로 글 보내기",
     blogLinkText: "블로그 읽기 →",
     blogTitle: "블로그",
-    blogDesc: "반도체 패키징 및 테스트 엔지니어 오준서의 기술 블로그입니다.",
+    blogDesc: "반도체 공정 및 고객 대응 엔지니어 오준서의 기술 블로그입니다.",
     projectsTitle: "프로젝트",
-    projectsDesc: "반도체 전/후공정, 아날로그/디지털 회로설계, 임베디드 핵심 수행 프로젝트 목록입니다.",
+    projectsDesc: "반도체 전/후공정, 수율 분석, 회로설계 및 임베디드 핵심 수행 프로젝트 목록입니다.",
     filterAll: "전체",
+    filterBusiness: "비즈니스 & 커뮤니티",
     filterHardware: "하드웨어",
     filterSoftware: "소프트웨어",
+    filterSoftwareAi: "소프트웨어 & AI",
     themeToggleTooltip: "화면 테마 변경 (다크/라이트)",
     langSwitchTooltip: "English 버전으로 변경",
     linkedinTooltip: "LinkedIn 프로필 방문",
@@ -379,25 +439,27 @@ const localeDict = {
     backToBlog: "← Back to Blog List",
     searchPlaceholder: "Search posts...",
     featuredTitle: "Featured Projects",
-    featuredSubtitle: "10 core engineering projects across semiconductor manufacturing, digital circuits, and embedded systems.",
+    featuredSubtitle: "11 core engineering projects across semiconductor manufacturing, yield analytics, and circuit design.",
     viewDetails: "Read more",
     careerTitle: "Career & Education",
     contactTitle: "Contact",
     contactSubtitle: "I value every connection. Please feel free to reach out anytime.",
     contactBtn: "Get in touch",
-    blogGreeting: "Useful insights and technical research logs recorded as a semiconductor packaging & test engineer.",
+    blogGreeting: "Semiconductor process research and practical engineering insights from high-volume manufacturing.",
     shareAndCopy: "Share & Copy",
     copyForLlm: "Copy Page (for LLMs)",
     shareOnLinkedin: "Share on LinkedIn",
     sendViaEmail: "Send via Email",
     blogLinkText: "Read Blog →",
     blogTitle: "Blog",
-    blogDesc: "Technical blog of Junseo Oh, a semiconductor packaging & test engineer.",
+    blogDesc: "Technical blog of Junseo Oh, a semiconductor process and customer engineer.",
     projectsTitle: "Projects",
-    projectsDesc: "List of core engineering projects in semiconductor fabrication/packaging, analog/digital designs, and embedded systems.",
+    projectsDesc: "Core engineering projects in semiconductor fabrication/packaging, yield analytics, and hardware/software design.",
     filterAll: "All",
+    filterBusiness: "Business & Community",
     filterHardware: "Hardware",
     filterSoftware: "Software",
+    filterSoftwareAi: "Software & AI",
     themeToggleTooltip: "Toggle Dark/Light Theme",
     langSwitchTooltip: "Switch to Korean",
     linkedinTooltip: "Visit LinkedIn Profile",
@@ -412,102 +474,244 @@ const localeDict = {
   }
 };
 
-// Home content details for both languages
-const homeContentDict = {
+// Track-specific locale overrides for /biz/ (Startup / Customer-Facing Track)
+const bizLocaleOverrides = {
   ko: {
-    title: "오준서",
-    location: "대한민국 서울",
-    bio: `
-      <p>
-        안녕하세요. 광운대학교에서 전기공학을 전공하고 있으며, 반도체 전/후공정 이론 및 회로 설계에 깊은 관심을 가진 학부생 오준서입니다. 
-        2026년 7월 27일부터 글로벌 OSAT 기업인 <strong>앰코테크놀로지(Amkor Technology)</strong>의 DP(Die Preparation) 공정 엔지니어(Process Engineer)로 근무하고 있습니다.
-      </p>
-      <br>
-      <p>
-        본 포트폴리오는 학부생 오준서가 실무 현장의 주니어 엔지니어로 성장하기까지 수행한 10대 핵심 프로젝트와 기술적 여정을 담고 있습니다. 
-        각 프로젝트에 관한 세부 실증 분석 데이터와 SEM 비교표, 설계 시뮬레이션 결과 등은 <a href="/ko/projects/" style="color: var(--accent-color); font-weight: 500;">프로젝트 탭</a>에서 시각적으로 열람하실 수 있습니다.
-      </p>
-    `,
-    timeline: `
-      <div class="list-item">
-        <div class="item-header-row">
-          <div class="item-title-badge">
-            <a href="https://amkor.com" target="_blank" rel="noopener noreferrer" class="item-title-link">Amkor Technology</a>
-            <span class="status-badge">OSAT</span>
-          </div>
-          <span class="item-date-text">2026.07.27 ~ </span>
-        </div>
-        <p class="item-role-subtitle">Process Engineer (DP 공정 엔지니어)</p>
-        <p class="item-description">
-          앰코테크놀로지 코리아의 DP (Die Preparation) 공정 엔지니어로 근무하고 있으며, WBG (Wafer Backgrinding), WM (Wafer Mounting), LG (Laser Grooving), Saw (Dicing), PNP (Pick and Place) 세부 공정을 담당하고 있습니다.
-        </p>
-      </div>
-
-      <div class="list-item">
-        <div class="item-header-row">
-          <div class="item-title-badge">
-            <a href="https://www.kw.ac.kr" target="_blank" rel="noopener noreferrer" class="item-title-link">광운대학교 (Kwangwoon University)</a>
-            <span class="status-badge">학사 (B.S.)</span>
-          </div>
-          <span class="item-date-text">2020.03 ~ 2027.02 (졸업 예정)</span>
-        </div>
-        <p class="item-role-subtitle">전기공학과 학사</p>
-        <p class="item-description">
-          전기공학을 주전공으로 이수하였으며, 반도체 소자, 후공정 패키징 메커니즘, FPGA Verilog 논리 설계 및 시뮬레이션을 깊이 탐구했습니다.
-        </p>
-      </div>
-    `
+    homeTitle: "오준서 | Customer-Facing Engineer & Builder",
+    homeDesc: "공학 기반의 기술 이해도로 고객과 현장을 연결하는 오준서의 비즈니스·커뮤니티·프로덕트 포트폴리오입니다.",
+    blogGreeting: "고객 접점 실행, 커뮤니티 운영, 콘텐츠 그로스 및 현장 문제 해결 기록",
+    blogDesc: "고객 대응, 커뮤니티 빌딩, 데이터 기반 콘텐츠 성장 인사이트 블로그입니다.",
+    projectsDesc: "커뮤니티·브랜드 파트너십, 오가닉 콘텐츠 그로스, 로컬 마케팅 및 공학 기반 실행 프로젝트 목록입니다."
   },
   en: {
-    title: "JUNSEO OH",
-    location: "Seoul, South Korea",
-    bio: `
-      <p>
-        Hello, I am Junseo Oh, an undergraduate student majoring in Electrical Engineering at Kwangwoon University. I have a deep engineering focus on semiconductor fabrication/packaging mechanisms and hardware circuit designs.
-        Since July 27, 2026, I have been working as a DP (Die Preparation) Process Engineer at <strong>Amkor Technology</strong> (a global OSAT leader).
-      </p>
-      <br>
-      <p>
-        This portfolio details 10 key engineering projects and technical journeys that highlight my progression as a junior engineer.
-        The exact analysis logs, SEM comparison tables, and design verification waveforms can be visually browsed in the <a href="/en/projects/" style="color: var(--accent-color); font-weight: 500;">Projects tab</a>.
-      </p>
-    `,
-    timeline: `
-      <div class="list-item">
-        <div class="item-header-row">
-          <div class="item-title-badge">
-            <a href="https://amkor.com" target="_blank" rel="noopener noreferrer" class="item-title-link">Amkor Technology</a>
-            <span class="status-badge">OSAT</span>
-          </div>
-          <span class="item-date-text">2026.07.27 ~ </span>
-        </div>
-        <p class="item-role-subtitle">Process Engineer (Die Preparation)</p>
-        <p class="item-description">
-          Working as a DP (Die Preparation) process engineer at Amkor Technology Korea, responsible for WBG (Wafer Backgrinding), WM (Wafer Mounting), LG (Laser Grooving), Saw (Dicing), and PNP (Pick and Place) processes.
-        </p>
-      </div>
+    homeTitle: "Junseo Oh | Customer-Facing Engineer & Builder",
+    homeDesc: "Portfolio of Junseo Oh — bridging engineering depth with customer-facing execution across BD, Technical Sales, Field Engineering, Community, and Product.",
+    blogGreeting: "Field notes on customer-facing execution, community building, organic growth, and technical problem solving.",
+    blogDesc: "Insights on customer coordination, community operations, and data-driven content growth.",
+    projectsDesc: "Selected projects spanning community partnerships, organic content growth, local campaigns, and hands-on engineering."
+  }
+};
 
-      <div class="list-item">
-        <div class="item-header-row">
-          <div class="item-title-badge">
-            <a href="https://www.kw.ac.kr" target="_blank" rel="noopener noreferrer" class="item-title-link">Kwangwoon University</a>
-            <span class="status-badge">B.S.</span>
-          </div>
-          <span class="item-date-text">2020.03 ~ 2027.02 (Candidate)</span>
-        </div>
-        <p class="item-role-subtitle">B.S. in Electrical Engineering</p>
-        <p class="item-description">
-          Completed a Bachelor's degree in Electrical Engineering, studying semiconductor devices, advanced packaging, and FPGA Verilog circuit design.
+// Home content details per track (semi = Root Semiconductor Track, biz = /biz/ Startup & Customer-Facing Track)
+const homeContentByTrack = {
+  semi: {
+    ko: {
+      title: "오준서",
+      location: "대한민국 서울",
+      bio: `
+        <p>
+          안녕하세요. 광운대학교에서 전기공학을 전공하고 있으며, 반도체 전/후공정 양산 수율 개선 및 공정 최적화에 집중하고 있는 엔지니어 오준서입니다.
+          2026년 7월부터 글로벌 OSAT 기업 <strong>앰코테크놀로지 코리아(Amkor Technology Korea)</strong> 기술1팀에서 Die Preparation 공정 엔지니어를 거쳐, 현재 Customer Engineer로 근무하고 있습니다.
         </p>
-      </div>
-    `
+        <br>
+        <p>
+          본 포트폴리오는 반도체 패키징·소자 공정, Spotfire 수율 데이터 분석, 디지털·아날로그 회로설계까지 직접 수행한 11개 핵심 엔지니어링 프로젝트를 담고 있습니다.
+          세부 분석 데이터, SEM 비교표, 설계 시뮬레이션 결과는 <a href="/ko/projects/" style="color: var(--accent-color); font-weight: 500;">프로젝트 탭</a>에서 확인하실 수 있습니다.
+        </p>
+      `,
+      timeline: `
+        <div class="list-item">
+          <div class="item-header-row">
+            <div class="item-title-badge">
+              <a href="https://amkor.com" target="_blank" rel="noopener noreferrer" class="item-title-link">Amkor Technology Korea</a>
+              <span class="status-badge">OSAT</span>
+            </div>
+            <span class="item-date-text">2026.07.27 ~ 현재</span>
+          </div>
+          <p class="item-role-subtitle">Customer Engineer (2026.10 ~ 현재) · DP Process Engineer (2026.07 ~ 2026.10)</p>
+          <p class="item-description">
+            글로벌 고객사 디바이스의 NPI~MP 전환 품질·수율 및 기술 이슈를 조율하는 Customer Engineer로 근무하고 있습니다. 이전 3개월간 DP 공정 엔지니어로 WBG, WM, UV Laser Grooving, Blade Sawing, Pick and Place 단위 공정의 파라미터 최적화, DOE 및 OCAP 표준화를 수행했습니다.
+          </p>
+        </div>
+
+        <div class="list-item">
+          <div class="item-header-row">
+            <div class="item-title-badge">
+              <a href="https://www.kw.ac.kr" target="_blank" rel="noopener noreferrer" class="item-title-link">광운대학교 (Kwangwoon University)</a>
+              <span class="status-badge">학사 (B.S.)</span>
+            </div>
+            <span class="item-date-text">2020.03 ~ 2027.02 (졸업 예정)</span>
+          </div>
+          <p class="item-role-subtitle">전기공학과 학사</p>
+          <p class="item-description">
+            전기공학을 전공하며 반도체 소자 제작(ITO OLED), 패키징·테스트 공정 메커니즘, Spotfire 수율 분석, FPGA Verilog 논리 설계 및 하드웨어 회로 검증을 수행했습니다.
+          </p>
+        </div>
+      `
+    },
+    en: {
+      title: "JUNSEO OH",
+      location: "Seoul, South Korea",
+      bio: `
+        <p>
+          Hello, I am Junseo Oh, an Electrical Engineering senior at Kwangwoon University focused on semiconductor process engineering, yield optimization, and hardware verification.
+          Since July 2026, I have been working at <strong>Amkor Technology Korea</strong>, progressing from Die Preparation Process Engineer to Customer Engineer.
+        </p>
+        <br>
+        <p>
+          This portfolio documents 11 core engineering projects spanning semiconductor packaging, device fabrication, Spotfire yield analytics, and digital/analog circuit design.
+          Detailed experimental data, SEM analyses, and waveforms are available in the <a href="/en/projects/" style="color: var(--accent-color); font-weight: 500;">Projects tab</a>.
+        </p>
+      `,
+      timeline: `
+        <div class="list-item">
+          <div class="item-header-row">
+            <div class="item-title-badge">
+              <a href="https://amkor.com" target="_blank" rel="noopener noreferrer" class="item-title-link">Amkor Technology Korea</a>
+              <span class="status-badge">OSAT</span>
+            </div>
+            <span class="item-date-text">2026.07.27 ~ Present</span>
+          </div>
+          <p class="item-role-subtitle">Customer Engineer (2026.10 ~ Present) · DP Process Engineer (2026.07 ~ 2026.10)</p>
+          <p class="item-description">
+            Managing quality, yield, and technical coordination for a global client device transitioning from NPI to mass production. Previously led unit-process parameter optimization, DOE execution, and OCAP documentation across WBG, WM, UV Laser Grooving, Blade Sawing, and Pick and Place.
+          </p>
+        </div>
+
+        <div class="list-item">
+          <div class="item-header-row">
+            <div class="item-title-badge">
+              <a href="https://www.kw.ac.kr" target="_blank" rel="noopener noreferrer" class="item-title-link">Kwangwoon University</a>
+              <span class="status-badge">B.S.</span>
+            </div>
+            <span class="item-date-text">2020.03 ~ 2027.02 (Candidate)</span>
+          </div>
+          <p class="item-role-subtitle">B.S. in Electrical Engineering</p>
+          <p class="item-description">
+            Majored in Electrical Engineering with hands-on research in ITO-based OLED fabrication, semiconductor packaging & test, Spotfire yield analytics, and FPGA Verilog digital systems.
+          </p>
+        </div>
+      `
+    }
+  },
+  biz: {
+    ko: {
+      title: "오준서",
+      location: "대한민국 서울",
+      bio: `
+        <p>
+          안녕하세요. <strong>앰코테크놀로지 코리아</strong>에서 Customer DRI Engineer로 일하고 있는 오준서입니다. 하는 일은 Project Manager와 유사합니다.
+          하나의 디바이스를 리딩하며 글로벌 고객사와 공정 엔지니어 사이에서 요구사항과 불량 이슈를 조율하고 있습니다.
+        </p>
+        <br>
+        <p>
+          회사 밖에서는 4,945명 팔로워 채널 <strong>@kkomsubuilder</strong>를 키우고, 러닝 커뮤니티 <strong>2001Runners</strong>를 총괄하며 NIKE Gangnam·Onyourmark·카스 라이트·아모레퍼시픽과 브랜드 파트너십을 맺어왔습니다.
+          공학 기반의 기술 이해도를 바탕으로 현장을 뛰며 고객과 제품을 직접 연결하는 <strong>BD · Technical Sales · Field Engineering · PM · Community</strong> 커리어를 만들어가고 있습니다.
+          주요 실행 프로젝트는 <a href="/ko/projects/" style="color: var(--accent-color); font-weight: 500;">프로젝트 탭</a>에서 보실 수 있습니다.
+        </p>
+      `,
+      timeline: `
+        <div class="list-item">
+          <div class="item-header-row">
+            <div class="item-title-badge">
+              <a href="https://amkor.com" target="_blank" rel="noopener noreferrer" class="item-title-link">Amkor Technology Korea</a>
+              <span class="status-badge">Customer DRI</span>
+            </div>
+            <span class="item-date-text">2026.07.27 ~ 현재</span>
+          </div>
+          <p class="item-role-subtitle">Customer DRI Engineer (2026.10 ~ 현재) · DP Process Engineer (2026.07 ~ 2026.10)</p>
+          <p class="item-description">
+            글로벌 고객사를 직접 상대하며 공장에서 생산되는 디바이스의 품질과 수율을 책임지고 있습니다. 고객 요청을 Action Item으로 쪼개 엔지니어들에게 분배·관리하고, 해외 고객 감사 클린룸 영어 브리핑과 불량 재현 테스트 조율을 수행했습니다.
+          </p>
+        </div>
+
+        <div class="list-item">
+          <div class="item-header-row">
+            <div class="item-title-badge">
+              <span class="item-title-link">2001Runners</span>
+              <span class="status-badge">Community</span>
+            </div>
+            <span class="item-date-text">2024.03 ~ 현재</span>
+          </div>
+          <p class="item-role-subtitle">총괄 회장 · 커뮤니티 운영 및 브랜드 파트너십</p>
+          <p class="item-description">
+            NIKE Gangnam, Onyourmark, 카스 라이트, 아모레퍼시픽 브랜드 협업·협찬을 직접 제안해 체결하고, 게스트 전환 퍼널 표준화로 정규 회원 재등록률 83.3% 및 연간 60명+ 신규 게스트 유입을 달성했습니다.
+          </p>
+        </div>
+
+        <div class="list-item">
+          <div class="item-header-row">
+            <div class="item-title-badge">
+              <a href="https://www.kw.ac.kr" target="_blank" rel="noopener noreferrer" class="item-title-link">광운대학교 (Kwangwoon University)</a>
+              <span class="status-badge">학사 (B.S.)</span>
+            </div>
+            <span class="item-date-text">2020.03 ~ 2027.02 (졸업 예정)</span>
+          </div>
+          <p class="item-role-subtitle">전기공학과 학사</p>
+          <p class="item-description">
+            전기공학 전공 기반의 하드웨어·반도체 기술 이해도를 쌓으며 FPGA, OLED 소자 제작, 데이터 분석 및 AI 워크플로우 자동화 프로젝트를 수행했습니다.
+          </p>
+        </div>
+      `
+    },
+    en: {
+      title: "JUNSEO OH",
+      location: "Seoul, South Korea",
+      bio: `
+        <p>
+          Hello, I am Junseo Oh, currently working as a Customer DRI Engineer at <strong>Amkor Technology Korea</strong>—a role closely aligned with technical Project Management.
+          I lead coordination for a client device, aligning global customer requirements and quality actions with fab process engineers.
+        </p>
+        <br>
+        <p>
+          Outside work, I grew <strong>@kkomsubuilder</strong> from 0 to 4,945 followers (2.1M views) and lead <strong>2001Runners</strong>, closing brand partnerships with NIKE Gangnam, Onyourmark, Cass Light, and Amorepacific.
+          Combining engineering fluency with hands-on customer execution, I focus on <strong>BD, Technical Sales, Field Engineering, PM, and Community</strong> roles.
+          Browse my selected execution cases in the <a href="/en/projects/" style="color: var(--accent-color); font-weight: 500;">Projects tab</a>.
+        </p>
+      `,
+      timeline: `
+        <div class="list-item">
+          <div class="item-header-row">
+            <div class="item-title-badge">
+              <a href="https://amkor.com" target="_blank" rel="noopener noreferrer" class="item-title-link">Amkor Technology Korea</a>
+              <span class="status-badge">Customer DRI</span>
+            </div>
+            <span class="item-date-text">2026.07.27 ~ Present</span>
+          </div>
+          <p class="item-role-subtitle">Customer DRI Engineer (2026.10 ~ Present) · DP Process Engineer (2026.07 ~ 2026.10)</p>
+          <p class="item-description">
+            Direct customer point of contact responsible for quality and yield on an assigned production device. Break down customer requests into engineering action items, coordinate failure reproduction tests, and deliver English technical briefings during global client audits.
+          </p>
+        </div>
+
+        <div class="list-item">
+          <div class="item-header-row">
+            <div class="item-title-badge">
+              <span class="item-title-link">2001Runners</span>
+              <span class="status-badge">Community</span>
+            </div>
+            <span class="item-date-text">2024.03 ~ Present</span>
+          </div>
+          <p class="item-role-subtitle">President · Community Operations & Brand Partnerships</p>
+          <p class="item-description">
+            Pitched and closed sponsorships with NIKE Gangnam, Onyourmark, Cass Light, and Amorepacific. Standardized guest-to-member onboarding funnels to achieve an 83.3% renewal rate and 60+ annual new guests.
+          </p>
+        </div>
+
+        <div class="list-item">
+          <div class="item-header-row">
+            <div class="item-title-badge">
+              <a href="https://www.kw.ac.kr" target="_blank" rel="noopener noreferrer" class="item-title-link">Kwangwoon University</a>
+              <span class="status-badge">B.S.</span>
+            </div>
+            <span class="item-date-text">2020.03 ~ 2027.02 (Candidate)</span>
+          </div>
+          <p class="item-role-subtitle">B.S. in Electrical Engineering</p>
+          <p class="item-description">
+            Built a strong technical foundation in Electrical Engineering through FPGA digital design, ITO-OLED device fabrication, yield data analytics, and AI workflow automation.
+          </p>
+        </div>
+      `
+    }
   }
 };
 
 // Unified dynamic page compiler
-function compilePage(content, title, description, activeNav, lang = 'ko', depth = 1, overrideLangSwitchHref = null, ogImage = null) {
+function compilePage(content, title, description, activeNav, lang = 'ko', depth = 1, overrideLangSwitchHref = null, ogImage = null, trackPrefix = '', isDetail = false) {
   const relPath = '../'.repeat(depth);
-  const locale = localeDict[lang];
+  const locale = trackPrefix === 'biz/'
+    ? { ...localeDict[lang], ...bizLocaleOverrides[lang] }
+    : localeDict[lang];
 
   // Resolve absolute Open Graph image URL
   const defaultOgImage = 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80';
@@ -539,26 +743,31 @@ function compilePage(content, title, description, activeNav, lang = 'ko', depth 
   if (overrideLangSwitchHref) {
     switchTargetUrl = overrideLangSwitchHref;
   } else if (activeNav === 'home') {
-    switchTargetUrl = `${relPath}${targetOppositeLang}/index.html`;
+    switchTargetUrl = `${relPath}${trackPrefix}${targetOppositeLang}/index.html`;
   } else if (activeNav === 'blog') {
-    switchTargetUrl = `${relPath}${targetOppositeLang}/blog/index.html`;
+    switchTargetUrl = `${relPath}${trackPrefix}${targetOppositeLang}/blog/index.html`;
   } else if (activeNav === 'projects') {
-    switchTargetUrl = `${relPath}${targetOppositeLang}/projects/index.html`;
+    switchTargetUrl = `${relPath}${trackPrefix}${targetOppositeLang}/projects/index.html`;
   }
 
   let header = headerTpl
-    .replace('{{navHomeHref}}', `${relPath}${lang}/index.html`)
+    .replace('{{navHomeHref}}', `${relPath}${trackPrefix}${lang}/index.html`)
     .replace('{{navHomeLabel}}', locale.navHomeLabel)
-    .replace('{{navBlogHref}}', `${relPath}${lang}/blog/index.html`)
+    .replace('{{navBlogHref}}', `${relPath}${trackPrefix}${lang}/blog/index.html`)
     .replace('{{navBlogLabel}}', locale.navBlogLabel)
-    .replace('{{navProjectsHref}}', `${relPath}${lang}/projects/index.html`)
+    .replace('{{navProjectsHref}}', `${relPath}${trackPrefix}${lang}/projects/index.html`)
     .replace('{{navProjectsLabel}}', locale.navProjectsLabel)
     .replace('{{langSwitchHref}}', switchTargetUrl)
     .replace('{{langSwitchLabel}}', locale.langSwitchLabel)
-    .replace('{{themeToggleTooltip}}', locale.themeToggleTooltip)
-    .replace('{{langSwitchTooltip}}', locale.langSwitchTooltip);
+    .replace(/{{themeToggleTooltip}}/g, locale.themeToggleTooltip)
+    .replace(/{{langSwitchTooltip}}/g, locale.langSwitchTooltip);
+
+  const copyrightText = lang === 'ko'
+    ? '© 2026 오준서 (Junseo Oh). All rights reserved.'
+    : '© 2026 Junseo Oh. All rights reserved.';
 
   let footer = footerTpl
+    .replace('{{copyright}}', copyrightText)
     .replace('src="/main.js"', `src="${relPath}main.js"`);
 
   // Mark active nav link
@@ -568,14 +777,18 @@ function compilePage(content, title, description, activeNav, lang = 'ko', depth 
 
   // Resolve root paths in contents dynamically
   let resolvedContent = content
-    .replace(/href="\/ko\/"/g, `href="${relPath}ko/index.html"`)
-    .replace(/href="\/ko\/blog\/"/g, `href="${relPath}ko/blog/index.html"`)
-    .replace(/href="\/ko\/projects\/"/g, `href="${relPath}ko/projects/index.html"`)
-    .replace(/href="\/en\/"/g, `href="${relPath}en/index.html"`)
-    .replace(/href="\/en\/blog\/"/g, `href="${relPath}en/blog/index.html"`)
-    .replace(/href="\/en\/projects\/"/g, `href="${relPath}en/projects/index.html"`);
+    .replace(/href="\/ko\/"/g, `href="${relPath}${trackPrefix}ko/index.html"`)
+    .replace(/href="\/ko\/blog\/"/g, `href="${relPath}${trackPrefix}ko/blog/index.html"`)
+    .replace(/href="\/ko\/projects\/"/g, `href="${relPath}${trackPrefix}ko/projects/index.html"`)
+    .replace(/href="\/en\/"/g, `href="${relPath}${trackPrefix}en/index.html"`)
+    .replace(/href="\/en\/blog\/"/g, `href="${relPath}${trackPrefix}en/blog/index.html"`)
+    .replace(/href="\/en\/projects\/"/g, `href="${relPath}${trackPrefix}en/projects/index.html"`);
 
-  const mainClass = depth === 3 ? 'max-w-5xl' : 'max-w-2xl';
+  if (trackPrefix) {
+    resolvedContent = resolvedContent.replace(/src="\.\.\/\.\.\/\.\.\/assets\//g, `src="${relPath}assets/`);
+  }
+
+  const mainClass = isDetail ? 'max-w-5xl' : 'max-w-2xl';
 
   return `<!DOCTYPE html>
 <html lang="${lang}">
@@ -653,7 +866,7 @@ function generateTocAndProcessContent(content, lang) {
 
 // 1. Root index.html redirector (redirects directly to Korean version)
 const rootIndexContent = `<!DOCTYPE html>
-<html>
+<html lang="ko">
 <head>
   <meta charset="UTF-8">
   <link rel="icon" type="image/svg+xml" href="./logo/favicon.svg?v=1.0.1">
@@ -718,13 +931,72 @@ async function buildAll() {
   console.log("🧠 Calculating content semantic similarities via Gemini Embeddings...");
   const recommendationsMap = await computeRecommendations(allItems);
 
-  // Build all localized pages for both KO and EN
+  // Generate /biz/index.html redirect to /biz/ko/index.html
+  const bizDir = path.join(ROOT, 'biz');
+  if (!fs.existsSync(bizDir)) fs.mkdirSync(bizDir, { recursive: true });
+  const bizRootIndex = `<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오준서 | Customer-Facing Engineer & Builder</title>
+  <meta name="description" content="공학 기반의 기술 이해도로 고객과 현장을 연결하는 오준서의 비즈니스·커뮤니티·프로덕트 포트폴리오입니다.">
+  <link rel="icon" type="image/svg+xml" href="../logo/favicon.svg?v=1.0.1">
+  <link rel="icon" type="image/png" sizes="32x32" href="../logo/favicon-32x32.png?v=1.0.1">
+  <link rel="apple-touch-icon" sizes="180x180" href="../logo/apple-touch-icon.png?v=1.0.1">
+  <link rel="manifest" href="../site.webmanifest">
+  <meta http-equiv="refresh" content="0; url=./ko/index.html">
+  <script>window.location.replace('./ko/index.html');</script>
+</head>
+<body>
+  <p>Redirecting to <a href="./ko/index.html">Korean portfolio</a>...</p>
+</body>
+</html>`;
+  fs.writeFileSync(path.join(bizDir, 'index.html'), bizRootIndex);
+  console.log('Generated /biz/index.html');
+
+  const trackConfigs = [
+    {
+      id: 'semi',
+      prefix: '',
+      depthOffset: 0,
+      dirRoot: ROOT,
+      projects: projectsMeta.filter(p => !p.tracks || p.tracks.includes('semi')),
+      posts: allBlogPosts.filter(p => !p.tracks || p.tracks.includes('semi'))
+    },
+    {
+      id: 'biz',
+      prefix: 'biz/',
+      depthOffset: 1,
+      dirRoot: bizDir,
+      projects: projectsMeta.filter(p => p.tracks && p.tracks.includes('biz')),
+      posts: allBlogPosts.filter(p => p.tracks ? p.tracks.includes('biz') : ['Career', 'Insight', 'Architecture'].includes(p.category))
+    }
+  ];
+
+  // Build all localized pages for both tracks (semi + biz) and both languages (ko + en)
+  trackConfigs.forEach(track => {
+  const trackPrefix = track.prefix;
+  const depthOffset = track.depthOffset;
+  const trackProjects = track.projects;
+  const trackPosts = track.posts;
+  const trackPostSlugSet = new Set(trackPosts.map(p => p.slug));
+  const trackProjectSlugSet = new Set(trackProjects.map(p => p.slug));
+
   languages.forEach(lang => {
-  const locale = localeDict[lang];
-  const homeData = homeContentDict[lang];
-  const dirLang = path.join(ROOT, lang);
-  const dirBlog = path.join(ROOT, lang, 'blog');
-  const dirProjects = path.join(ROOT, lang, 'projects');
+  const locale = track.id === 'biz'
+    ? { ...localeDict[lang], ...bizLocaleOverrides[lang] }
+    : localeDict[lang];
+  const homeData = homeContentByTrack[track.id][lang];
+  const dirLang = path.join(track.dirRoot, lang);
+  const dirBlog = path.join(track.dirRoot, lang, 'blog');
+  const dirProjects = path.join(track.dirRoot, lang, 'projects');
+
+  [dirLang, dirBlog, dirProjects].forEach(dir => {
+    if (!fs.existsSync(dir)) {
+      fs.mkdirSync(dir, { recursive: true });
+    }
+  });
 
   // Build Carousel markup for this language (fixed template literal rendering)
   const homeCarouselContent = `
@@ -824,25 +1096,26 @@ async function buildAll() {
 </section>
 `;
 
-  fs.writeFileSync(path.join(dirLang, 'index.html'), compilePage(homeContent, locale.homeTitle, locale.homeDesc, 'home', lang, 1));
-  console.log(`Generated /${lang}/index.html`);
+  fs.writeFileSync(path.join(dirLang, 'index.html'), compilePage(homeContent, locale.homeTitle, locale.homeDesc, 'home', lang, 1 + depthOffset, null, null, trackPrefix, false));
+  console.log(`Generated /${trackPrefix}${lang}/index.html`);
 
 
   // 3. Blog List & Individual Blog Articles
-  const allBlogPosts = [...blogPosts, ...newBlogPosts];
-  globalAllBlogPosts = allBlogPosts;
+  if (track.id === 'semi') {
+    globalAllBlogPosts = trackPosts;
+  }
 
   // Extract unique categories dynamically
-  const categories = Array.from(new Set(allBlogPosts.map(p => p.category))).filter(Boolean);
+  const categories = Array.from(new Set(trackPosts.map(p => p.category))).filter(Boolean);
   categories.sort();
 
   const categoryButtons = [
-    `<button class="tag-filter-btn active" data-category="all">All</button>`,
+    `<button class="tag-filter-btn active" data-category="all">${locale.filterAll}</button>`,
     ...categories.map(cat => `<button class="tag-filter-btn" data-category="${cat}">${cat}</button>`)
   ].join('\n');
 
   // Generate individual blog post pages for this language
-  allBlogPosts.forEach(post => {
+  trackPosts.forEach(post => {
     const postDir = path.join(dirBlog, post.slug);
     if (!fs.existsSync(postDir)) {
       fs.mkdirSync(postDir, { recursive: true });
@@ -863,9 +1136,10 @@ async function buildAll() {
     // Cross-language details mapping
     const targetOppositeLang = (lang === 'ko') ? 'en' : 'ko';
     const hasOppositePost = post[targetOppositeLang] ? true : false;
+    const detailRelRoot = '../'.repeat(3 + depthOffset);
     const oppositeLangSwitchHref = hasOppositePost 
-      ? `../../../${targetOppositeLang}/blog/${post.slug}/index.html` 
-      : `../../../${targetOppositeLang}/blog/index.html`;
+      ? `${detailRelRoot}${trackPrefix}${targetOppositeLang}/blog/${post.slug}/index.html` 
+      : `${detailRelRoot}${trackPrefix}${targetOppositeLang}/blog/index.html`;
 
     const postContent = `
       <article class="prose-article">
@@ -893,11 +1167,11 @@ async function buildAll() {
                   <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
                   <span>${locale.copyForLlm}</span>
                 </button>
-                <a class="ai-dropdown-item" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent('https://junseo.site/' + lang + '/blog/' + post.slug + '/')}" target="_blank">
+                <a class="ai-dropdown-item" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent('https://junseo.site/' + trackPrefix + lang + '/blog/' + post.slug + '/')}" target="_blank">
                   <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
                   <span>${locale.shareOnLinkedin}</span>
                 </a>
-                <a class="ai-dropdown-item" href="mailto:?subject=${encodeURIComponent(langData.title)}&body=${encodeURIComponent('오준서 님의 블로그 글을 공유합니다: https://junseo.site/' + lang + '/blog/' + post.slug + '/')}" style="text-decoration: none;">
+                <a class="ai-dropdown-item" href="mailto:?subject=${encodeURIComponent(langData.title)}&body=${encodeURIComponent((lang === 'ko' ? '오준서 님의 블로그 글을 공유합니다: ' : 'Sharing an article by Junseo Oh: ') + 'https://junseo.site/' + trackPrefix + lang + '/blog/' + post.slug + '/')}" style="text-decoration: none;">
                   <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                   <span>${locale.sendViaEmail}</span>
                 </a>
@@ -939,7 +1213,7 @@ async function buildAll() {
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = ${JSON.stringify(recommendationsMap[post.slug]?.slice(0, 3) || [])};
+            const recommended = ${JSON.stringify((recommendationsMap[`${lang}_blog_${post.slug}`] || []).filter(r => trackPostSlugSet.has(r.slug)).slice(0, 3))};
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {
@@ -972,12 +1246,11 @@ async function buildAll() {
     const postImgMatch = langData.content && langData.content.match(/<img[^>]+src=["']([^"']+)["']/i);
     const postOgImage = post.image || (postImgMatch ? postImgMatch[1] : null);
 
-    fs.writeFileSync(path.join(postDir, 'index.html'), compilePage(postContent, `${langData.title} ${locale.titleSuffix}`, langData.description, 'blog', lang, 3, oppositeLangSwitchHref, postOgImage));
-    console.log(`Generated /${lang}/blog/${post.slug}/index.html`);
+    fs.writeFileSync(path.join(postDir, 'index.html'), compilePage(postContent, `${langData.title} ${locale.titleSuffix}`, langData.description, 'blog', lang, 3 + depthOffset, oppositeLangSwitchHref, postOgImage, trackPrefix, true));
   });
 
   // Generate /lang/blog/index.html (Blog listing page)
-  let blogListings = allBlogPosts.map(post => {
+  let blogListings = trackPosts.map(post => {
     const trans = post[lang];
     const cleanContent = trans.content.replace(/<[^>]*>/g, ' ').replace(/"/g, '&quot;').toLowerCase();
     const readingTime = calculateReadingTime(trans.content, lang);
@@ -1036,8 +1309,8 @@ async function buildAll() {
   </div>
   `;
 
-  fs.writeFileSync(path.join(dirBlog, 'index.html'), compilePage(blogIndexContent, locale.blogTitle, locale.blogDesc, 'blog', lang, 2));
-  console.log(`Generated /${lang}/blog/index.html`);
+  fs.writeFileSync(path.join(dirBlog, 'index.html'), compilePage(blogIndexContent, locale.blogTitle, locale.blogDesc, 'blog', lang, 2 + depthOffset, null, null, trackPrefix, false));
+  console.log(`Generated /${trackPrefix}${lang}/blog/index.html (${trackPosts.length} posts)`);
 
 
   // Helper function to format compact period dates per language
@@ -1055,9 +1328,10 @@ async function buildAll() {
   }
 
   // 4. Projects Page (/lang/projects/index.html)
-  let designGridContent = projectsMeta.map(p => {
+  const listRelRoot = '../'.repeat(2 + depthOffset);
+  let designGridContent = trackProjects.map(p => {
     const trans = p[lang];
-    const imgPath = p.image.startsWith('/') ? '../../' + p.image.substring(1) : p.image;
+    const imgPath = p.image.startsWith('/') ? listRelRoot + p.image.substring(1) : p.image;
     const tagHTML = p.tags ? p.tags.map(t => `<span class="design-card-tag">${t.trim()}</span>`).join('') : '';
     const formattedPeriod = formatCompactPeriod(p.period, lang);
     return `
@@ -1102,8 +1376,12 @@ async function buildAll() {
 
     <div class="projects-tags-container" style="display: flex; gap: 0.5rem; margin-bottom: 2rem; flex-wrap: wrap;">
       <button class="tag-filter-btn active" data-filter="all">${locale.filterAll}</button>
-      <button class="tag-filter-btn" data-filter="hardware">${locale.filterHardware}</button>
-      <button class="tag-filter-btn" data-filter="software">${locale.filterSoftware}</button>
+      ${track.id === 'biz'
+        ? `<button class="tag-filter-btn" data-filter="business">${locale.filterBusiness}</button>
+      <button class="tag-filter-btn" data-filter="software">${locale.filterSoftwareAi}</button>
+      <button class="tag-filter-btn" data-filter="hardware">${locale.filterHardware}</button>`
+        : `<button class="tag-filter-btn" data-filter="hardware">${locale.filterHardware}</button>
+      <button class="tag-filter-btn" data-filter="software">${locale.filterSoftware}</button>`}
     </div>
     
     <div class="design-grid-container" id="projects-grid">
@@ -1112,11 +1390,11 @@ async function buildAll() {
   </div>
   `;
 
-  fs.writeFileSync(path.join(dirProjects, 'index.html'), compilePage(designIndexContent, locale.projectsTitle, locale.projectsDesc, 'projects', lang, 2));
-  console.log(`Generated /${lang}/projects/index.html`);
+  fs.writeFileSync(path.join(dirProjects, 'index.html'), compilePage(designIndexContent, locale.projectsTitle, locale.projectsDesc, 'projects', lang, 2 + depthOffset, null, null, trackPrefix, false));
+  console.log(`Generated /${trackPrefix}${lang}/projects/index.html (${trackProjects.length} projects)`);
 
   // Generate individual project detail pages
-  projectsMeta.forEach(proj => {
+  trackProjects.forEach(proj => {
     const projDir = path.join(dirProjects, proj.slug);
     if (!fs.existsSync(projDir)) {
       fs.mkdirSync(projDir, { recursive: true });
@@ -1143,7 +1421,8 @@ async function buildAll() {
 
     // Cross-language details mapping
     const targetOppositeLang = (lang === 'ko') ? 'en' : 'ko';
-    const oppositeLangSwitchHref = `../../../${targetOppositeLang}/projects/${proj.slug}/index.html`;
+    const projDetailRelRoot = '../'.repeat(3 + depthOffset);
+    const oppositeLangSwitchHref = `${projDetailRelRoot}${trackPrefix}${targetOppositeLang}/projects/${proj.slug}/index.html`;
 
     const projectContent = `
       <article class="prose-article">
@@ -1171,11 +1450,11 @@ async function buildAll() {
                   <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
                   <span>${locale.copyForLlm}</span>
                 </button>
-                <a class="ai-dropdown-item" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent('https://junseo.site/' + lang + '/projects/' + proj.slug + '/')}" target="_blank">
+                <a class="ai-dropdown-item" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent('https://junseo.site/' + trackPrefix + lang + '/projects/' + proj.slug + '/')}" target="_blank">
                   <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
                   <span>${locale.shareOnLinkedin}</span>
                 </a>
-                <a class="ai-dropdown-item" href="mailto:?subject=${encodeURIComponent(projDetail.title)}&body=${encodeURIComponent('오준서 님의 프로젝트 레포트를 공유합니다: https://junseo.site/' + lang + '/projects/' + proj.slug + '/')}" style="text-decoration: none;">
+                <a class="ai-dropdown-item" href="mailto:?subject=${encodeURIComponent(projDetail.title)}&body=${encodeURIComponent((lang === 'ko' ? '오준서 님의 프로젝트 레포트를 공유합니다: ' : 'Sharing a project report by Junseo Oh: ') + 'https://junseo.site/' + trackPrefix + lang + '/projects/' + proj.slug + '/')}" style="text-decoration: none;">
                   <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
                   <span>${locale.sendViaEmail}</span>
                 </a>
@@ -1217,7 +1496,7 @@ async function buildAll() {
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = ${JSON.stringify(recommendationsMap[proj.slug]?.slice(0, 3) || [])};
+            const recommended = ${JSON.stringify((recommendationsMap[`${lang}_project_${proj.slug}`] || []).filter(r => trackProjectSlugSet.has(r.slug)).slice(0, 3))};
             const recommendedGrid = document.getElementById('recommended-projects-grid');
             
             if (recommendedGrid) {
@@ -1247,10 +1526,10 @@ async function buildAll() {
     `;
 
     const projOgImage = proj.image || null;
-    fs.writeFileSync(path.join(projDir, 'index.html'), compilePage(projectContent, `${projDetail.title} ${locale.titleSuffix}`, proj[lang].description, 'projects', lang, 3, oppositeLangSwitchHref, projOgImage));
-    console.log(`Generated /${lang}/projects/${proj.slug}/index.html`);
+    fs.writeFileSync(path.join(projDir, 'index.html'), compilePage(projectContent, `${projDetail.title} ${locale.titleSuffix}`, proj[lang].description, 'projects', lang, 3 + depthOffset, oppositeLangSwitchHref, projOgImage, trackPrefix, true));
   });
 });
+}); // end trackConfigs.forEach
 
 // Sitemap Generator
 function generateSitemap(allPosts) {
@@ -1286,7 +1565,7 @@ function generateSitemap(allPosts) {
     });
   });
 
-  projectsMeta.forEach(proj => {
+  projectsMeta.filter(p => !p.tracks || p.tracks.includes('semi')).forEach(proj => {
     ['ko', 'en'].forEach(lang => {
       xml += `  <url>\n`;
       xml += `    <loc>${baseUrl}/${lang}/projects/${proj.slug}/index.html</loc>\n`;

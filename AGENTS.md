@@ -122,11 +122,6 @@
 
 ---
 
-## 5. 🔄 Karpathy-Style LLM Wiki Management Rules
-*   **3-Layer Compliance**: Always follow the directory separation guidelines defined in `WIKI_SCHEMA.md` (Raw Sources, Wiki Pages, and Schema).
-*   **Automation Tools**: Utilize `./scripts/ingest.py` for compiling/propagating raw resources, `./scripts/query.py --save` for synthesizing queries into the permanent knowledge base (compounding), and `./scripts/lint.py` for health-checking link integrity and resolving contradictions.
-*   **Bookkeeping & Indexing**: Ensure every ingestion or synthesis updates `log.md` chronologically and indexes target files under content categories in `Index.md`.
-
 ---
 
 ## 6. Current Projects Reference List
@@ -228,7 +223,7 @@ Here is the standardized list of projects implemented in the portfolio (`project
    - Obsidian Local REST API MCP 서버 연결이 유휴(Idle)이거나 오류(Connection Refused 등)가 발생할 가능성이 높으므로, 로컬 위키 저장 디렉토리인 `/Users/oasunryo/문서/Antigravity/creator/wiki/`로 **마크다운(`.md`) 파일을 직접 생성하거나 복사/이동하는 방식으로 우선 관리**합니다.
    
 2. **트러블슈팅 및 가이드 갱신 자동화**:
-   - 사용자와의 인터랙션(자동화 스크립트 트러블슈팅, API 오류 극복 등)을 통해 획득한 핵심 지식이나 해결책은 반드시 로컬 위키 내의 블로그 개발 가이드 문서인 `/Users/oasunryo/antigravity-wiki/2026-06-05-obsidian-users-oasunryo-ant...-88fce864/troubleshooting_and_dev_guide.md`에 실시간으로 반영(수정 또는 추가)하여 지식을 지속해서 동기화해야 합니다.
+   - 사용자와의 인터랙션(자동화 스크립트 트러블슈팅, API 오류 극복 등)을 통해 획득한 핵심 지식이나 해결책은 반드시 프로젝트 내 `docs/troubleshooting_and_dev_guide.md`에 실시간으로 반영(수정 또는 추가)하여 지식을 지속해서 동기화해야 합니다.
 
 3. **명명 규칙 준수**:
    - 위키 폴더 내의 파일명은 영문 소문자와 언더스코어(`_`) 조합을 기본으로 사용합니다 (예: `portfolio_demo_recording_guide.md`).
@@ -248,3 +243,8 @@ Here is the standardized list of projects implemented in the portfolio (`project
 3. **명확하고 정량적인 보고 (Conciseness & Honesty)**:
    - 작업 결과 보고는 정성적 수식어("완벽하게", "결함 없이" 등)를 배제하고, 변경된 파일 명세와 구체적으로 동작하는 핵심 코드 블록만 간결하게 요약하십시오.
    - 결정이 필요한 아키텍처나 UI 디자인 시안은 장황하게 설명하지 말고, 2~3가지 핵심 대안의 장단점을 명확한 비교표로 만들어 제시하십시오.
+
+
+## Context & Style Auto-Sync Rule (Always-On)
+- **Latest Snapshot**: `docs/CONTEXT_SNAPSHOT.md`
+- **Automatic Sync Without Explicit Prompt**: Whenever the user shares new career/portfolio directions, updated project metrics, design decisions, or self-written prose in any conversation, proactively and automatically update `docs/CONTEXT_SNAPSHOT.md` (and `AGENTS.md` if applicable) without waiting for explicit permission.

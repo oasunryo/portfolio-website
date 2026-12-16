@@ -9,19 +9,19 @@
 <link rel="manifest" href="../../site.webmanifest">
 <meta name="theme-color" content="#c2410c">
 <title>블로그</title>
-<meta name="description" content="반도체 패키징 및 테스트 엔지니어 오준서의 기술 블로그입니다.">
+<meta name="description" content="반도체 공정 및 고객 대응 엔지니어 오준서의 기술 블로그입니다.">
 <link rel="stylesheet" href="../../index.css">
 
 <!-- Open Graph / Facebook / LinkedIn -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="블로그">
-<meta property="og:description" content="반도체 패키징 및 테스트 엔지니어 오준서의 기술 블로그입니다.">
+<meta property="og:description" content="반도체 공정 및 고객 대응 엔지니어 오준서의 기술 블로그입니다.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="블로그">
-<meta name="twitter:description" content="반도체 패키징 및 테스트 엔지니어 오준서의 기술 블로그입니다.">
+<meta name="twitter:description" content="반도체 공정 및 고객 대응 엔지니어 오준서의 기술 블로그입니다.">
 <meta name="twitter:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
 <!-- Lucide Icons CDN -->
 <script src="https://unpkg.com/lucide@latest"></script>
@@ -73,11 +73,11 @@
       <a href="../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../en/blog/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../en/blog/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -90,14 +90,14 @@
     </a>
     <header class="mb-10" style="margin-bottom: 2.5rem;">
       <h1 style="font-family: var(--font-sans); font-size: 2.2rem; font-weight: 600; margin-bottom: 0.5rem;">Blog</h1>
-      <p style="font-size: 1.1rem; color: var(--text-secondary);">반도체 전/후공정 기술 연구 및 엔지니어로서 기록하는 유용한 경험과 깊은 생각들</p>
+      <p style="font-size: 1.1rem; color: var(--text-secondary);">반도체 전/후공정 기술 연구 및 양산 현장에서 기록하는 엔지니어링 인사이트</p>
     </header>
     
     <input type="text" id="blog-search" class="search-input-box" placeholder="글 검색..." style="margin-bottom: 1.25rem;">
     
     <div class="blog-controls-row">
       <div class="blog-tags-container">
-        <button class="tag-filter-btn active" data-category="all">All</button>
+        <button class="tag-filter-btn active" data-category="all">전체</button>
 <button class="tag-filter-btn" data-category="Architecture">Architecture</button>
 <button class="tag-filter-btn" data-category="Career">Career</button>
 <button class="tag-filter-btn" data-category="Hardware">Hardware</button>
@@ -1687,6 +1687,30 @@
     </div>
     
 
+    <div class="blog-table-row blog-hover-item" data-category="Semiconductor" data-date="2026-10-12" data-title="dp 공정 엔지니어에서 customer engineer로 시야가 넓어지며 배운 것" data-description="설비 파라미터 최적화 중심의 단위 공정 업무에서 고객사 요구사항과 전 공정 수율을 조율하는 Customer DRI 역할로 확장되며 체득한 소통과 문제 해결 기준." data-search-content=" 단위 공정의 깊이와 전체 디바이스의 시야 
+ 입사 초기 3개월 동안 die preparation 공정에서 backgrinding, wafer mounting, uv laser grooving, blade sawing, pick and place 설비의 파라미터와 불량 메커니즘을 파고들었다. 단위 공정에서는 특정 설비의 로그와 계측 데이터를 좁혀 들어가 물리적 원인을 찾는 집중력이 핵심이다. 
+ 이후 고객 대응을 지원하는 customer engineer 역할을 맡게 되면서 같은 이슈를 바라보는 해상도가 완전히 달라졌다. 하나의 lot에서 발생한 결함은 단일 설비의 문제가 아니라 이전 공정 이력, 자재 조건, 고객사 납기 및 품질 기준이 맞물린 결과인 경우가 많았다. 
+ 
+ 관찰과 가설을 분리하는 보고 습관 
+ 글로벌 고객사와 공정 엔지니어 사이에서 요구사항을 조율할 때 가장 위험한 습관은 확인되지 않은 추측을 사실처럼 섞어 전달하는 것이다. 실무에서 배운 가장 중요한 원칙은 보고서의 문장을 명확히 둘로 나누는 일이었다. 
+ 
+    관찰된 팩트:  계측 장비 수치, aoi 검사 맵, 설비 알람 이력 등 누구나 동일하게 검증할 수 있는 데이터만 먼저 제시한다. 
+    가설과 검증 계획:  추정되는 원인은 별도 항목으로 분리하고, 이를 확인하기 위한 재현 테스트나 doe 조건과 일정을 action item으로 연결한다. 
+ 
+ 
+ 기술을 상대방의 언어로 번역하는 힘 
+ 공정 엔지니어에게는 파라미터 숫자가 익숙하지만, 고객사 담당자가 진짜 궁금한 것은 이 이슈가 양산 일정과 최종 제품 신뢰성에 어떤 리스크를 주는가이다. 현장 데이터를 고객이 의사결정할 수 있는 구조로 정리해 전달할 때 비로소 기술적 신뢰가 쌓인다. ">
+      <div class="col-title">
+        <a href="./from-dp-process-to-customer-engineering/index.html" class="item-title-link">DP 공정 엔지니어에서 Customer Engineer로 시야가 넓어지며 배운 것</a>
+      </div>
+      <div class="col-category">
+        <span class="status-badge badge-semiconductor">Semiconductor</span>
+      </div>
+      <div class="col-date tabular-nums">2026-10-12</div>
+      <div class="col-reading-time tabular-nums">2분</div>
+    </div>
+    
+
     <div class="blog-table-row blog-hover-item" data-category="Architecture" data-date="2026-04-24" data-title="구글 gemini api를 활용한 옵시디언 개인 리서치 대시보드 설계" data-description="API 키 하나로 내 지식창고를 긁어 연동하고, 질문에 따라 최적의 지식 노트를 발굴 및 추천해주는 지식 매니저 구현 방법." data-search-content="
          나만을 위한 프라이빗 ai 뇌 
          인터넷의 일반적인 지식을 알려주는 범용 챗봇은 편리하지만 정작 '내가 메모해두었던 독자적인 전공 정리'나 '나만의 일기장' 데이터는 접근하지 못합니다. 구글 gemini api의 방대한 200만 토큰 컨텍스트 능력을 내 옵시디언(obsidian) 폴더 데이터베이스에 결합하면, 나만을 위한 진정한 개인 비서가 구현됩니다. 
@@ -2276,6 +2300,29 @@
     </div>
     
 
+    <div class="blog-table-row blog-hover-item" data-category="Semiconductor" data-date="2026-11-24" data-title="고적층 메모리 패키징에서 thin wafer warpage와 backgrinding ttv 제어가 수율에 미치는 영향" data-description="HBM과 고적층 NAND 시대에 전공정과 후공정의 경계가 허물어지며 중요해진 박막 웨이퍼 잔류 응력, TTV 균일도 및 핸들링 수율 관리 포인트." data-search-content=" 고적층 메모리가 박막 웨이퍼를 강제하는 이유 
+ 제한된 패키지 높이 안에 8단, 12단 이상의 dram이나 고적층 nand 다이를 쌓아 올리려면 개별 웨이퍼 두께를 수십 마이크로미터 수준까지 얇게 연삭해야 한다. 두께가 줄어들수록 웨이퍼의 굽힘 강성은 두께의 세제곱에 비례해 급격히 떨어지기 때문에, 미세한 잔류 응력 차이만으로도 심각한 warpage가 발생한다. 
+ 
+ backgrinding ttv와 잔류 응력 제어의 핵심 
+ backgrinding 공정은 단순히 목표 두께를 맞추는 작업이 아니라, 후속 mounting, laser grooving, dicing, bonding 전 공정의 수율 바닥을 결정하는 단계다. 
+ 
+    ttv 균일도 관리:  웨이퍼 중앙과 외곽의 두께 편차가 커지면 후속 uv laser 초점 위치가 틀어지거나, blade sawing 시 특정 구간에서 절삭 깊이 불균형이 발생한다. 
+    coarse와 fine 휠 손상층 제거:  coarse grinding에서 형성된 sub-surface damage를 fine grinding과 stress relief 단계에서 충분히 제거하지 못하면, 열 사이클이나 핸들링 중 crack으로 이어진다. 
+ 
+ 
+ 전공정과 패키징의 연계 관점 
+ 결국 양산 수율은 단위 설비 하나의 레시피만으로 지켜지지 않는다. 전공정 막질 응력과 backgrinding ttv, 테이프 장력, 다이싱 공차까지 하나의 연속된 물성 흐름으로 이해하고 계측 데이터로 관리하는 시각이 메모리 양산 기술 엔지니어에게 필수적이다. ">
+      <div class="col-title">
+        <a href="./memory-packaging-warpage-and-yield-control/index.html" class="item-title-link">고적층 메모리 패키징에서 Thin Wafer Warpage와 Backgrinding TTV 제어가 수율에 미치는 영향</a>
+      </div>
+      <div class="col-category">
+        <span class="status-badge badge-semiconductor">Semiconductor</span>
+      </div>
+      <div class="col-date tabular-nums">2026-11-24</div>
+      <div class="col-reading-time tabular-nums">2분</div>
+    </div>
+    
+
     <div class="blog-table-row blog-hover-item" data-category="Insight" data-date="2026-06-05" data-title="기술 문서화의 혁신: 마크다운 내 mermaid.js를 이용한 라이브 아키텍처 다이어그램" data-description="이미지 파일 캡처 대신 텍스트 코드로 시스템 구조도를 정의하여 버전 관리가 가능한 마크다운 Mermaid 라이브 렌더링 도입기." data-search-content="
          수정할 때마다 노가다가 되는 그림 파일 문서 
          아키텍처 문서나 db 스키마 구조도를 설명할 때 파워포인트나 드로우아이오(draw.io)로 그린 뒤 스크린샷 캡처본을 첨부하면, 구조가 조금이라도 바뀔 때마다 그림판 작업을 다시 해서 덮어씌워야 하는 극악의 비효율이 발생합니다. 이미지 파일은 git diff로 추적도 되지 않습니다. 
@@ -2612,6 +2659,29 @@
     </div>
     
 
+    <div class="blog-table-row blog-hover-item" data-category="Career" data-date="2026-11-11" data-title="러닝 커뮤니티 2001runners에서 재등록률 83.3%와 브랜드 협업을 만든 운영 구조" data-description="즉흥적 동호회 운영의 이탈 문제를 표준화된 온보딩 퍼널로 해결하고, 4개 스포츠·라이프스타일 브랜드 파트너십을 성사시킨 현장 기록." data-search-content=" 커뮤니티가 커질수록 먼저 무너지는 것 
+ 2001년생 러닝 커뮤니티 2001runners를 총괄하면서 가장 먼저 마주한 문제는 신규 게스트의 1회성 이탈이었다. 소규모일 때는 운영진의 친화력만으로 분위기가 유지되지만, 인원이 늘어나고 연간 60명 이상의 신규 게스트가 유입되기 시작하면 명확한 동선과 기준이 없을 때 첫 방문자가 소외되기 쉽다. 
+ 
+ 게스트에서 정규 멤버까지, 전환 퍼널의 표준화 
+ 감에 의존하던 모임 운영을 반복 가능한 프로세스로 바꾸는 데 집중했다. 
+ 
+    사전 안내와 페이스 그룹 배정:  첫 참여자가 당황하지 않도록 정기 코스, 짐 보관, 안전 수칙, 페이스별 그룹 배정 기준을 명확히 문서화했다. 
+    온보딩과 리텐션 연결:  게스트 신청부터 정기 런 참여, 소규모 애프터 네트워킹, 다음 시즌 정규 등록 안내까지 끊기지 않는 동선을 설계해 정규 회원 재등록률 83.3%를 달성했다. 
+ 
+ 
+ 브랜드 파트너십: 우리 커뮤니티의 가치를 상대방 언어로 제안하기 
+ 단순 모임 운영에 그치지 않고 nike gangnam, onyourmark, 카스 라이트, 아모레퍼시픽과 직접 협업 및 협찬을 진행했다. 브랜드 담당자는 단순히 지원해 달라는 요청에는 움직이지 않는다. 20대 활동 러너라는 명확한 타깃 구성, 정기 세션 출석률, 오프라인 콘텐츠 확산 구조를 정리해 상대 브랜드가 얻을 마케팅 효과를 먼저 제안했을 때 실제 계약과 협업이 성사됐다. ">
+      <div class="col-title">
+        <a href="./running-community-retention-funnel-2001runners/index.html" class="item-title-link">러닝 커뮤니티 2001Runners에서 재등록률 83.3%와 브랜드 협업을 만든 운영 구조</a>
+      </div>
+      <div class="col-category">
+        <span class="status-badge badge-career">Career</span>
+      </div>
+      <div class="col-date tabular-nums">2026-11-11</div>
+      <div class="col-reading-time tabular-nums">2분</div>
+    </div>
+    
+
     <div class="blog-table-row blog-hover-item" data-category="Architecture" data-date="2026-06-18" data-title="safari 뷰포트 오버레이 및 ios 안전 영역 헤더 최적화" data-description="Safari 오버레이의 바운스 스크롤 이음새 간격 해결 및 상단 안전 영역 경계 동적 계산." data-search-content=" ios 웹 렌더링 충실도 문제 해결  apple의 ios 생태계를 위한 프리미엄 웹 애플리케이션을 개발하려면 webkit 렌더링 엔진의 미묘한 복잡성을 깊이 이해해야 하며, 특히 픽셀 단위의 ui 정확도를 추구할 때 더욱 그렇습니다. 일반적인 문제점으로는 탄성 스크롤 중 전체 화면 오버레이에서 발생하는 일시적인 시각적 아티팩트(예:  이음새 간격 )와 동적 안전 영역 삽입에 반응하는 고정 또는 스티키 헤더의 일관되지 않은 패딩이 있습니다. 이러한 문제는 단순히 미적인 것이 아닙니다. 브라우저 엔진, 운영 체제의 제스처 처리, 그리고 최신 ios 기기의 물리적 특성(카메라 노치, dynamic island와 같은 기능) 사이의 복잡한 상호 작용을 반영하며, 이는 정확한 콘텐츠 레이아웃 조정을 필요로 합니다.  서브 픽셀 정밀도로 오버레이 이음새 간격 완화  ios safari의 바운스 스크롤 중 전체 화면 오버레이 가장자리에  이음새 간격 이 나타나는 현상은 종종 브라우저의 서브 픽셀 렌더링 및 레이어 구성 전략에서 비롯됩니다. 사용자의 스크롤 제스처로 인해 뷰포트가 초기 계산된 치수보다 일시적으로 확장되거나 축소될 때, 배경 콘텐츠가 잠시 표시될 수 있습니다. 이를 해결하기 위해 css 기술의 조합을 사용하는 강력한 솔루션이 있습니다. 첫째, 오버레이가 활성화될 때  &lt;body&gt;  요소에  overflow: hidden 을 적용하면 배경 스크롤을 방지할 수 있습니다. 더 중요한 것은, 오버레이 자체를 미묘하지만 효과적인 음수 마진(예:  margin-top: -1px; margin-bottom: -1px; )으로 렌더링할 수 있다는 것입니다. 이 접근 방식은 기기의 gpu를 활용하는 브라우저의 렌더링 엔진이 오버레이의 경계를 단일 서브 픽셀 단위로 겹치도록 강제하여, 레이어 구성 중 부동 소수점 반올림 오류로 인해 발생할 수 있는 잠재적인 간격을 효과적으로 마스킹합니다. 이는 렌더링 파이프라인의 가장자리에서 시각적 연속성을 보장하기 위한 고도로 타겟팅된 방법입니다.  스티키 헤더를 위한 동적 안전 영역 삽입 관리  ios 안전 영역 삽입(예: 상단 노치 영역)을 우아하게 수용하는 스티키 헤더를 구현하려면 표준 css 포지셔닝 이상의 것이 필요합니다.  position: sticky; top: 0; padding-top: env(safe-area-inset-top); 가 기본적인 솔루션을 제공하지만, 특히 클라이언트 측 렌더링 또는 복잡한 인터랙티브 구성 요소를 포함하는 동적 시나리오에서는 webkit api와의 더 깊은 통합이 필요합니다.  env()  css 함수는 운영 체제에서 이러한 장치별 레이아웃 상수를 직접 쿼리하며, 하드웨어로 정의된  안전  영역 내에서 콘텐츠 가시성을 유지하는 데 중요합니다. 정교한 javascript 기반 레이아웃의 경우,  window.getcomputedstyle(document.documentelement).getpropertyvalue('safe-area-inset-top') 을 사용하여 이러한 값을 동적으로 검색할 수도 있습니다. 이를 통해 헤더 높이, 내부 요소 위치 지정에 대한 런타임 조정이 가능하며, 심지어 서버 측 렌더링(ssr)의 경우에도 정확한 안전 영역 데이터로 클라이언트 측에서 채워질 자리 표시자 치수를 미리 렌더링할 수 있습니다. 이러한 값을 이해하는 것은 다양한 ios 장치 폼 팩터 전반에 걸쳐 원활하고 적응적인 사용자 경험을 제공하고, 중요한 ui 요소가 시스템 하드웨어에 의해 가려지지 않도록 보장하는 데 가장 중요합니다. ">
       <div class="col-title">
         <a href="./safari-viewport-overlay-optimization/index.html" class="item-title-link">Safari 뷰포트 오버레이 및 iOS 안전 영역 헤더 최적화</a>
@@ -2928,6 +2998,29 @@
         <span class="status-badge badge-semiconductor">Semiconductor</span>
       </div>
       <div class="col-date tabular-nums">2026-06-15</div>
+      <div class="col-reading-time tabular-nums">2분</div>
+    </div>
+    
+
+    <div class="blog-table-row blog-hover-item" data-category="Semiconductor" data-date="2026-10-28" data-title="dual dicer step cutting에서 z1/z2 blade 폭 마진과 절삭 깊이 doe 설계 원리" data-description="박막 웨이퍼 다이싱 중 발생하는 측벽 치핑과 크랙을 줄이기 위해 1차·2차 블레이드 공차 구간을 분리하는 공정 조건 최적화 접근법." data-search-content=" step cutting이 필요한 물리적 이유 
+ 패키지 고집적화로 웨이퍼 두께가 얇아지고 low-k 절연막과 금속 배선이 스크라이브 레인 주변에 촘촘히 배치되면서, 단일 패스 블레이드 절단은 표면 박리와 측벽 chipping 리스크를 크게 높인다. 이를 분산하기 위해 두꺼운 z1 blade로 상부 층을 먼저 절삭하고, 얇은 z2 blade로 하부 실리콘을 완전히 분리하는 step cutting 방식이 널리 쓰인다. 
+ 
+ 직관적 가설에 속지 않기: 데이터 기반 병목 분리 
+ 다이싱 공정 후 다이 손상이나 치핑이 발견되면 현장에서 흔히 pick-up 단계의 충격이나 단순 다이 이탈을 먼저 의심하기 쉽다. 그러나 aoi 검사 이력을 역추적해 결함 발생 시점을 절단 직후와 픽업 이후로 분리하면, 실제 원인이 z1과 z2 블레이드의 가공 간섭에 있는 경우가 적지 않다. 
+ 
+    z1 절삭 깊이 과다:  1차 블레이드가 과도한 깊이를 깎으면 절삭 부하가 커져 휠 다이아몬드 입자 이탈이 가속되고 초기 미세 크랙을 유발한다. 
+    z1과 z2 폭 마진 부족:  두 블레이드 폭 차이가 설비 정렬 공차와 블레이드 마모 편차를 흡수할 만큼 충분하지 않으면, 2차 블레이드가 1차 절단면의 측벽을 다시 스치며 기계적 충격을 가한다. 
+ 
+ 
+ 공차 구간 분리 doe와 표준화 
+ 해결의 핵심은 z1 절삭 깊이를 적정 수준으로 낮춰 부하를 줄이면서, z1과 z2 블레이드 간 폭 마진을 정렬 오차 범위 이상으로 확실히 확보하는 것이다. 소규모 split doe로 결함 0건 조건을 검증한 뒤 양산 확산 테스트와 ocap 기준서까지 연결해야 비로소 재발 없는 공정 윈도우가 완성된다. ">
+      <div class="col-title">
+        <a href="./step-sawing-blade-margin-doe-methodology/index.html" class="item-title-link">Dual Dicer Step Cutting에서 Z1/Z2 Blade 폭 마진과 절삭 깊이 DOE 설계 원리</a>
+      </div>
+      <div class="col-category">
+        <span class="status-badge badge-semiconductor">Semiconductor</span>
+      </div>
+      <div class="col-date tabular-nums">2026-10-28</div>
       <div class="col-reading-time tabular-nums">2분</div>
     </div>
     

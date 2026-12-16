@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/google-sheets-api-asset-management/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/google-sheets-api-asset-management/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -155,7 +155,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"ai-wealth-manager-intro","category":"Insight","title":"Designing a Bidirectional Google Sheets Sync AI Financial Assistant","description":"How to build an automated asset ledger updated via interactive chat inputs, keeping spreadsheets synchronized.","date":"2026-05-02","score":100},{"slug":"financial-sub-agents-orchestrator","category":"Insight","title":"Orchestrating 4 Specialized Financial Sub-agents Parallelized","description":"How a financial orchestrator triggers financial, news sentiment, semiconductor industry, and trading strategy sub-agents.","date":"2026-04-30","score":100},{"slug":"vision-pipeline-html-report","category":"Insight","title":"Automating Account Audits: Llama-Vision to HTML Email Pipeline","description":"Parsing account screenshots using free Groq Llama-Vision APIs to trigger beautifully designed HTML financial diagnoses.","date":"2026-03-26","score":81}];
+            const recommended = [{"slug":"ai-wealth-manager-intro","category":"Insight","title":"구글 스프레드시트와 양방향 동기화되는 AI 자산 관리 비서 아키텍처","description":"20대 신입사원의 연간 장부 갱신 마찰을 줄이기 위해, 자연어 채팅만으로 가계부와 주식 계좌 잔고를 실시간 기록하는 시스템.","date":"2026-05-02","score":100},{"slug":"financial-sub-agents-orchestrator","category":"Insight","title":"4대 금융 분석 서브에이전트 병렬 구동 및 의사결정 알고리즘","description":"재무, 뉴스 감성, 업종 리서처, 공격적 전략가 등 4가지 특화 에이전트를 조율해 최적의 추천 포트폴리오를 도출하는 기술.","date":"2026-04-30","score":100},{"slug":"vision-pipeline-html-report","category":"Insight","title":"Llama-Vision API 기반 계좌 캡처 분석 및 HTML 진단 메일 자동화 파이프라인","description":"사용자가 구글 드라이브에 자산 캡처본을 올리면, 무료 Llama-Vision 모델이 데이터를 해체하고 금융 진단서 메일을 쏘는 아키텍처.","date":"2026-03-26","score":84}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

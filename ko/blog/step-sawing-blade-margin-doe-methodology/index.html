@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="../../../logo/favicon.svg?v=1.0.1">
+<link rel="alternate icon" type="image/png" href="../../../logo/favicon-32x32.png?v=1.0.1">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../logo/apple-touch-icon.png?v=1.0.1">
+<link rel="manifest" href="../../../site.webmanifest">
+<meta name="theme-color" content="#c2410c">
+<title>Dual Dicer Step Cutting에서 Z1/Z2 Blade 폭 마진과 절삭 깊이 DOE 설계 원리  | 오준서</title>
+<meta name="description" content="박막 웨이퍼 다이싱 중 발생하는 측벽 치핑과 크랙을 줄이기 위해 1차·2차 블레이드 공차 구간을 분리하는 공정 조건 최적화 접근법.">
+<link rel="stylesheet" href="../../../index.css">
+
+<!-- Open Graph / Facebook / LinkedIn -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dual Dicer Step Cutting에서 Z1/Z2 Blade 폭 마진과 절삭 깊이 DOE 설계 원리  | 오준서">
+<meta property="og:description" content="박막 웨이퍼 다이싱 중 발생하는 측벽 치핑과 크랙을 줄이기 위해 1차·2차 블레이드 공차 구간을 분리하는 공정 조건 최적화 접근법.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dual Dicer Step Cutting에서 Z1/Z2 Blade 폭 마진과 절삭 깊이 DOE 설계 원리  | 오준서">
+<meta name="twitter:description" content="박막 웨이퍼 다이싱 중 발생하는 측벽 치핑과 크랙을 줄이기 위해 1차·2차 블레이드 공차 구간을 분리하는 공정 조건 최적화 접근법.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+<!-- Lucide Icons CDN -->
+<script src="https://unpkg.com/lucide@latest"></script>
+<!-- MathJax for rendering LaTeX equations -->
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      processEscapes: true
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    }
+  };
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" id="MathJax-script" async></script>
+<!-- Theme toggle flash prevention script -->
+<script>
+  (function() {
+    var saved = localStorage.getItem("theme");
+    var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    if (saved === "dark" || (!saved && prefersDark)) {
+      document.documentElement.classList.add("dark");
+    } else {
+      document.documentElement.classList.remove("dark");
+    }
+  })();
+</script>
+
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0">
+  <filter id="noise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"></feTurbulence>
+    <feColorMatrix type="matrix" values="1 0 0 0 0
+                                      0 1 0 0 0
+                                      0 0 1 0 0
+                                      0 0 0 0.05 0"></feColorMatrix>
+    <feBlend in="SourceGraphic" mode="overlay"></feBlend>
+  </filter>
+</svg>
+
+  <header class="sticky-nav">
+  <div class="w-full max-w-2xl mx-auto px-6 nav-container">
+    <nav class="flex items-center gap-6">
+      <a href="../../../ko/index.html" class="nav-link" id="nav-home">홈</a>
+      <a href="../../../ko/blog/index.html" class="nav-link" id="nav-blog">블로그</a>
+      <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
+        <!-- Sun Icon (visible in light mode) -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/step-sawing-blade-margin-doe-methodology/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
+    </div>
+  </div>
+</header>
+
+  <main class="w-full max-w-5xl mx-auto px-6 pt-24 pb-12 flex-grow">
+    
+      <article class="prose-article">
+        <a href="../index.html" class="blog-back-link">
+          ← 블로그 목록으로
+        </a>
+        <header class="article-header">
+          <h1 class="article-main-title">Dual Dicer Step Cutting에서 Z1/Z2 Blade 폭 마진과 절삭 깊이 DOE 설계 원리</h1>
+          <div class="article-meta-row" style="margin-top: 1rem;">
+            <div class="article-meta-info">
+              <span class="article-category-badge">Semiconductor</span>
+              <span class="divider-pipe">•</span>
+              <time class="tabular-nums" datetime="2026-10-28">2026-10-28</time>
+              <span class="divider-pipe">•</span>
+              <span class="tabular-nums">2분 분량</span>
+            </div>
+            
+            <div class="ai-dropdown-container">
+              <button class="icon-btn ai-dropdown-trigger" onclick="toggleAiDropdown(event)" data-tooltip="글 공유 및 마크다운 복사">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                <span>공유 및 복사</span>
+              </button>
+              <div class="ai-dropdown-menu">
+                <button class="ai-dropdown-item" onclick="copyPostMarkdown(event, 'step-sawing-blade-margin-doe-methodology')">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                  <span>페이지 복사 (LLM용)</span>
+                </button>
+                <a class="ai-dropdown-item" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjunseo.site%2Fko%2Fblog%2Fstep-sawing-blade-margin-doe-methodology%2F" target="_blank">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                  <span>LinkedIn에 공유</span>
+                </a>
+                <a class="ai-dropdown-item" href="mailto:?subject=Dual%20Dicer%20Step%20Cutting%EC%97%90%EC%84%9C%20Z1%2FZ2%20Blade%20%ED%8F%AD%20%EB%A7%88%EC%A7%84%EA%B3%BC%20%EC%A0%88%EC%82%AD%20%EA%B9%8A%EC%9D%B4%20DOE%20%EC%84%A4%EA%B3%84%20%EC%9B%90%EB%A6%AC&body=%EC%98%A4%EC%A4%80%EC%84%9C%20%EB%8B%98%EC%9D%98%20%EB%B8%94%EB%A1%9C%EA%B7%B8%20%EA%B8%80%EC%9D%84%20%EA%B3%B5%EC%9C%A0%ED%95%A9%EB%8B%88%EB%8B%A4%3A%20https%3A%2F%2Fjunseo.site%2Fko%2Fblog%2Fstep-sawing-blade-margin-doe-methodology%2F" style="text-decoration: none;">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span>이메일로 글 보내기</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </header>
+        <div class="article-layout-container">
+          <div class="article-body-wrapper">
+            <div class="article-body-content">
+              <h2 id="toc-heading-0">Step Cutting이 필요한 물리적 이유</h2>
+<p>패키지 고집적화로 웨이퍼 두께가 얇아지고 Low-k 절연막과 금속 배선이 스크라이브 레인 주변에 촘촘히 배치되면서, 단일 패스 블레이드 절단은 표면 박리와 측벽 Chipping 리스크를 크게 높인다. 이를 분산하기 위해 두꺼운 Z1 Blade로 상부 층을 먼저 절삭하고, 얇은 Z2 Blade로 하부 실리콘을 완전히 분리하는 Step Cutting 방식이 널리 쓰인다.</p>
+<hr>
+<h2 id="toc-heading-1">직관적 가설에 속지 않기: 데이터 기반 병목 분리</h2>
+<p>다이싱 공정 후 다이 손상이나 치핑이 발견되면 현장에서 흔히 Pick-Up 단계의 충격이나 단순 다이 이탈을 먼저 의심하기 쉽다. 그러나 AOI 검사 이력을 역추적해 결함 발생 시점을 절단 직후와 픽업 이후로 분리하면, 실제 원인이 Z1과 Z2 블레이드의 가공 간섭에 있는 경우가 적지 않다.</p>
+<ul>
+  <li><strong>Z1 절삭 깊이 과다:</strong> 1차 블레이드가 과도한 깊이를 깎으면 절삭 부하가 커져 휠 다이아몬드 입자 이탈이 가속되고 초기 미세 크랙을 유발한다.</li>
+  <li><strong>Z1과 Z2 폭 마진 부족:</strong> 두 블레이드 폭 차이가 설비 정렬 공차와 블레이드 마모 편차를 흡수할 만큼 충분하지 않으면, 2차 블레이드가 1차 절단면의 측벽을 다시 스치며 기계적 충격을 가한다.</li>
+</ul>
+<hr>
+<h2 id="toc-heading-2">공차 구간 분리 DOE와 표준화</h2>
+<p>해결의 핵심은 Z1 절삭 깊이를 적정 수준으로 낮춰 부하를 줄이면서, Z1과 Z2 블레이드 간 폭 마진을 정렬 오차 범위 이상으로 확실히 확보하는 것이다. 소규모 Split DOE로 결함 0건 조건을 검증한 뒤 양산 확산 테스트와 OCAP 기준서까지 연결해야 비로소 재발 없는 공정 윈도우가 완성된다.</p>
+            </div>
+          </div>
+          <nav class="toc-sidebar-container" aria-label="Table of Contents"><div class="toc-title">목차</div><ul class="toc-list"><li class="toc-item "><a href="#toc-heading-0" class="toc-link" data-heading-id="toc-heading-0">Step Cutting이 필요한 물리적 이유</a></li><li class="toc-item "><a href="#toc-heading-1" class="toc-link" data-heading-id="toc-heading-1">직관적 가설에 속지 않기: 데이터 기반 병목 분리</a></li><li class="toc-item "><a href="#toc-heading-2" class="toc-link" data-heading-id="toc-heading-2">공차 구간 분리 DOE와 표준화</a></li></ul></nav>
+        </div>
+        
+        <!-- Recommended Posts Section -->
+        <hr style="margin: 4rem 0 2rem 0; border: 0; border-top: 1px solid var(--border-color);">
+        <section class="recommended-section">
+          <h3 class="recommended-title">다른 글 읽어보기</h3>
+          <div class="recommended-grid" id="recommended-posts-grid"></div>
+          
+          <details class="similarity-info-details">
+            <summary class="similarity-info-summary">
+              <svg class="info-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="position: relative; top: 1.5px; margin-right: 4px;"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+              <span>연관도 계산 방식 알아보기</span>
+            </summary>
+            <div class="similarity-info-content">
+              <p>본 포트폴리오의 추천 콘텐츠는 <strong>Google Gemini API(gemini-embedding-2 모델)</strong>를 활용해 추출한 <strong>다차원 텍스트 임베딩 벡터 간의 코사인 유사도(Cosine Similarity)</strong>를 기준으로 정렬됩니다.</p>
+              <p>글의 제목, 카테고리, 요약 설명 및 전체 본문을 종합 분석하여 단순한 키워드 일치를 넘어선 의미론적 연관성(Semantic Similarity)을 판별합니다. API 호출이 불가한 환경에서는 <strong>로컬 TF-IDF 기반의 단어 빈도 분석 알고리즘</strong>으로 자동 전환(Fallback)되어 연관도를 계산합니다.</p>
+            </div>
+          </details>
+        </section>
+
+        <!-- Embedded markdown database for LLM text copying -->
+        <script type="application/json" id="markdown-step-sawing-blade-margin-doe-methodology">
+          "# Dual Dicer Step Cutting에서 Z1/Z2 Blade 폭 마진과 절삭 깊이 DOE 설계 원리\n\n박막 웨이퍼 다이싱 중 발생하는 측벽 치핑과 크랙을 줄이기 위해 1차·2차 블레이드 공차 구간을 분리하는 공정 조건 최적화 접근법.\n\nStep Cutting이 필요한 물리적 이유 패키지 고집적화로 웨이퍼 두께가 얇아지고 Low-k 절연막과 금속 배선이 스크라이브 레인 주변에 촘촘히 배치되면서, 단일 패스 블레이드 절단은 표면 박리와 측벽 Chipping 리스크를 크게 높인다. 이를 분산하기 위해 두꺼운 Z1 Blade로 상부 층을 먼저 절삭하고, 얇은 Z2 Blade로 하부 실리콘을 완전히 분리하는 Step Cutting 방식이 널리 쓰인다. 직관적 가설에 속지 않기: 데이터 기반 병목 분리 다이싱 공정 후 다이 손상이나 치핑이 발견되면 현장에서 흔히 Pick-Up 단계의 충격이나 단순 다이 이탈을 먼저 의심하기 쉽다. 그러나 AOI 검사 이력을 역추적해 결함 발생 시점을 절단 직후와 픽업 이후로 분리하면, 실제 원인이 Z1과 Z2 블레이드의 가공 간섭에 있는 경우가 적지 않다. Z1 절삭 깊이 과다: 1차 블레이드가 과도한 깊이를 깎으면 절삭 부하가 커져 휠 다이아몬드 입자 이탈이 가속되고 초기 미세 크랙을 유발한다. Z1과 Z2 폭 마진 부족: 두 블레이드 폭 차이가 설비 정렬 공차와 블레이드 마모 편차를 흡수할 만큼 충분하지 않으면, 2차 블레이드가 1차 절단면의 측벽을 다시 스치며 기계적 충격을 가한다. 공차 구간 분리 DOE와 표준화 해결의 핵심은 Z1 절삭 깊이를 적정 수준으로 낮춰 부하를 줄이면서, Z1과 Z2 블레이드 간 폭 마진을 정렬 오차 범위 이상으로 확실히 확보하는 것이다. 소규모 Split DOE로 결함 0건 조건을 검증한 뒤 양산 확산 테스트와 OCAP 기준서까지 연결해야 비로소 재발 없는 공정 윈도우가 완성된다."
+        </script>
+
+        <script>
+          document.addEventListener('DOMContentLoaded', () => {
+            const recommended = [{"slug":"euv-stochastic-defects-dpt","category":"Semiconductor","title":"EUV 확률적 결함(Stochastic Defects)과 DP 분할 노광 솔루션","description":"광자 부족으로 인해 생기는 무작위 결함을 더블 패터닝 선량 최적화 기법으로 관리하는 원리를 기술합니다.","date":"2026-08-08","score":69},{"slug":"memory-packaging-warpage-and-yield-control","category":"Semiconductor","title":"고적층 메모리 패키징에서 Thin Wafer Warpage와 Backgrinding TTV 제어가 수율에 미치는 영향","description":"HBM과 고적층 NAND 시대에 전공정과 후공정의 경계가 허물어지며 중요해진 박막 웨이퍼 잔류 응력, TTV 균일도 및 핸들링 수율 관리 포인트.","date":"2026-11-24","score":63},{"slug":"die-attach-film-voids","category":"Semiconductor","title":"다이 부착 필름(DAF) 본딩 시 계면 미세 공기 갇힘(Voids) 예방 기법","description":"초박형 D램 다이를 다단 적층할 때 접착 매개체인 DAF 필름 내부 계면에 잔류 공기 방울이 생기는 원인 규명 및 압력 공정 튜닝.","date":"2026-05-29","score":60}];
+            const recommendedGrid = document.getElementById('recommended-posts-grid');
+            
+            if (recommendedGrid) {
+              recommendedGrid.innerHTML = recommended.map(p => `
+                <a href="../${p.slug}/index.html" class="recommended-card">
+                  <div class="recommended-card-meta">
+                    <div style="display: flex; align-items: center; gap: 0.4rem;">
+                      <span class="recommended-card-category">${p.category}</span>
+                      <div class="similarity-donut-wrapper">
+                        <svg class="similarity-donut" width="12" height="12" viewBox="0 0 20 20" style="vertical-align: middle; opacity: 0.85;">
+                          <circle cx="10" cy="10" r="8" fill="transparent" stroke="var(--border-color, #e5e7eb)" stroke-width="3"></circle>
+                          <circle cx="10" cy="10" r="8" fill="transparent" stroke="var(--accent-color)" stroke-width="3" 
+                                  stroke-dasharray="50.24" stroke-dashoffset="${50.24 - (50.24 * p.score) / 100}" stroke-linecap="round" transform="rotate(-90 10 10)"></circle>
+                        </svg>
+                        <span class="similarity-tooltip">해당 글과의 연관성: ${p.score}%</span>
+                      </div>
+                    </div>
+                    <span class="recommended-card-date">${p.date}</span>
+                  </div>
+                  <h4 class="recommended-card-title">${p.title}</h4>
+                  <p class="recommended-card-desc">${p.description}</p>
+                </a>
+              `).join('');
+            }
+          });
+        </script>
+      </article>
+    
+  </main>
+  <footer class="global-footer">
+  <div class="max-w-2xl mx-auto px-6 footer-content">
+    <div>
+      © 2026 오준서 (Junseo Oh). All rights reserved.
+    </div>
+  </div>
+</footer>
+<script src="../../../main.js"></script>
+<script>
+  // Re-run lucide replacement if it is loaded
+  if (window.lucide) {
+    lucide.createIcons();
+  }
+</script>
+
+</body>
+</html>

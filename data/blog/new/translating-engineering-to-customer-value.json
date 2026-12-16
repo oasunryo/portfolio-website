@@ -1,0 +1,16 @@
+{
+  "slug": "translating-engineering-to-customer-value",
+  "date": "2026-12-14",
+  "category": "Career",
+  "tracks": ["biz"],
+  "ko": {
+    "title": "기술을 고객의 언어로 번역하는 일: 현장 엔지니어에서 고객 접점으로의 확장",
+    "description": "반도체 양산 현장과 글로벌 고객사 대응, 그리고 러닝 커뮤니티·로컬 상권 프로젝트를 동시에 겪으며 정리한 나만의 커리어 기준.",
+    "content": "<h2>회사 안과 밖에서 발견한 공통점</h2>\n<p>공장에서 Customer DRI Engineer로 글로벌 고객사와 공정 엔지니어 사이를 조율하는 일과, 퇴근 후 러닝 커뮤니티 브랜드 파트너십을 제안하고 로컬 카페 투어를 기획하는 일은 겉보기에 전혀 달라 보였다. 그런데 두 경험을 동시에 쌓고 나니 내가 언제 가장 큰 에너지를 얻는지 선명해졌다.</p>\n<p>문서와 데이터 뒤에 숨어 간접 대응할 때보다, 상대방을 직접 만나 문제를 듣고 기술적 이해를 바탕으로 해결책을 연결할 때 훨씬 몰입하고 성과를 냈다.</p>\n<hr>\n<h2>엔지니어 백그라운드가 고객 접점에서 무기가 되는 순간</h2>\n<p>기술을 모르는 영업이나 기획은 고객의 구체적인 기술 우려 앞에서 대화가 끊긴다. 반대로 현장 언어만 고집하는 엔지니어는 고객이 실제로 원하는 비즈니스 가치를 놓치기 쉽다. 공정 DOE와 계측 데이터를 직접 다뤄본 경험, 해외 고객 감사 브리핑에서 기술 이슈를 구조화해 설명한 경험은 기술을 상대방이 이해할 수 있는 가치로 번역하는 데 가장 탄탄한 밑거름이 된다.</p>\n<hr>\n<h2>앞으로의 기준</h2>\n<p>아직 배울 것이 많은 주니어지만, 이름값에 기대기보다 빠른 의사결정 환경에서 내 실력으로 직접 부딪혀 결과를 증명하는 일을 하고 싶다. 크고 작은 프로젝트를 A부터 Z까지 책임지고 완주해 온 방식 그대로, 고객과 제품이 만나는 최전선에서 가치를 증명해 나갈 계획이다.</p>"
+  },
+  "en": {
+    "title": "Translating Engineering into Customer Value: Moving Toward Customer-Facing Execution",
+    "description": "Reflections on bridging semiconductor field engineering, global client coordination, community partnerships, and local commerce campaigns.",
+    "content": "<h2>The Common Thread Inside and Outside the Fab</h2>\n<p>Coordinating between global semiconductor clients and fab process engineers as a Customer DRI seemed worlds apart from pitching sports brands for 2001Runners or aligning neighborhood merchants in Huam-dong. Doing both in parallel made one thing unmistakable: I do my best work when I meet people directly, listen to real bottlenecks, and connect practical solutions.</p>\n<hr>\n<h2>Why an Engineering Foundation Matters in Customer-Facing Roles</h2>\n<p>Pure sales without technical depth stalls when a customer asks hard product questions, while pure engineering without customer empathy often misses what actually moves the needle. Hands-on experience running DOEs, analyzing metrology data, and briefing global clients during cleanroom audits gives me a grounded foundation to translate technical reality into clear customer value.</p>\n<hr>\n<h2>Looking Ahead</h2>\n<p>I am still an early-career junior with much to learn, but I know the environment where I thrive: fast-moving teams where individual ownership directly drives outcomes—across Business Development, Technical Sales, Field Engineering, Product, and Community.</p>"
+  }
+}

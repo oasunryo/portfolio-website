@@ -816,6 +816,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://junseo.site/ko/blog/from-dp-process-to-customer-engineering/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://junseo.site/en/blog/from-dp-process-to-customer-engineering/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://junseo.site/ko/blog/gemini-api-personal-assistant/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1116,6 +1126,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://junseo.site/ko/blog/memory-packaging-warpage-and-yield-control/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://junseo.site/en/blog/memory-packaging-warpage-and-yield-control/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://junseo.site/ko/blog/mermaid-diagrams-documentation/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1286,6 +1306,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://junseo.site/ko/blog/running-community-retention-funnel-2001runners/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://junseo.site/en/blog/running-community-retention-funnel-2001runners/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://junseo.site/ko/blog/safari-viewport-overlay-optimization/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1442,6 +1472,16 @@
   </url>
   <url>
     <loc>https://junseo.site/en/blog/spotfire-cobalt-grid-analysis/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://junseo.site/ko/blog/step-sawing-blade-margin-doe-methodology/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://junseo.site/en/blog/step-sawing-blade-margin-doe-methodology/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1732,16 +1772,6 @@
   </url>
   <url>
     <loc>https://junseo.site/en/projects/context-relay/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/ko/projects/kkomsubuilder-analytics/index.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://junseo.site/en/projects/kkomsubuilder-analytics/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

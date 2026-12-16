@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/fcbga-power-integrity-ir-drop-optimization/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/fcbga-power-integrity-ir-drop-optimization/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -166,7 +166,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"fcbga-signal-integrity-crosstalk-insertion-loss","category":"Semiconductor","title":"Signal Integrity Optimization: Curbing Crosstalk and Insertion Loss in FC-BGA","description":"Mitigating high-frequency attenuation and trace crosstalk in 112G SerDes and PCIe Gen 6 FC-BGA substrate designs.","date":"2026-08-28","score":100},{"slug":"fcbga-substrate-coreless-architecture","category":"Semiconductor","title":"FC-BGA Substrate Fundamentals and Core-less Architectural Trends","description":"Analyzing the Build-up layers of FC-BGA substrates for AI server chips and the engineering tradeoffs of Core-less processing.","date":"2026-08-12","score":100},{"slug":"si-pi-impedance-basics","category":"Semiconductor","title":"Signal & Power Integrity (SI-PI) Design Foundations in High-Speed Packaging","description":"Understanding high-speed transmission lines, impedance matching, decoupling capacitor loops, and crosstalk reduction on package substrates.","date":"2026-04-05","score":93}];
+            const recommended = [{"slug":"fcbga-signal-integrity-crosstalk-insertion-loss","category":"Semiconductor","title":"Signal Integrity (SI) 최적화: Crosstalk 및 Insertion Loss 감소 기법","description":"PCIe Gen 6/7 및 112G SerDes 초고속 신호 전송 환경에서 FC-BGA 기판의 크로스토크 및 신호 감쇄(Insertion Loss) 최소화 기술.","date":"2026-08-28","score":98},{"slug":"si-pi-impedance-basics","category":"Semiconductor","title":"고주파 반도체 패키지의 Signal & Power Integrity (SI-PI) 입문","description":"반도체 동작 주파수가 GHz 영역에 접어들며 발생하는 신호 왜곡(Crosstalk)과 전원 노이즈(PDN Impedance)를 억제하는 PCB 패키지 설계 이론.","date":"2026-04-05","score":89},{"slug":"fcbga-cowos-chiplet-multichip-module-thermal-dissipation","category":"Semiconductor","title":"CoWoS & Chiplet 아키텍처에 필수적인 FC-BGA 멀티칩 모듈(MCM) 패키징","description":"단일 칩(Monolithic)의 한계를 넘어 GPU와 8개 이상의 HBM 다이를 FC-BGA 패키지 위에 이종 집적할 때 발생하는 열 방출 및 파워 전력 설계.","date":"2026-09-13","score":81}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

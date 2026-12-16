@@ -51,6 +51,9 @@ async function fetchEmbedding(text) {
 
 // Cosine Similarity calculation between two vectors
 function cosineSimilarity(vecA, vecB) {
+  if (!Array.isArray(vecA) || !Array.isArray(vecB) || vecA.length === 0 || vecA.length !== vecB.length) {
+    return 0;
+  }
   let dotProduct = 0;
   let normA = 0;
   let normB = 0;
@@ -62,7 +65,8 @@ function cosineSimilarity(vecA, vecB) {
   }
   
   if (normA === 0 || normB === 0) return 0;
-  return dotProduct / (Math.sqrt(normA) * Math.sqrt(normB));
+  const sim = dotProduct / (Math.sqrt(normA) * Math.sqrt(normB));
+  return Number.isFinite(sim) ? sim : 0;
 }
 
 // Local TF-IDF Fallback Vectorizer
@@ -222,7 +226,7 @@ async function computeRecommendations(allItems) {
     }
 
     similarities.sort((a, b) => b.score - a.score || a.slug.localeCompare(b.slug));
-    recommendationsMap[currentSlug] = similarities;
+    recommendationsMap[`${currentLang}_${currentItem.type}_${currentSlug}`] = similarities;
   }
 
   return recommendationsMap;

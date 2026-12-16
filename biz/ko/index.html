@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="../../logo/favicon.svg?v=1.0.1">
+<link rel="alternate icon" type="image/png" href="../../logo/favicon-32x32.png?v=1.0.1">
+<link rel="apple-touch-icon" sizes="180x180" href="../../logo/apple-touch-icon.png?v=1.0.1">
+<link rel="manifest" href="../../site.webmanifest">
+<meta name="theme-color" content="#c2410c">
+<title>오준서 | Customer-Facing Engineer & Builder</title>
+<meta name="description" content="공학 기반의 기술 이해도로 고객과 현장을 연결하는 오준서의 비즈니스·커뮤니티·프로덕트 포트폴리오입니다.">
+<link rel="stylesheet" href="../../index.css">
+
+<!-- Open Graph / Facebook / LinkedIn -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="오준서 | Customer-Facing Engineer & Builder">
+<meta property="og:description" content="공학 기반의 기술 이해도로 고객과 현장을 연결하는 오준서의 비즈니스·커뮤니티·프로덕트 포트폴리오입니다.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="오준서 | Customer-Facing Engineer & Builder">
+<meta name="twitter:description" content="공학 기반의 기술 이해도로 고객과 현장을 연결하는 오준서의 비즈니스·커뮤니티·프로덕트 포트폴리오입니다.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
+<!-- Lucide Icons CDN -->
+<script src="https://unpkg.com/lucide@latest"></script>
+<!-- MathJax for rendering LaTeX equations -->
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      processEscapes: true
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    }
+  };
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" id="MathJax-script" async></script>
+<!-- Theme toggle flash prevention script -->
+<script>
+  (function() {
+    var saved = localStorage.getItem("theme");
+    var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    if (saved === "dark" || (!saved && prefersDark)) {
+      document.documentElement.classList.add("dark");
+    } else {
+      document.documentElement.classList.remove("dark");
+    }
+  })();
+</script>
+
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0">
+  <filter id="noise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"></feTurbulence>
+    <feColorMatrix type="matrix" values="1 0 0 0 0
+                                      0 1 0 0 0
+                                      0 0 1 0 0
+                                      0 0 0 0.05 0"></feColorMatrix>
+    <feBlend in="SourceGraphic" mode="overlay"></feBlend>
+  </filter>
+</svg>
+
+  <header class="sticky-nav">
+  <div class="w-full max-w-2xl mx-auto px-6 nav-container">
+    <nav class="flex items-center gap-6">
+      <a href="../../biz/ko/index.html" class="nav-link" id="nav-home">홈</a>
+      <a href="../../biz/ko/blog/index.html" class="nav-link" id="nav-blog">블로그</a>
+      <a href="../../biz/ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
+        <!-- Sun Icon (visible in light mode) -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../biz/en/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
+    </div>
+  </div>
+</header>
+
+  <main class="w-full max-w-2xl mx-auto px-6 pt-24 pb-12 flex-grow">
+    
+<section class="flex flex-col gap-6 pt-6 md:pt-12">
+  <h1 class="name-title">오준서</h1>
+  <div class="meta-info-row">
+    <span class="inline-flex items-center gap-1.5">
+      <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span>대한민국 서울</span>
+    </span>
+  </div>
+  
+  <div class="intro-paragraph">
+    
+        <p>
+          안녕하세요. <strong>앰코테크놀로지 코리아</strong>에서 Customer DRI Engineer로 일하고 있는 오준서입니다. 하는 일은 Project Manager와 유사합니다.
+          하나의 디바이스를 리딩하며 글로벌 고객사와 공정 엔지니어 사이에서 요구사항과 불량 이슈를 조율하고 있습니다.
+        </p>
+        <br>
+        <p>
+          회사 밖에서는 4,945명 팔로워 채널 <strong>@kkomsubuilder</strong>를 키우고, 러닝 커뮤니티 <strong>2001Runners</strong>를 총괄하며 NIKE Gangnam·Onyourmark·카스 라이트·아모레퍼시픽과 브랜드 파트너십을 맺어왔습니다.
+          공학 기반의 기술 이해도를 바탕으로 현장을 뛰며 고객과 제품을 직접 연결하는 <strong>BD · Technical Sales · Field Engineering · PM · Community</strong> 커리어를 만들어가고 있습니다.
+          주요 실행 프로젝트는 <a href="../../biz/ko/projects/index.html" style="color: var(--accent-color); font-weight: 500;">프로젝트 탭</a>에서 보실 수 있습니다.
+        </p>
+      
+  </div>
+
+  <div class="social-row-container">
+    <div class="social-icons-group">
+      <a href="https://www.linkedin.com/in/junseokorea" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="LinkedIn" data-tooltip="LinkedIn 프로필 방문">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+      </a>
+      <a href="mailto:junseo.oh.kr@gmail.com" class="social-icon-link" aria-label="Email" data-tooltip="이메일 보내기">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+      </a>
+      <a href="https://github.com/oasunryo/portfolio-website" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="GitHub" data-tooltip="GitHub 레포지토리 방문">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+      </a>
+      <a href="https://www.instagram.com/kkomsubuilder/" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Instagram" data-tooltip="꼼수빌더 Instagram 방문">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+      </a>
+      <a href="https://oasunryo.notion.site/onepage-portfolio" target="_blank" rel="noopener noreferrer" class="social-icon-link" aria-label="Notion" data-tooltip="한 페이지로 구성된 이력서 확인">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.459 4.208c.746.606 1.026.56 2.428.466l13.215-.793c.28 0 .047-.28-.046-.326L17.86 1.968c-.42-.326-.981-.7-2.055-.607L3.01 2.295c-.466.046-.56.28-.374.466zm.793 3.08v13.904c0 .747.373 1.027 1.214.98l14.523-.84c.841-.046.935-.56.935-1.167V6.354c0-.606-.233-.933-.748-.887l-15.177.887c-.56.047-.747.327-.747.933zm14.337.745c.093.42 0 .84-.42.888l-.7.14v10.264c-.608.327-1.168.514-1.635.514-.748 0-.935-.234-1.495-.933l-4.577-7.186v6.952L12.21 19s0 .84-1.168.84l-3.222.186c-.093-.186 0-.653.327-.746l.84-.233V9.854L7.822 9.76c-.094-.42.14-1.026.793-1.073l3.456-.233 4.764 7.279v-6.44l-1.215-.139c-.093-.514.28-.887.747-.933zM1.936 1.035l13.31-.98c1.634-.14 2.055-.047 3.082.7l4.249 2.986c.7.513.934.653.934 1.213v16.378c0 1.026-.373 1.634-1.68 1.726l-15.458.934c-.98.047-1.448-.093-1.962-.747l-3.129-4.06c-.56-.747-.793-1.306-.793-1.96V2.667c0-.839.374-1.54 1.447-1.632z"/></svg>
+      </a>
+    </div>
+    <a href="./blog/index.html" class="blog-text-link">
+      블로그 읽기 →
+    </a>
+  </div>
+</section>
+
+<section class="space-y-6" style="margin-top: 4rem;">
+  <h2 class="section-title">Career & Education</h2>
+  <div class="list-container">
+    
+        <div class="list-item">
+          <div class="item-header-row">
+            <div class="item-title-badge">
+              <a href="https://amkor.com" target="_blank" rel="noopener noreferrer" class="item-title-link">Amkor Technology Korea</a>
+              <span class="status-badge">Customer DRI</span>
+            </div>
+            <span class="item-date-text">2026.07.27 ~ 현재</span>
+          </div>
+          <p class="item-role-subtitle">Customer DRI Engineer (2026.10 ~ 현재) · DP Process Engineer (2026.07 ~ 2026.10)</p>
+          <p class="item-description">
+            글로벌 고객사를 직접 상대하며 공장에서 생산되는 디바이스의 품질과 수율을 책임지고 있습니다. 고객 요청을 Action Item으로 쪼개 엔지니어들에게 분배·관리하고, 해외 고객 감사 클린룸 영어 브리핑과 불량 재현 테스트 조율을 수행했습니다.
+          </p>
+        </div>
+
+        <div class="list-item">
+          <div class="item-header-row">
+            <div class="item-title-badge">
+              <span class="item-title-link">2001Runners</span>
+              <span class="status-badge">Community</span>
+            </div>
+            <span class="item-date-text">2024.03 ~ 현재</span>
+          </div>
+          <p class="item-role-subtitle">총괄 회장 · 커뮤니티 운영 및 브랜드 파트너십</p>
+          <p class="item-description">
+            NIKE Gangnam, Onyourmark, 카스 라이트, 아모레퍼시픽 브랜드 협업·협찬을 직접 제안해 체결하고, 게스트 전환 퍼널 표준화로 정규 회원 재등록률 83.3% 및 연간 60명+ 신규 게스트 유입을 달성했습니다.
+          </p>
+        </div>
+
+        <div class="list-item">
+          <div class="item-header-row">
+            <div class="item-title-badge">
+              <a href="https://www.kw.ac.kr" target="_blank" rel="noopener noreferrer" class="item-title-link">광운대학교 (Kwangwoon University)</a>
+              <span class="status-badge">학사 (B.S.)</span>
+            </div>
+            <span class="item-date-text">2020.03 ~ 2027.02 (졸업 예정)</span>
+          </div>
+          <p class="item-role-subtitle">전기공학과 학사</p>
+          <p class="item-description">
+            전기공학 전공 기반의 하드웨어·반도체 기술 이해도를 쌓으며 FPGA, OLED 소자 제작, 데이터 분석 및 AI 워크플로우 자동화 프로젝트를 수행했습니다.
+          </p>
+        </div>
+      
+  </div>
+</section>
+
+  </main>
+  <footer class="global-footer">
+  <div class="max-w-2xl mx-auto px-6 footer-content">
+    <div>
+      © 2026 오준서 (Junseo Oh). All rights reserved.
+    </div>
+  </div>
+</footer>
+<script src="../../main.js"></script>
+<script>
+  // Re-run lucide replacement if it is loaded
+  if (window.lucide) {
+    lucide.createIcons();
+  }
+</script>
+
+</body>
+</html>

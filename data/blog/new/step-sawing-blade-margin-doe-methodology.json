@@ -1,0 +1,16 @@
+{
+  "slug": "step-sawing-blade-margin-doe-methodology",
+  "date": "2026-10-28",
+  "category": "Semiconductor",
+  "tracks": ["semi"],
+  "ko": {
+    "title": "Dual Dicer Step Cutting에서 Z1/Z2 Blade 폭 마진과 절삭 깊이 DOE 설계 원리",
+    "description": "박막 웨이퍼 다이싱 중 발생하는 측벽 치핑과 크랙을 줄이기 위해 1차·2차 블레이드 공차 구간을 분리하는 공정 조건 최적화 접근법.",
+    "content": "<h2>Step Cutting이 필요한 물리적 이유</h2>\n<p>패키지 고집적화로 웨이퍼 두께가 얇아지고 Low-k 절연막과 금속 배선이 스크라이브 레인 주변에 촘촘히 배치되면서, 단일 패스 블레이드 절단은 표면 박리와 측벽 Chipping 리스크를 크게 높인다. 이를 분산하기 위해 두꺼운 Z1 Blade로 상부 층을 먼저 절삭하고, 얇은 Z2 Blade로 하부 실리콘을 완전히 분리하는 Step Cutting 방식이 널리 쓰인다.</p>\n<hr>\n<h2>직관적 가설에 속지 않기: 데이터 기반 병목 분리</h2>\n<p>다이싱 공정 후 다이 손상이나 치핑이 발견되면 현장에서 흔히 Pick-Up 단계의 충격이나 단순 다이 이탈을 먼저 의심하기 쉽다. 그러나 AOI 검사 이력을 역추적해 결함 발생 시점을 절단 직후와 픽업 이후로 분리하면, 실제 원인이 Z1과 Z2 블레이드의 가공 간섭에 있는 경우가 적지 않다.</p>\n<ul>\n  <li><strong>Z1 절삭 깊이 과다:</strong> 1차 블레이드가 과도한 깊이를 깎으면 절삭 부하가 커져 휠 다이아몬드 입자 이탈이 가속되고 초기 미세 크랙을 유발한다.</li>\n  <li><strong>Z1과 Z2 폭 마진 부족:</strong> 두 블레이드 폭 차이가 설비 정렬 공차와 블레이드 마모 편차를 흡수할 만큼 충분하지 않으면, 2차 블레이드가 1차 절단면의 측벽을 다시 스치며 기계적 충격을 가한다.</li>\n</ul>\n<hr>\n<h2>공차 구간 분리 DOE와 표준화</h2>\n<p>해결의 핵심은 Z1 절삭 깊이를 적정 수준으로 낮춰 부하를 줄이면서, Z1과 Z2 블레이드 간 폭 마진을 정렬 오차 범위 이상으로 확실히 확보하는 것이다. 소규모 Split DOE로 결함 0건 조건을 검증한 뒤 양산 확산 테스트와 OCAP 기준서까지 연결해야 비로소 재발 없는 공정 윈도우가 완성된다.</p>"
+  },
+  "en": {
+    "title": "DOE Principles for Z1/Z2 Blade Margin and Cut Depth in Dual Dicer Step Cutting",
+    "description": "How separating blade width tolerances and optimizing first-pass cut depth eliminates sidewall chipping in thin-wafer dual-spindle dicing.",
+    "content": "<h2>Why Step Cutting Matters for Advanced Wafers</h2>\n<p>As wafers thin down and Low-k dielectric layers sit closer to scribe lanes, single-pass mechanical dicing increases the risk of top-side delamination and sidewall chipping. Dual-spindle Step Cutting mitigates this by using a wider Z1 blade to cut through top layers first, followed by a narrower Z2 blade to singulate the remaining silicon.</p>\n<hr>\n<h2>Isolating the True Root Cause with AOI Traceability</h2>\n<p>When die edge defects appear downstream, intuition often blames Pick-and-Place impact or die flying. Tracing AOI inspection logs across process steps frequently reveals that the damage actually originates inside the dicing kerf itself:</p>\n<ul>\n  <li><strong>Excessive Z1 Cut Depth:</strong> Pushing Z1 depth too far increases cutting load, accelerating diamond grit bond loss and initiating micro-cracks.</li>\n  <li><strong>Insufficient Z1-to-Z2 Width Margin:</strong> If the width delta between Z1 and Z2 blades cannot absorb spindle alignment drift and blade wear tolerance, the Z2 blade rubs against the Z1 sidewall and induces mechanical chipping.</li>\n</ul>\n<hr>\n<h2>Tolerance Separation DOE and OCAP Standardization</h2>\n<p>A structured DOE that lowers Z1 cut depth while widening the Z1-Z2 blade margin beyond alignment tolerance establishes a clean Process Window. Once verified with zero-defect pilot splits, locking those parameters into mass-production qualification and OCAP guidelines prevents recurrence.</p>"
+  }
+}

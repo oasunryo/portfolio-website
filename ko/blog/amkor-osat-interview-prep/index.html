@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/amkor-osat-interview-prep/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/amkor-osat-interview-prep/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -168,7 +168,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"osat-semiconductor-packaging-interview-questions","category":"Career","title":"OSAT Engineering Interview Prep: Core Packaging and Assembly Questions","description":"A complete guide to technical interview questions asked by top OSAT companies (Amkor, ASE) covering Bump, Underfill, and FC-BGA processes.","date":"2026-09-02","score":100},{"slug":"mechanical-materials-engineering-student-semiconductor-packaging-strategy","category":"Career","title":"How Mechanical and Materials Engineers Pass Semiconductor Packaging Interviews","description":"Leveraging Mechanical (ANSYS thermal/stress analysis) and Materials Science background to target high-demand packaging engineering roles.","date":"2026-09-20","score":95},{"slug":"semiconductor-interview-1st-party-reverse-question","category":"Career","title":"Mastering Technical Reverse-Questions to Impress Semiconductor Interviewers","description":"How to use 1st-party engineering data to craft high-impact technical questions during the final minutes of engineering interviews.","date":"2026-08-25","score":92}];
+            const recommended = [{"slug":"osat-semiconductor-packaging-interview-questions","category":"Career","title":"OSAT 기업(앰코, ASE 등) 기술 면접 완벽 대비: 전공정 vs 후공정 핵심 족보","description":"글로벌 OSAT 파운드리 기업 채용 면접에서 자주 나오는 Bump, Wire Bonding, Underfill, FC-BGA 관련 실전 면접 질문 모음 및 답변 프레임워크.","date":"2026-09-02","score":100},{"slug":"amkor-technology-joining-2026","category":"Insight","title":"글로벌 OSAT 앰코테크놀로지 합류를 준비하며","description":"2026년 7월 앰코테크놀로지 코리아 후공정(Packaging & Test) 분야에 입사하기 전, 학부생으로서 쌓아온 전/후공정 전공 지식과 성장 목표를 되돌아봅니다.","date":"2026-05-20","score":96},{"slug":"mechanical-materials-engineering-student-semiconductor-packaging-strategy","category":"Career","title":"비전공자/기계/재료공학도가 반도체 패키징 엔지니어로 합격하는 맞춤 전략","description":"전자가 아닌 기계공학(열역학/유체역학/ANSYS)과 재료공학(신뢰성/금속상/CTE) 전공 지식을 FCBGA 패키징 자소서 및 면접 필살기로 변환하는 가이드.","date":"2026-09-20","score":89}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

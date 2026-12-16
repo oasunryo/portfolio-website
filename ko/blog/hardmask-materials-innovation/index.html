@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/hardmask-materials-innovation/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/hardmask-materials-innovation/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -155,7 +155,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"cryogenic-etch-patterning","category":"Semiconductor","title":"Preventing Pattern Collapse via Advanced Cryogenic Etching","description":"Analyzing deep high-aspect ratio etching techniques and cryogenic freezing strategies by Lam and TEL.","date":"2026-08-18","score":93},{"slug":"euv-pellicle-degradation-challenges","category":"Semiconductor","title":"EUV Pellicle Degradation and Reliability Under DPT Exposures","description":"How high-throughput double patterning loads affect pellicle degradation, and new material answers.","date":"2026-08-20","score":89},{"slug":"atomic-layer-etch-ale","category":"Semiconductor","title":"Achieving Atomic-Scale Precision via Atomic Layer Etching (ALE)","description":"Exploring self-limiting atomic layer etch concepts and surface roughness improvements by AMAT and Lam.","date":"2026-08-22","score":88}];
+            const recommended = [{"slug":"euv-pellicle-degradation-challenges","category":"Semiconductor","title":"EUV 펠리클(Pellicle) 다회 노광 노출에 따른 열화 제어","description":"DP 공정 반복으로 가중된 노광 스트레스를 견뎌내는 CNT 및 SiC 기반 펠리클 신소재 개발 경쟁을 분석합니다.","date":"2026-08-20","score":83},{"slug":"cryogenic-etch-patterning","category":"Semiconductor","title":"극저온 식각(Cryogenic Etch)을 활용한 미세 패턴 프로파일 붕괴 방지","description":"영하 60도 이하 저온 영역에서 측벽 화학 반응을 동결하고 수직 이온 경로만 살리는 극저온 식각 장비의 원리를 분석합니다.","date":"2026-08-18","score":73},{"slug":"euv-photoresist-mechanism","category":"Semiconductor","title":"EUV 노광 공정과 극미세 패턴 해상도를 위한 포토레지스트(PR) 메커니즘","description":"13.5nm 극자외선(EUV) 파장을 이용한 미세 패터닝 시 광학 한계 극복을 위한 화학 증폭형 PR(CAR)과 금속 산화물 PR(MOR)의 발전 방향.","date":"2026-04-20","score":69}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

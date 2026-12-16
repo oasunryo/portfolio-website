@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/cc-cv-charger-adc-precision/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/cc-cv-charger-adc-precision/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -161,7 +161,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"battery-soc-ocv-ccv","category":"Hardware","title":"State of Charge (SoC) Calculation: Hybrid OCV and Coulomb Counting","description":"Solving current sensor drift errors by combining Open-Circuit Voltage profiling with time-based charge integration.","date":"2026-04-25","score":85},{"slug":"ac-power-sensing-calibration","category":"Hardware","title":"AC Power Sensing: Non-Contact CT Sensor Circuits and Analog Calibration","description":"Designing current transformer bias networks for single-supply microcontrollers to measure high-voltage alternating currents safely.","date":"2026-04-10","score":78},{"slug":"adc-input-driver-settling","category":"Hardware","title":"OP-AMP Input Driver Design for High-Precision SAR ADCs","description":"Calculating Charge-Kickback filter parameters and OP-AMP bandwidths to secure complete voltage settling before conversion.","date":"2026-06-02","score":68}];
+            const recommended = [{"slug":"battery-soc-ocv-ccv","category":"Hardware","title":"배터리 잔량 측정(SoC): OCV 방식과 쿨롱 카운팅 알고리즘의 결합","description":"배터리 무부하 개방 전압(OCV) 측정의 히스테리시스 문제를 극복하기 위해 전류 적산법(Coulomb Counting)을 함께 혼합하는 하이브리드 보정 방법.","date":"2026-04-25","score":75},{"slug":"ac-power-sensing-calibration","category":"Hardware","title":"AC 교류 전력량 측정을 위한 비접촉 CT 센서 회로 및 ADC 캘리브레이션","description":"송전선이나 가전제품 교류 전류 측정을 위해 변류기(CT) 센서를 연동하고 오프셋 바이어스 회로를 설계해 MCU로 계측하는 과정.","date":"2026-04-10","score":73},{"slug":"adc-input-driver-settling","category":"Hardware","title":"고정밀 SAR ADC 드라이버 OP-AMP 설계: 침강 시간(Settling Time)과 Charge-Kickback 필터","description":"ADC의 내부 캐패시터 충전 스위칭 시 발생하는 역전류 노이즈를 억제하고 샘플링 시간 내 전압 평형을 유도하는 드라이브 필터 설계 기법.","date":"2026-06-02","score":73}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

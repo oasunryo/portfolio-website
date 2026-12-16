@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/fcbga-glass-substrate-vs-organic-future/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/fcbga-glass-substrate-vs-organic-future/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -166,7 +166,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"advanced-packaging-roadmap","category":"Semiconductor","title":"IRDS Roadmap: Emerging Packaging Milestones Towards 2030","description":"Understanding Hybrid Cu-to-Cu bonding integrations and the shift to Glass Substrates for ultra-dense packaging layers.","date":"2026-03-18","score":100},{"slug":"fcbga-substrate-coreless-architecture","category":"Semiconductor","title":"FC-BGA Substrate Fundamentals and Core-less Architectural Trends","description":"Analyzing the Build-up layers of FC-BGA substrates for AI server chips and the engineering tradeoffs of Core-less processing.","date":"2026-08-12","score":100},{"slug":"osat-fcbga-substrate-supply-chain-market-analysis","category":"Semiconductor","title":"Global FC-BGA Substrate Supply Chain: Key Manufacturers and Tech Differentiation","description":"Analyzing technological competitive advantages and manufacturing capacities of Ibiden, Shinko, Unimicron, and Samsung Electro-Mechanics.","date":"2026-09-25","score":100}];
+            const recommended = [{"slug":"fcbga-substrate-coreless-architecture","category":"Semiconductor","title":"FC-BGA Substrate 기본 구조와 Core-less 기술의 발전 방향","description":"고성능 AI 및 서버용 반도체에 필수적인 FC-BGA 기판의 Build-up 레이어 구조와 기계적 강도를 극복하는 Core-less 공정 기술 현황.","date":"2026-08-12","score":96},{"slug":"advanced-packaging-roadmap","category":"Semiconductor","title":"국제 반도체 로드맵(IRDS)으로 읽는 2030 후공정 기술 로드맵","description":"미세 피치 축소 한계와 이를 극복하기 위한 하이브리드 본딩(Hybrid Bonding)의 도입 일정 및 패키징 기판의 차세대 유리 기판(Glass Substrate) 전환 연구.","date":"2026-03-18","score":91},{"slug":"fcbga-vs-2-5d-silicon-interposer","category":"Semiconductor","title":"FC-BGA vs 2.5D Silicon Interposer: Cost-Performance 트레이드오프","description":"Nvidia H100/B200 등에 쓰이는 CoWoS 기술 기반 2.5D 실리콘 인터포저와 고성능 유기 FC-BGA 기판 간의 전기적 대역폭 및 제조 단가 비교 분석.","date":"2026-08-23","score":91}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

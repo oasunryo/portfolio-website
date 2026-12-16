@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/fcbga-substrate-coreless-architecture/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/fcbga-substrate-coreless-architecture/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -167,7 +167,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"fcbga-glass-substrate-vs-organic-future","category":"Semiconductor","title":"Glass Substrates vs Organic Substrates: The Future of AI Chip Packaging","description":"Analyzing Glass Substrate innovations—ultra-flatness, low CTE matching, and Through Glass Vias (TGV)—over traditional ABF organic layers.","date":"2026-09-07","score":100},{"slug":"fcbga-hdi-fine-pitch-msap-process","category":"Semiconductor","title":"Fine Pitch Patterning and mSAP Process Innovations in High-Density Substrates","description":"Analyzing Modified Semi-Additive Process (mSAP) techniques to overcome undercut defect limits on sub-10um Line/Space patterns.","date":"2026-08-20","score":100},{"slug":"fcbga-large-body-100x100mm-stiffener-ring-design","category":"Semiconductor","title":"Mechanical Stiffener Ring Engineering for Large-Body (>100x100mm) FC-BGA","description":"Mitigating massive bending moments on ultra-large AI server packages via perimeter metal stiffener rings and high-Tg dispensing.","date":"2026-09-10","score":100}];
+            const recommended = [{"slug":"fcbga-vs-2-5d-silicon-interposer","category":"Semiconductor","title":"FC-BGA vs 2.5D Silicon Interposer: Cost-Performance 트레이드오프","description":"Nvidia H100/B200 등에 쓰이는 CoWoS 기술 기반 2.5D 실리콘 인터포저와 고성능 유기 FC-BGA 기판 간의 전기적 대역폭 및 제조 단가 비교 분석.","date":"2026-08-23","score":98},{"slug":"fcbga-glass-substrate-vs-organic-future","category":"Semiconductor","title":"Glass Substrate vs Organic Substrate: 차세대 AI 반도체 유리기판의 미래","description":"인텔, SKC, 삼성전기가 주목하는 Glass Substrate 유리기판의 초평탄성, 높은 열 안정성, TGV(Through Glass Via) 미세 가공 이점과 과제.","date":"2026-09-07","score":96},{"slug":"fcbga-signal-integrity-crosstalk-insertion-loss","category":"Semiconductor","title":"Signal Integrity (SI) 최적화: Crosstalk 및 Insertion Loss 감소 기법","description":"PCIe Gen 6/7 및 112G SerDes 초고속 신호 전송 환경에서 FC-BGA 기판의 크로스토크 및 신호 감쇄(Insertion Loss) 최소화 기술.","date":"2026-08-28","score":95}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

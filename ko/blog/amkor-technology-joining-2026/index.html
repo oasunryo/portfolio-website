@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/amkor-technology-joining-2026/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/amkor-technology-joining-2026/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -164,7 +164,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"semiconductor-undergraduate-project-to-hbm-fcbga","category":"Career","title":"Bridging Undergraduate Projects to HBM3 and FC-BGA Technical Specs","description":"Connecting fundamental lab experiments in circuits, PCB layout, and materials science to high-end semiconductor packaging demands.","date":"2026-08-18","score":92},{"slug":"amkor-osat-interview-prep","category":"Career","title":"Amkor Technology Interview Preparation and Job-Specific Q&A Guidelines","description":"Organizing packaging and test engineer interview topics including bonding failures, warpage, and statistical analysis.","date":"2026-05-08","score":91},{"slug":"kwangwoon-ee-semiconductor-focus","category":"Career","title":"Focusing on Semiconductor Packaging Engineering at Kwangwoon University","description":"Navigating through electrical engineering paths to target packaging technology inside the semiconductor supply chain.","date":"2026-05-18","score":89}];
+            const recommended = [{"slug":"amkor-osat-interview-prep","category":"Career","title":"글로벌 1티어 OSAT 앰코코리아 취업 준비와 직무 면접 기출 정리","description":"반도체 패키징 전문 기업 면접을 준비하며 분석한 주요 직무 질문들과 학부 수준에서 대답할 수 있는 모범 가이드라인.","date":"2026-05-08","score":96},{"slug":"kwangwoon-ee-semiconductor-focus","category":"Career","title":"광운대 전기공학과에서 반도체 후공정 엔지니어로 타겟 진로를 정한 여정","description":"전기공학 전공생으로서 무수한 갈래(회로 설계, 통신, 임베디드) 속에서 반도체 후공정(OSAT) 패키징 분야를 타겟팅하게 된 커리어 스토리.","date":"2026-05-18","score":90},{"slug":"osat-semiconductor-packaging-interview-questions","category":"Career","title":"OSAT 기업(앰코, ASE 등) 기술 면접 완벽 대비: 전공정 vs 후공정 핵심 족보","description":"글로벌 OSAT 파운드리 기업 채용 면접에서 자주 나오는 Bump, Wire Bonding, Underfill, FC-BGA 관련 실전 면접 질문 모음 및 답변 프레임워크.","date":"2026-09-02","score":78}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/tcb-vs-mrb-bonding/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/tcb-vs-mrb-bonding/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -164,7 +164,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"fcbga-3d-chiplet-micro-bump-assembly-alignment","category":"Semiconductor","title":"Micro-Bump Bonding Precision and Sub-Micron Alignment in 3D Chiplet Assemblies","description":"Controlling thermo-compression bonding (TCB) alignment tolerances to prevent micro-bump solder bridging on sub-30um pitch interconnects.","date":"2026-09-28","score":100},{"slug":"flip-chip-vs-mr-muf-bonding","category":"Semiconductor","title":"Flip Chip Interconnects and the Rise of MR-MUF in HBM Stacking","description":"Comparing traditional flip-chip bonding limits with Mass Reflow Molded Underfill (MR-MUF) in terms of thermal dissipation and assembly yields.","date":"2026-07-15","score":100},{"slug":"underfill-void-capillary-flow","category":"Semiconductor","title":"Capillary Underfill Dynamics and Void Prevention in Flip-Chip Stacking","description":"Analyzing fluid viscosities, dispensing patterns, and bump arrays to prevent micro-void formation during capillary underfill (CUF) processes.","date":"2026-05-23","score":88}];
+            const recommended = [{"slug":"fcbga-3d-chiplet-micro-bump-assembly-alignment","category":"Semiconductor","title":"3D Chiplet 패키징에서의 Micro-Bump 접합 공정과 미세 정렬(Alignment) 기술","description":"40um 이하 미세 피치 마이크로 범프 본딩 시 발생하는 Thermal Expansion 정렬 오차와 TCB(Thermo-Compression Bonding) 정밀도 제어.","date":"2026-09-28","score":100},{"slug":"flip-chip-vs-mr-muf-bonding","category":"Semiconductor","title":"플립칩 본딩과 HBM의 혁신, MR-MUF 기술 설계 특징 비교","description":"전통적인 플립칩 본딩 공정의 한계와 HBM 적층을 가속화한 MR-MUF(매스 리플로우 몰디드 언더필)의 열방출 및 기계적 신뢰성 비교 분석.","date":"2026-07-15","score":100},{"slug":"memory-packaging-warpage-and-yield-control","category":"Semiconductor","title":"고적층 메모리 패키징에서 Thin Wafer Warpage와 Backgrinding TTV 제어가 수율에 미치는 영향","description":"HBM과 고적층 NAND 시대에 전공정과 후공정의 경계가 허물어지며 중요해진 박막 웨이퍼 잔류 응력, TTV 균일도 및 핸들링 수율 관리 포인트.","date":"2026-11-24","score":79}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

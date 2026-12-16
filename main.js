@@ -129,7 +129,7 @@ function initCopyHandlers() {
         await navigator.clipboard.writeText(text);
         if (toast) {
           const originalText = toast.textContent;
-          toast.textContent = '복사됨!';
+          toast.textContent = document.documentElement.lang === 'ko' ? '복사됨!' : 'Copied!';
           setTimeout(() => {
             toast.textContent = originalText;
           }, 2000);
@@ -407,14 +407,17 @@ async function copyPostMarkdown(event, slug) {
   const scriptEl = document.getElementById(`markdown-${slug}`);
   if (!scriptEl) return;
 
+  const isKo = document.documentElement.lang === 'ko';
   try {
     // Parse json block to get raw markdown
     const md = JSON.parse(scriptEl.textContent || '""');
     await navigator.clipboard.writeText(md);
-    alert('본문 마크다운이 클립보드에 복사되었습니다! ChatGPT나 Claude 같은 AI 모델에 바로 붙여넣어 요약/질문해 보세요.');
+    alert(isKo
+      ? '본문 마크다운이 클립보드에 복사되었습니다! ChatGPT나 Claude 같은 AI 모델에 바로 붙여넣어 요약/질문해 보세요.'
+      : 'Page markdown copied to clipboard! Paste it into ChatGPT or Claude to summarize or ask questions.');
   } catch (err) {
     console.error('Failed to copy markdown:', err);
-    alert('마크다운 복사에 실패했습니다.');
+    alert(isKo ? '마크다운 복사에 실패했습니다.' : 'Failed to copy markdown.');
   }
 }
 
@@ -687,6 +690,7 @@ function initOledDashboard() {
       
       // 포트폴리오 테마 변수 획득
       const isDark = document.documentElement.classList.contains('dark');
+      const isKo = document.documentElement.lang === 'ko';
       const gridColor = isDark ? "rgba(255, 255, 255, 0.06)" : "rgba(0, 0, 0, 0.06)";
       const textColor = isDark ? "#94a3b8" : "#475569";
       
@@ -699,7 +703,7 @@ function initOledDashboard() {
             labels: ojData.v,
             datasets: [
               {
-                label: isDark ? '전류밀도 J (mA/cm²)' : 'Current Density J',
+                label: isKo ? '전류밀도 J (mA/cm²)' : 'Current Density J (mA/cm²)',
                 data: ojData.j,
                 borderColor: isDark ? '#a78bfa' : '#7c3aed',
                 backgroundColor: isDark ? 'rgba(167, 139, 250, 0.08)' : 'rgba(124, 58, 237, 0.08)',
@@ -708,7 +712,7 @@ function initOledDashboard() {
                 borderWidth: 2.5
               },
               {
-                label: isDark ? '휘도 L (cd/m²)' : 'Luminance L',
+                label: isKo ? '휘도 L (cd/m²)' : 'Luminance L (cd/m²)',
                 data: ojData.l,
                 borderColor: isDark ? '#fbbf24' : '#d97706',
                 backgroundColor: isDark ? 'rgba(251, 191, 36, 0.08)' : 'rgba(217, 119, 6, 0.08)',
@@ -797,12 +801,19 @@ function initOledDashboard() {
 
         // 자막 변경
         const caption = document.getElementById("chartCaption");
+        const isKo = document.documentElement.lang === 'ko';
         if (chartType === 'jvl') {
-          caption.innerText = "OJ(Junseo Oh) 샘플의 전압 Sweep에 따른 전류밀도(J) 및 휘도(L) 곡선입니다.";
+          caption.innerText = isKo
+            ? "OJ(Junseo Oh) 샘플의 전압 Sweep에 따른 전류밀도(J) 및 휘도(L) 곡선입니다."
+            : "Current density (J) and luminance (L) curves of the OJ (Junseo Oh) sample under voltage sweep.";
         } else if (chartType === 'eqece') {
-          caption.innerText = "유효 휘도 구간(L > 10 cd/m²)에서의 외부양자효율(EQE) 및 전류효율(CE) 특성 곡선입니다.";
+          caption.innerText = isKo
+            ? "유효 휘도 구간(L > 10 cd/m²)에서의 외부양자효율(EQE) 및 전류효율(CE) 특성 곡선입니다."
+            : "External quantum efficiency (EQE) and current efficiency (CE) curves in the effective luminance region (L > 10 cd/m²).";
         } else if (chartType === 'cie') {
-          caption.innerText = "전압 상승에 따른 CIE 1931 색상 좌표의 황색 영역 이동 궤적을 확인합니다.";
+          caption.innerText = isKo
+            ? "전압 상승에 따른 CIE 1931 색상 좌표의 황색 영역 이동 궤적을 확인합니다."
+            : "CIE 1931 chromaticity coordinate trajectory shifting across the yellow emission region with increasing voltage.";
         }
       });
     });
@@ -870,6 +881,7 @@ function initAllProjectCharts() {
 
     const renderSingleChart = (item) => {
       const { gridColor, textColor, isDark } = getThemeColors();
+      const isKo = document.documentElement.lang === 'ko';
       const ctx = item.el.getContext('2d');
       const chartId = item.id;
 
@@ -886,7 +898,7 @@ function initAllProjectCharts() {
             labels: ['26μm', '33μm', '41μm'],
             datasets: [
               {
-                label: isDark ? '인장 강도 Pull Strength (g)' : 'Pull Strength (g)',
+                label: isKo ? '인장 강도 Pull Strength (g)' : 'Pull Strength (g)',
                 data: [5.2, 11.26, 7.8],
                 borderColor: isDark ? '#818cf8' : '#4f46e5',
                 backgroundColor: isDark ? 'rgba(129, 140, 248, 0.1)' : 'rgba(79, 70, 229, 0.1)',
@@ -895,7 +907,7 @@ function initAllProjectCharts() {
                 yAxisID: 'y'
               },
               {
-                label: isDark ? '전단 강도 Shear Strength (g)' : 'Shear Strength (g)',
+                label: isKo ? '전단 강도 Shear Strength (g)' : 'Shear Strength (g)',
                 data: [8.1, 14.85, 10.4],
                 borderColor: isDark ? '#34d399' : '#059669',
                 backgroundColor: isDark ? 'rgba(52, 211, 153, 0.1)' : 'rgba(5, 150, 105, 0.1)',
@@ -1189,12 +1201,12 @@ function initAllProjectCharts() {
           type: 'bar',
           data: {
             labels: [
-              isDark ? '기존 장기 세션 (Degraded)' : 'Degraded Session',
-              isDark ? '릴레이 세션 (Clean Relay)' : 'Relay Session'
+              isKo ? '기존 장기 세션 (Degraded)' : 'Degraded Session',
+              isKo ? '릴레이 세션 (Clean Relay)' : 'Relay Session'
             ],
             datasets: [
               {
-                label: isDark ? '활성 컨텍스트 크기 (Tokens)' : 'Active Context Size (Tokens)',
+                label: isKo ? '활성 컨텍스트 크기 (Tokens)' : 'Active Context Size (Tokens)',
                 data: [100000, 1500],
                 backgroundColor: isDark ? 'rgba(239, 68, 68, 0.75)' : 'rgba(220, 38, 38, 0.75)',
                 borderColor: isDark ? '#f87171' : '#dc2626',
@@ -1202,7 +1214,7 @@ function initAllProjectCharts() {
                 yAxisID: 'yTokens'
               },
               {
-                label: isDark ? '첫 응답 속도 (Seconds)' : 'Response Latency (Seconds)',
+                label: isKo ? '첫 응답 속도 (Seconds)' : 'Response Latency (Seconds)',
                 data: [8.6, 1.1],
                 type: 'line',
                 borderColor: isDark ? '#60a5fa' : '#2563eb',

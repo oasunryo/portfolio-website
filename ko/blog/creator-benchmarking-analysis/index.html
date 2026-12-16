@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/creator-benchmarking-analysis/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/creator-benchmarking-analysis/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -165,7 +165,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"stevesurfing-storytelling-productivity","category":"Insight","title":"Warm Tech Storytelling: Applying Steve Surfing Cozy Formats","description":"Transforming dry software tutorials into comforting storytelling blogs using warm studio lighting and relaxed narration.","date":"2026-04-06","score":98},{"slug":"human-pivot-storytelling","category":"Insight","title":"Humanizing Tech Content: The Power of Personal Storytelling","description":"Shifting from dry coding syntax to sharing real career struggles, building organic trust and authentic follower bases.","date":"2026-03-24","score":90},{"slug":"creator-business-strategy-roadmap","category":"Insight","title":"Building \"A Semiconductor Rookie's AI Survival Log\" Brand Strategy","description":"Positioning a mentoring brand for tech students by leveraging career counseling backgrounds and real-world engineer reality.","date":"2026-06-02","score":73}];
+            const recommended = [{"slug":"stevesurfing-storytelling-productivity","category":"Insight","title":"건조한 기술에 온기를 입히는 스티브서핑식 Cozy 연출론","description":"화면 캡처와 코드 라인 위주의 지루한 IT 튜토리얼을, 한 잔의 따뜻한 커피 같은 감성적 스토리텔링으로 승화시키는 촬영 및 내레이션 기법.","date":"2026-04-06","score":88},{"slug":"human-pivot-storytelling","category":"Insight","title":"하드웨어 엔지니어링 콘텐츠의 인간화(Human Pivot) 전략","description":"단순히 딱딱한 프로그램 코드나 공정 이론을 읊조리는 채널에서 탈피해, 주니어 엔지니어의 애환과 삶 중심의 이야기로 사람을 묶어두는 기술.","date":"2026-03-24","score":62},{"slug":"first-viral-script-mindset","category":"Insight","title":"첫 번째 유튜브 바이럴 대본 기획과 생각의 전환(Attitude) 연출","description":"도구의 작동법을 넘어, \"AI를 부하직원으로 다루는 주도적 마음가짐\"을 대중에게 조명하여 강렬한 첫인상을 주는 기획안.","date":"2026-04-02","score":57}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

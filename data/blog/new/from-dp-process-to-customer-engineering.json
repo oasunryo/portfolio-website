@@ -1,0 +1,16 @@
+{
+  "slug": "from-dp-process-to-customer-engineering",
+  "date": "2026-10-12",
+  "category": "Semiconductor",
+  "tracks": ["semi", "biz"],
+  "ko": {
+    "title": "DP 공정 엔지니어에서 Customer Engineer로 시야가 넓어지며 배운 것",
+    "description": "설비 파라미터 최적화 중심의 단위 공정 업무에서 고객사 요구사항과 전 공정 수율을 조율하는 Customer DRI 역할로 확장되며 체득한 소통과 문제 해결 기준.",
+    "content": "<h2>단위 공정의 깊이와 전체 디바이스의 시야</h2>\n<p>입사 초기 3개월 동안 Die Preparation 공정에서 Backgrinding, Wafer Mounting, UV Laser Grooving, Blade Sawing, Pick and Place 설비의 파라미터와 불량 메커니즘을 파고들었다. 단위 공정에서는 특정 설비의 로그와 계측 데이터를 좁혀 들어가 물리적 원인을 찾는 집중력이 핵심이다.</p>\n<p>이후 고객 대응을 지원하는 Customer Engineer 역할을 맡게 되면서 같은 이슈를 바라보는 해상도가 완전히 달라졌다. 하나의 Lot에서 발생한 결함은 단일 설비의 문제가 아니라 이전 공정 이력, 자재 조건, 고객사 납기 및 품질 기준이 맞물린 결과인 경우가 많았다.</p>\n<hr>\n<h2>관찰과 가설을 분리하는 보고 습관</h2>\n<p>글로벌 고객사와 공정 엔지니어 사이에서 요구사항을 조율할 때 가장 위험한 습관은 확인되지 않은 추측을 사실처럼 섞어 전달하는 것이다. 실무에서 배운 가장 중요한 원칙은 보고서의 문장을 명확히 둘로 나누는 일이었다.</p>\n<ul>\n  <li><strong>관찰된 팩트:</strong> 계측 장비 수치, AOI 검사 맵, 설비 알람 이력 등 누구나 동일하게 검증할 수 있는 데이터만 먼저 제시한다.</li>\n  <li><strong>가설과 검증 계획:</strong> 추정되는 원인은 별도 항목으로 분리하고, 이를 확인하기 위한 재현 테스트나 DOE 조건과 일정을 Action Item으로 연결한다.</li>\n</ul>\n<hr>\n<h2>기술을 상대방의 언어로 번역하는 힘</h2>\n<p>공정 엔지니어에게는 파라미터 숫자가 익숙하지만, 고객사 담당자가 진짜 궁금한 것은 이 이슈가 양산 일정과 최종 제품 신뢰성에 어떤 리스크를 주는가이다. 현장 데이터를 고객이 의사결정할 수 있는 구조로 정리해 전달할 때 비로소 기술적 신뢰가 쌓인다.</p>"
+  },
+  "en": {
+    "title": "Expanding from Die Preparation Process Engineering to Customer Engineering",
+    "description": "Key lessons learned transitioning from single-step equipment parameter tuning to cross-functional Customer DRI coordination between global clients and fab engineers.",
+    "content": "<h2>Single-Step Depth vs. Full-Device Perspective</h2>\n<p>During my first three months in Die Preparation, I focused on equipment logs and process windows across Backgrinding, Wafer Mounting, UV Laser Grooving, Blade Sawing, and Pick and Place. At the unit-process level, success depends on narrowing down physical root causes through metrology and tool parameters.</p>\n<p>Stepping into a Customer Engineer role shifted my vantage point. A defect on a single Lot rarely lives in isolation; it sits at the intersection of upstream history, material properties, yield targets, and client qualification milestones.</p>\n<hr>\n<h2>Separating Observations from Hypotheses</h2>\n<p>When coordinating between global clients and internal process teams, mixing unverified assumptions with measured facts creates immediate friction. The most valuable habit I built was strictly separating every technical update into two layers:</p>\n<ul>\n  <li><strong>Verified Observations:</strong> Metrology readings, AOI defect maps, and tool alarm logs that any engineer can independently validate.</li>\n  <li><strong>Hypotheses & Action Items:</strong> Suspected mechanisms listed explicitly as hypotheses, paired with reproduction tests, DOE splits, and clear owners.</li>\n</ul>\n<hr>\n<h2>Translating Fab Data into Decision-Ready Language</h2>\n<p>Process engineers speak in micron tolerances and recipe offsets, whereas customers need clarity on yield risk and shipment impact. Translating raw fab data into structured risk assessments is what turns technical competence into real client trust.</p>"
+  }
+}

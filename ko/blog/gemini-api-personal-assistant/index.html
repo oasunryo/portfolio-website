@@ -73,11 +73,11 @@
       <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="화면 테마 변경 (다크/라이트)">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/gemini-api-personal-assistant/index.html" aria-label="Switch Language" data-tooltip="English 버전으로 변경">EN</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/gemini-api-personal-assistant/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
     </div>
   </div>
 </header>
@@ -161,7 +161,7 @@
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"private-notebooklm-obsidian","category":"Insight","title":"Building a Private Local \"NotebookLM\" on an 8GB RAM MacBook","description":"Linking your Obsidian knowledge base to free Gemini API endpoints to build a resource-friendly private brain.","date":"2026-05-12","score":100},{"slug":"token-window-scaling","category":"Insight","title":"Context Window Scaling: Outperforming RAG in Personal Vaults","description":"Leveraging Gemini million-token context windows to upload complete markdown notes for holistic and accurate synthesis.","date":"2026-05-10","score":100},{"slug":"private-notebooklm-safari-obsidian","category":"Insight","title":"Building a Private Local \"NotebookLM\" on an 8GB RAM MacBook","description":"How to build a low-resource private research pipeline by integrating Zotero 7, Safari, and Obsidian (Copilot + Gemini API).","date":"2026-06-01","score":92}];
+            const recommended = [{"slug":"token-window-scaling","category":"Insight","title":"RAG를 뛰어넘는 200만 토큰 컨텍스트를 활용한 전체 메모 통합 질의","description":"문서를 잘게 쪼개어 유사도로 검색(Vector Search)하는 RAG의 누수 현상을 극복하고, 메모들을 한 번에 적재해 AI에 질문하는 전략.","date":"2026-05-10","score":100},{"slug":"private-notebooklm-safari-obsidian","category":"Insight","title":"8GB 램 맥북에서 쌩쌩 돌아가는 프라이빗 로컬 \"NotebookLM\" 구축기","description":"Zotero 7 + Safari + Obsidian (Copilot + Gemini API) 연동을 통해 리소스를 쓰지 않고 완벽한 개인 지식 데이터 분석 파이프라인을 구축하는 방법.","date":"2026-06-01","score":99},{"slug":"private-notebooklm-obsidian","category":"Insight","title":"8GB 램 맥북에서 쌩쌩 돌아가는 프라이빗 로컬 NotebookLM 구축기","description":"외부 서버 유출 없이, 내 맥북의 옵시디언 지식 저장소를 무료 Gemini API와 연결하여 나만의 프라이빗 AI 뇌를 탑재하는 법.","date":"2026-05-12","score":97}];
             const recommendedGrid = document.getElementById('recommended-posts-grid');
             
             if (recommendedGrid) {

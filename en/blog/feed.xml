@@ -7,6 +7,34 @@
   <language>en-US</language>
   <atom:link href="https://junseo.site/en/blog/feed.xml" rel="self" type="application/rss+xml" />
   <item>
+    <title><![CDATA[Thin-Wafer Warpage and Backgrinding TTV Control in High-Stack Memory Packaging]]></title>
+    <link>https://junseo.site/en/blog/memory-packaging-warpage-and-yield-control/index.html</link>
+    <guid>https://junseo.site/en/blog/memory-packaging-warpage-and-yield-control/index.html</guid>
+    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Why residual stress, Total Thickness Variation (TTV), and sub-surface damage control during backgrinding define downstream yield in stacked DRAM and NAND.]]></description>
+  </item>
+  <item>
+    <title><![CDATA[How Operational Structure Drove an 83.3% Renewal Rate and Brand Partnerships at 2001Runners]]></title>
+    <link>https://junseo.site/en/blog/running-community-retention-funnel-2001runners/index.html</link>
+    <guid>https://junseo.site/en/blog/running-community-retention-funnel-2001runners/index.html</guid>
+    <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Turning an ad-hoc running crew into a structured onboarding funnel and closing collaborations with four major sports and lifestyle brands.]]></description>
+  </item>
+  <item>
+    <title><![CDATA[DOE Principles for Z1/Z2 Blade Margin and Cut Depth in Dual Dicer Step Cutting]]></title>
+    <link>https://junseo.site/en/blog/step-sawing-blade-margin-doe-methodology/index.html</link>
+    <guid>https://junseo.site/en/blog/step-sawing-blade-margin-doe-methodology/index.html</guid>
+    <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[How separating blade width tolerances and optimizing first-pass cut depth eliminates sidewall chipping in thin-wafer dual-spindle dicing.]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Expanding from Die Preparation Process Engineering to Customer Engineering]]></title>
+    <link>https://junseo.site/en/blog/from-dp-process-to-customer-engineering/index.html</link>
+    <guid>https://junseo.site/en/blog/from-dp-process-to-customer-engineering/index.html</guid>
+    <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Key lessons learned transitioning from single-step equipment parameter tuning to cross-functional Customer DRI coordination between global clients and fab engineers.]]></description>
+  </item>
+  <item>
     <title><![CDATA[Micro-Bump Bonding Precision and Sub-Micron Alignment in 3D Chiplet Assemblies]]></title>
     <link>https://junseo.site/en/blog/fcbga-3d-chiplet-micro-bump-assembly-alignment/index.html</link>
     <guid>https://junseo.site/en/blog/fcbga-3d-chiplet-micro-bump-assembly-alignment/index.html</guid>
@@ -117,34 +145,6 @@
     <guid>https://junseo.site/en/blog/fcbga-bga-solder-joint-electromigration-imc/index.html</guid>
     <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
     <description><![CDATA[Analyzing high current-density electron wind forces causing Electromigration (EM) voiding and IMC brittle fracture in FC-BGA solder spheres.]]></description>
-  </item>
-  <item>
-    <title><![CDATA[OSAT Engineering Interview Prep: Core Packaging and Assembly Questions]]></title>
-    <link>https://junseo.site/en/blog/osat-semiconductor-packaging-interview-questions/index.html</link>
-    <guid>https://junseo.site/en/blog/osat-semiconductor-packaging-interview-questions/index.html</guid>
-    <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[A complete guide to technical interview questions asked by top OSAT companies (Amkor, ASE) covering Bump, Underfill, and FC-BGA processes.]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Underfill Dispensing Mechanics: Capillary Flow Dynamics and Void Suppression]]></title>
-    <link>https://junseo.site/en/blog/fcbga-underfill-capillary-flow-void-analysis/index.html</link>
-    <guid>https://junseo.site/en/blog/fcbga-underfill-capillary-flow-void-analysis/index.html</guid>
-    <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[Investigating fluid flow dynamics under Washburn equations and root causes of trapped air voids during Flip-Chip underfill encapsulation.]]></description>
-  </item>
-  <item>
-    <title><![CDATA[The Writing Engineer: How Personal Tech Blogs Drive Career Breakthroughs]]></title>
-    <link>https://junseo.site/en/blog/engineer-portfolio-github-blog-personal-branding/index.html</link>
-    <guid>https://junseo.site/en/blog/engineer-portfolio-github-blog-personal-branding/index.html</guid>
-    <pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[Why maintaining an open-source technical blog creates overwhelming credibility for engineering job candidates during resume reviews.]]></description>
-  </item>
-  <item>
-    <title><![CDATA[Signal Integrity Optimization: Curbing Crosstalk and Insertion Loss in FC-BGA]]></title>
-    <link>https://junseo.site/en/blog/fcbga-signal-integrity-crosstalk-insertion-loss/index.html</link>
-    <guid>https://junseo.site/en/blog/fcbga-signal-integrity-crosstalk-insertion-loss/index.html</guid>
-    <pubDate>Fri, 28 Aug 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[Mitigating high-frequency attenuation and trace crosstalk in 112G SerDes and PCIe Gen 6 FC-BGA substrate designs.]]></description>
   </item>
 </channel>
 </rss>

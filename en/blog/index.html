@@ -9,19 +9,19 @@
 <link rel="manifest" href="../../site.webmanifest">
 <meta name="theme-color" content="#c2410c">
 <title>Blog</title>
-<meta name="description" content="Technical blog of Junseo Oh, a semiconductor packaging & test engineer.">
+<meta name="description" content="Technical blog of Junseo Oh, a semiconductor process and customer engineer.">
 <link rel="stylesheet" href="../../index.css">
 
 <!-- Open Graph / Facebook / LinkedIn -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Blog">
-<meta property="og:description" content="Technical blog of Junseo Oh, a semiconductor packaging & test engineer.">
+<meta property="og:description" content="Technical blog of Junseo Oh, a semiconductor process and customer engineer.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Blog">
-<meta name="twitter:description" content="Technical blog of Junseo Oh, a semiconductor packaging & test engineer.">
+<meta name="twitter:description" content="Technical blog of Junseo Oh, a semiconductor process and customer engineer.">
 <meta name="twitter:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
 <!-- Lucide Icons CDN -->
 <script src="https://unpkg.com/lucide@latest"></script>
@@ -73,11 +73,11 @@
       <a href="../../en/projects/index.html" class="nav-link" id="nav-projects">Projects</a>
     </nav>
     <div class="flex items-center gap-2">
-      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark Mode" data-tooltip="Toggle Dark/Light Theme">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="Toggle Dark/Light Theme" data-tooltip="Toggle Dark/Light Theme">
         <!-- Sun Icon (visible in light mode) -->
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
       </button>
-      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../ko/blog/index.html" aria-label="Switch Language" data-tooltip="Switch to Korean">KO</a>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../ko/blog/index.html" aria-label="Switch to Korean" data-tooltip="Switch to Korean">KO</a>
     </div>
   </div>
 </header>
@@ -90,7 +90,7 @@
     </a>
     <header class="mb-10" style="margin-bottom: 2.5rem;">
       <h1 style="font-family: var(--font-sans); font-size: 2.2rem; font-weight: 600; margin-bottom: 0.5rem;">Blog</h1>
-      <p style="font-size: 1.1rem; color: var(--text-secondary);">Useful insights and technical research logs recorded as a semiconductor packaging & test engineer.</p>
+      <p style="font-size: 1.1rem; color: var(--text-secondary);">Semiconductor process research and practical engineering insights from high-volume manufacturing.</p>
     </header>
     
     <input type="text" id="blog-search" class="search-input-box" placeholder="Search posts..." style="margin-bottom: 1.25rem;">
@@ -1666,6 +1666,30 @@
     </div>
     
 
+    <div class="blog-table-row blog-hover-item" data-category="Semiconductor" data-date="2026-10-12" data-title="expanding from die preparation process engineering to customer engineering" data-description="Key lessons learned transitioning from single-step equipment parameter tuning to cross-functional Customer DRI coordination between global clients and fab engineers." data-search-content=" single-step depth vs. full-device perspective 
+ during my first three months in die preparation, i focused on equipment logs and process windows across backgrinding, wafer mounting, uv laser grooving, blade sawing, and pick and place. at the unit-process level, success depends on narrowing down physical root causes through metrology and tool parameters. 
+ stepping into a customer engineer role shifted my vantage point. a defect on a single lot rarely lives in isolation; it sits at the intersection of upstream history, material properties, yield targets, and client qualification milestones. 
+ 
+ separating observations from hypotheses 
+ when coordinating between global clients and internal process teams, mixing unverified assumptions with measured facts creates immediate friction. the most valuable habit i built was strictly separating every technical update into two layers: 
+ 
+    verified observations:  metrology readings, aoi defect maps, and tool alarm logs that any engineer can independently validate. 
+    hypotheses & action items:  suspected mechanisms listed explicitly as hypotheses, paired with reproduction tests, doe splits, and clear owners. 
+ 
+ 
+ translating fab data into decision-ready language 
+ process engineers speak in micron tolerances and recipe offsets, whereas customers need clarity on yield risk and shipment impact. translating raw fab data into structured risk assessments is what turns technical competence into real client trust. ">
+      <div class="col-title">
+        <a href="./from-dp-process-to-customer-engineering/index.html" class="item-title-link">Expanding from Die Preparation Process Engineering to Customer Engineering</a>
+      </div>
+      <div class="col-category">
+        <span class="status-badge badge-semiconductor">Semiconductor</span>
+      </div>
+      <div class="col-date tabular-nums">2026-10-12</div>
+      <div class="col-reading-time tabular-nums">2 min</div>
+    </div>
+    
+
     <div class="blog-table-row blog-hover-item" data-category="Architecture" data-date="2026-04-24" data-title="designing an obsidian knowledge dashboard via gemini api integration" data-description="Leveraging Gemini's million-token context windows to read and summarize entire markdown vaults without RAG pipelines." data-search-content="
          creating your private external brain 
          generic web chatbots lack access to your personal study logs. feeding your obsidian markdown notes into  gemini api  instances creates a localized knowledge retrieval assistant. 
@@ -2255,6 +2279,29 @@
     </div>
     
 
+    <div class="blog-table-row blog-hover-item" data-category="Semiconductor" data-date="2026-11-24" data-title="thin-wafer warpage and backgrinding ttv control in high-stack memory packaging" data-description="Why residual stress, Total Thickness Variation (TTV), and sub-surface damage control during backgrinding define downstream yield in stacked DRAM and NAND." data-search-content=" why high-stack memory demands ultra-thin wafers 
+ stacking 8-hi, 12-hi, or higher dram and nand dies within strict package height limits requires grinding wafers down to tens of microns. because bending stiffness drops with the cube of thickness, even small residual stress imbalances quickly manifest as severe warpage. 
+ 
+ backgrinding ttv and sub-surface damage fundamentals 
+ backgrinding is not merely a thickness-reduction step; it sets the mechanical yield baseline for every downstream step from wafer mounting and laser grooving to dicing and bonding: 
+ 
+    total thickness variation (ttv):  poor center-to-edge uniformity shifts uv laser focal planes and creates uneven blade cut depths across the wafer. 
+    sub-surface damage removal:  residual micro-fractures left behind by coarse grinding must be fully cleared during fine grinding and stress relief to prevent die cracking under thermal or pick-up stress. 
+ 
+ 
+ bridging front-end stress and back-end yield 
+ high-volume memory yield cannot be protected in silos. connecting front-end film stress, backgrinding ttv, mounting tape tension, and dicing margins as one continuous mechanical system is essential for mass-production process engineering. ">
+      <div class="col-title">
+        <a href="./memory-packaging-warpage-and-yield-control/index.html" class="item-title-link">Thin-Wafer Warpage and Backgrinding TTV Control in High-Stack Memory Packaging</a>
+      </div>
+      <div class="col-category">
+        <span class="status-badge badge-semiconductor">Semiconductor</span>
+      </div>
+      <div class="col-date tabular-nums">2026-11-24</div>
+      <div class="col-reading-time tabular-nums">1 min</div>
+    </div>
+    
+
     <div class="blog-table-row blog-hover-item" data-category="Insight" data-date="2026-06-05" data-title="version-controlled architecture: introducing mermaid.js in markdown" data-description="Ditching static image mockups to write live, auto-rendering vector charts directly in raw markdown code." data-search-content="
          the maintenance pain of image diagrams 
          updating architecture drawings in powerpoint and re-exporting image attachments for wiki pages is tedious. static images also block git diff tracking. 
@@ -2591,6 +2638,29 @@
     </div>
     
 
+    <div class="blog-table-row blog-hover-item" data-category="Career" data-date="2026-11-11" data-title="how operational structure drove an 83.3% renewal rate and brand partnerships at 2001runners" data-description="Turning an ad-hoc running crew into a structured onboarding funnel and closing collaborations with four major sports and lifestyle brands." data-search-content=" what breaks first when a community scales 
+ while leading 2001runners as president, the first bottleneck i noticed was first-time guest churn. informal energy works for a small group of friends, but once 60+ new guests join annually, the absence of clear onboarding causes newcomers to feel disconnected and drop off after a single run. 
+ 
+ standardizing the guest-to-member funnel 
+ instead of relying on ad-hoc coordination, i treated community operations like a repeatable user funnel: 
+ 
+    pre-run clarity & pace grouping:  standardized routes, safety briefings, bag drop logistics, and pace-group assignments so every first-time guest knew exactly what to expect. 
+    structured conversion loop:  connected guest sign-up, group run experience, post-run social touchpoints, and seasonal renewal prompts—achieving an 83.3% regular member renewal rate. 
+ 
+ 
+ pitching brands in their own language 
+ to elevate the community experience, i directly pitched and secured collaborations with nike gangnam, onyourmark, cass light, and amorepacific. brand teams do not respond to generic sponsorship requests; presenting verified demographics, consistent attendance, and organic social reach as clear marketing value is what closed the partnerships. ">
+      <div class="col-title">
+        <a href="./running-community-retention-funnel-2001runners/index.html" class="item-title-link">How Operational Structure Drove an 83.3% Renewal Rate and Brand Partnerships at 2001Runners</a>
+      </div>
+      <div class="col-category">
+        <span class="status-badge badge-career">Career</span>
+      </div>
+      <div class="col-date tabular-nums">2026-11-11</div>
+      <div class="col-reading-time tabular-nums">1 min</div>
+    </div>
+    
+
     <div class="blog-table-row blog-hover-item" data-category="Architecture" data-date="2026-06-18" data-title="optimizing safari viewport overlays and ios safe-area headers" data-description="Resolving bounce scroll seam gaps in Safari overlays using negative margins and dynamically computing top safe-area boundaries." data-search-content=" addressing ios web rendering fidelity challenges  developing premium web applications for apple's ios ecosystem demands an acute understanding of the webkit rendering engine's intricacies, particularly when striving for pixel-perfect ui fidelity. common pain points include transient visual artifacts such as “seam gaps” in full-screen overlays during elastic scrolling, and inconsistent padding for fixed or sticky headers in response to dynamic safe-area insets. these challenges are not merely cosmetic; they reflect the complex interplay between the browser engine, the operating system's gesture handling, and the physical characteristics of modern ios devices—features like the camera notch or dynamic island, which necessitate precise content layout adjustments.  mitigating overlay seam gaps with sub-pixel precision  the phenomenon of a “seam gap” appearing at the edges of a full-screen overlay during an ios safari bounce scroll often stems from the browser's sub-pixel rendering and layer composition strategy. when the viewport momentarily expands or contracts beyond its initial calculated dimensions due to user scroll gestures, the underlying content can briefly become visible. to counteract this, a robust solution involves a combination of css techniques. first, applying  overflow: hidden  to the  &lt;body&gt;  element when an overlay is active prevents background scroll. more critically, the overlay itself can be rendered with a subtle, yet effective, negative margin (e.g.,  margin-top: -1px; margin-bottom: -1px; ). this approach forces the browser's rendering engine, often leveraging the device's gpu, to overlap the overlay's boundaries by a single sub-pixel unit, effectively masking potential gaps caused by floating-point rounding errors during layer composition. this is a highly targeted method to ensure visual continuity at the rendering pipeline's edge.  dynamic safe-area inset management for sticky headers  implementing sticky headers that gracefully accommodate ios safe-area insets (e.g., the top notch area) requires more than just standard css positioning. while  position: sticky; top: 0; padding-top: env(safe-area-inset-top);  provides a foundational solution, dynamic scenarios, especially those involving client-side rendering or complex interactive components, necessitate a deeper integration with the webkit api. the  env()  css function directly queries the operating system for these device-specific layout constants, which are critical for maintaining content visibility within the hardware-defined “safe” regions. for sophisticated javascript-driven layouts, these values can also be retrieved dynamically using  window.getcomputedstyle(document.documentelement).getpropertyvalue('safe-area-inset-top') . this allows for runtime adjustments to header height, internal element positioning, or even for server-side rendering (ssr) to pre-render placeholder dimensions that are then hydrated client-side with precise safe-area data. understanding these values is paramount for delivering a seamless, adaptive user experience across the diverse range of ios device form factors, ensuring critical ui elements are never obscured by system hardware. ">
       <div class="col-title">
         <a href="./safari-viewport-overlay-optimization/index.html" class="item-title-link">Optimizing Safari Viewport Overlays and iOS Safe-Area Headers</a>
@@ -2908,6 +2978,29 @@
       </div>
       <div class="col-date tabular-nums">2026-06-15</div>
       <div class="col-reading-time tabular-nums">2 min</div>
+    </div>
+    
+
+    <div class="blog-table-row blog-hover-item" data-category="Semiconductor" data-date="2026-10-28" data-title="doe principles for z1/z2 blade margin and cut depth in dual dicer step cutting" data-description="How separating blade width tolerances and optimizing first-pass cut depth eliminates sidewall chipping in thin-wafer dual-spindle dicing." data-search-content=" why step cutting matters for advanced wafers 
+ as wafers thin down and low-k dielectric layers sit closer to scribe lanes, single-pass mechanical dicing increases the risk of top-side delamination and sidewall chipping. dual-spindle step cutting mitigates this by using a wider z1 blade to cut through top layers first, followed by a narrower z2 blade to singulate the remaining silicon. 
+ 
+ isolating the true root cause with aoi traceability 
+ when die edge defects appear downstream, intuition often blames pick-and-place impact or die flying. tracing aoi inspection logs across process steps frequently reveals that the damage actually originates inside the dicing kerf itself: 
+ 
+    excessive z1 cut depth:  pushing z1 depth too far increases cutting load, accelerating diamond grit bond loss and initiating micro-cracks. 
+    insufficient z1-to-z2 width margin:  if the width delta between z1 and z2 blades cannot absorb spindle alignment drift and blade wear tolerance, the z2 blade rubs against the z1 sidewall and induces mechanical chipping. 
+ 
+ 
+ tolerance separation doe and ocap standardization 
+ a structured doe that lowers z1 cut depth while widening the z1-z2 blade margin beyond alignment tolerance establishes a clean process window. once verified with zero-defect pilot splits, locking those parameters into mass-production qualification and ocap guidelines prevents recurrence. ">
+      <div class="col-title">
+        <a href="./step-sawing-blade-margin-doe-methodology/index.html" class="item-title-link">DOE Principles for Z1/Z2 Blade Margin and Cut Depth in Dual Dicer Step Cutting</a>
+      </div>
+      <div class="col-category">
+        <span class="status-badge badge-semiconductor">Semiconductor</span>
+      </div>
+      <div class="col-date tabular-nums">2026-10-28</div>
+      <div class="col-reading-time tabular-nums">1 min</div>
     </div>
     
 
@@ -3282,7 +3375,7 @@
   <footer class="global-footer">
   <div class="max-w-2xl mx-auto px-6 footer-content">
     <div>
-      © 2026 오준서 (Junseo Oh). All rights reserved.
+      © 2026 Junseo Oh. All rights reserved.
     </div>
   </div>
 </footer>
