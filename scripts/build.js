@@ -887,9 +887,13 @@ function compilePage(content, title, description, activeNav, lang = 'ko', depth 
     .replace(/{{themeToggleTooltip}}/g, locale.themeToggleTooltip)
     .replace(/{{langSwitchTooltip}}/g, locale.langSwitchTooltip);
 
-  const copyrightText = lang === 'ko'
+  const copyrightBase = lang === 'ko'
     ? '© 2026 오준서 (Junseo Oh). All rights reserved.'
     : '© 2026 Junseo Oh. All rights reserved.';
+  const trackSwitchHtml = trackPrefix === 'biz/'
+    ? `<a href="${relPath}${lang}/index.html" class="footer-track-switch" aria-label="Semiconductor Portfolio">Semiconductor</a>`
+    : `<a href="${relPath}biz/${lang}/index.html" class="footer-track-switch" aria-label="Field & Builder Portfolio">Field &amp; Builder</a>`;
+  const copyrightText = `${copyrightBase} <span class="footer-track-sep">·</span> ${trackSwitchHtml}`;
 
   let footer = footerTpl
     .replace('{{copyright}}', copyrightText)
