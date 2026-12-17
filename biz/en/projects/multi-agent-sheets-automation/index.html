@@ -130,14 +130,14 @@
           <div class="article-body-wrapper">
             <div class="article-body-content">
               
-<p class="journal-p"><em>Eliminated repetitive manual ledger updates and report drafting by building a formula-safe two-way Google Sheets sync engine paired with a 4-subagent parallel briefing pipeline</em></p>
+<p class="journal-p"><em>Built a formula-preserving two-way Google Sheets sync engine paired with a 4-subagent parallel briefing pipeline—eliminating manual data entry, API 429 rate limits, and formula corruption while keeping spreadsheets as the familiar UI</em></p>
 <hr class="journal-divider">
 
 <h3 class="journal-h3" id="toc-heading-0">1) Project Overview</h3>
 <ul class="journal-ul">
   <li><strong>Period</strong>: Apr 2026 ~ Dec 2026</li>
-  <li><strong>Scope</strong>: Operational data pipeline design, two-way Google Sheets API integration, multi-agent automated reporting</li>
-  <li><strong>Key Outcome</strong>: Automated screenshot ingestion, weight-deviation tracking, and HTML decision briefings into a single run with zero formula corruption.</li>
+  <li><strong>Scope</strong>: Operational data pipeline design, formula-safe Google Sheets API integration, multi-agent automated reporting</li>
+  <li><strong>Key Outcome</strong>: Automated mobile snapshot ingestion (OCR), ledger updates, and HTML decision briefings into a single run with zero formula corruption.</li>
 </ul>
 
 <div class="align-center" style="margin: 2rem 0; text-align: center;">
@@ -147,47 +147,59 @@
 
 <hr class="journal-divider">
 
-<h3 class="journal-h3" id="toc-heading-1">2) Practical Problems Solved</h3>
+<h3 class="journal-h3" id="toc-heading-1">2) Operational Bottlenecks (Situation & Task)</h3>
 <ul class="journal-ul">
-  <li><strong>Formula-Safe Two-Way Sync</strong>: Prevented scripts from overwriting live spreadsheet formulas and hitting HTTP 429 rate limits by isolating raw-value columns from live formula columns and batching all updates.</li>
-  <li><strong>Unstructured Screenshot to Structured Ledger</strong>: Built a Vision-OCR ingestion flow that parses mobile snapshots into normalized ledger rows and updates dashboard summaries automatically.</li>
-  <li><strong>Parallel 4-Subagent Decision Briefings</strong>: Replaced slow monolithic prompts with four focused subagents running in parallel to generate concise HTML executive summaries.</li>
+  <li><strong>Formula Overwrites & HTTP 429 Errors</strong>: Naive cell-by-cell writes broke live dashboard formulas (FX conversion and weight-deviation tracking) and triggered Google Sheets API 429 rate-limit failures.</li>
+  <li><strong>Manual Ingestion Friction</strong>: Transcribing mobile screenshots by hand and debugging Unicode BOM/whitespace parsing errors consumed recurring time.</li>
 </ul>
 
 <hr class="journal-divider">
 
-<h3 class="journal-h3" id="toc-heading-2">3) Architecture Summary</h3>
+<h3 class="journal-h3" id="toc-heading-2">3) Architecture & Engineering Fixes (Action)</h3>
+<ul class="journal-ul">
+  <li><strong>Strict Raw-vs-Formula Column Isolation</strong>: Restricted script writes strictly to raw-value columns while preserving live formula columns (`=J[Row]/Dashboard!$A$3`), and consolidated styling/updates via `batch_updater` to eliminate 429 errors.</li>
+  <li><strong>Vision OCR & BOM Sanitization</strong>: Built a snapshot parser normalizing mobile captures into structured ledger rows with automated Unicode BOM and whitespace stripping.</li>
+  <li><strong>Parallel 4-Subagent Briefing Engine</strong>: Replaced slow monolithic prompts with four specialized subagents running asynchronously in parallel to compile concise HTML briefings.</li>
+</ul>
+
+<hr class="journal-divider">
+
+<h3 class="journal-h3" id="toc-heading-3">4) Architecture Summary</h3>
 <table class="journal-table">
   <thead>
     <tr>
       <th>Layer</th>
+      <th>Problem Solved</th>
       <th>Implementation</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><strong>Spreadsheet Hub</strong></td>
-      <td>Google Sheets API (`gspread`), formula-preserving upsert & batch formatting</td>
+      <td>Formula corruption & 429 limits</td>
+      <td>Google Sheets API (`gspread`), formula-safe upsert & `batch_updater`</td>
     </tr>
     <tr>
       <td><strong>Data Ingestion</strong></td>
-      <td>Vision OCR snapshot parser & Unicode/BOM sanitization pipeline</td>
+      <td>Manual entry & BOM parse errors</td>
+      <td>Vision OCR snapshot parser & Unicode/whitespace sanitization</td>
     </tr>
     <tr>
       <td><strong>Briefing Engine</strong></td>
-      <td>Async 4-subagent orchestrator generating structured HTML reports</td>
+      <td>Monolithic prompt latency</td>
+      <td>Async 4-subagent orchestrator & HTML report generator</td>
     </tr>
   </tbody>
 </table>
 
 <hr class="journal-divider">
 
-<h3 class="journal-h3" id="toc-heading-3">4) Key Takeaway</h3>
-<p class="journal-p">Proved a pragmatic product-building principle: keep the spreadsheet interface teams already live in, while automating the repetitive ingestion, reconciliation, and reporting layers underneath.</p>
+<h3 class="journal-h3" id="toc-heading-4">5) Key Takeaway</h3>
+<p class="journal-p">Proved a pragmatic product-building principle: keep the spreadsheet interface teams already rely on, while automating the repetitive ingestion, validation, and reporting layers underneath.</p>
 
             </div>
           </div>
-          <nav class="toc-sidebar-container" aria-label="Table of Contents"><div class="toc-title">Table of Contents</div><ul class="toc-list"><li class="toc-item toc-indent"><a href="#toc-heading-0" class="toc-link" data-heading-id="toc-heading-0">1) Project Overview</a></li><li class="toc-item toc-indent"><a href="#toc-heading-1" class="toc-link" data-heading-id="toc-heading-1">2) Practical Problems Solved</a></li><li class="toc-item toc-indent"><a href="#toc-heading-2" class="toc-link" data-heading-id="toc-heading-2">3) Architecture Summary</a></li><li class="toc-item toc-indent"><a href="#toc-heading-3" class="toc-link" data-heading-id="toc-heading-3">4) Key Takeaway</a></li></ul></nav>
+          <nav class="toc-sidebar-container" aria-label="Table of Contents"><div class="toc-title">Table of Contents</div><ul class="toc-list"><li class="toc-item toc-indent"><a href="#toc-heading-0" class="toc-link" data-heading-id="toc-heading-0">1) Project Overview</a></li><li class="toc-item toc-indent"><a href="#toc-heading-1" class="toc-link" data-heading-id="toc-heading-1">2) Operational Bottlenecks (Situation & Task)</a></li><li class="toc-item toc-indent"><a href="#toc-heading-2" class="toc-link" data-heading-id="toc-heading-2">3) Architecture & Engineering Fixes (Action)</a></li><li class="toc-item toc-indent"><a href="#toc-heading-3" class="toc-link" data-heading-id="toc-heading-3">4) Architecture Summary</a></li><li class="toc-item toc-indent"><a href="#toc-heading-4" class="toc-link" data-heading-id="toc-heading-4">5) Key Takeaway</a></li></ul></nav>
         </div>
 
         <!-- Recommended Projects Section -->
@@ -210,12 +222,12 @@
 
         <!-- Embedded markdown database for LLM text copying -->
         <script type="application/json" id="markdown-multi-agent-sheets-automation">
-          "# Multi-Agent Sheets Operations & Briefing Engine: End-to-End Workflow Automation\n\nProduct & AI Automation / Multi-Agent Google Sheets Operations Engine\n\nEliminated repetitive manual ledger updates and report drafting by building a formula-safe two-way Google Sheets sync engine paired with a 4-subagent parallel briefing pipeline 1) Project Overview Period: Apr 2026 ~ Dec 2026 Scope: Operational data pipeline design, two-way Google Sheets API integration, multi-agent automated reporting Key Outcome: Automated screenshot ingestion, weight-deviation tracking, and HTML decision briefings into a single run with zero formula corruption. Figure 1. Two-way formula-preserving Google Sheets hub and parallel subagent briefing architecture 2) Practical Problems Solved Formula-Safe Two-Way Sync: Prevented scripts from overwriting live spreadsheet formulas and hitting HTTP 429 rate limits by isolating raw-value columns from live formula columns and batching all updates. Unstructured Screenshot to Structured Ledger: Built a Vision-OCR ingestion flow that parses mobile snapshots into normalized ledger rows and updates dashboard summaries automatically. Parallel 4-Subagent Decision Briefings: Replaced slow monolithic prompts with four focused subagents running in parallel to generate concise HTML executive summaries. 3) Architecture Summary Layer Implementation Spreadsheet Hub Google Sheets API (`gspread`), formula-preserving upsert & batch formatting Data Ingestion Vision OCR snapshot parser & Unicode/BOM sanitization pipeline Briefing Engine Async 4-subagent orchestrator generating structured HTML reports 4) Key Takeaway Proved a pragmatic product-building principle: keep the spreadsheet interface teams already live in, while automating the repetitive ingestion, reconciliation, and reporting layers underneath."
+          "# Multi-Agent Sheets Operations & Briefing Engine: End-to-End Workflow Automation\n\nProduct & AI Automation / Multi-Agent Google Sheets Operations Engine\n\nBuilt a formula-preserving two-way Google Sheets sync engine paired with a 4-subagent parallel briefing pipeline—eliminating manual data entry, API 429 rate limits, and formula corruption while keeping spreadsheets as the familiar UI 1) Project Overview Period: Apr 2026 ~ Dec 2026 Scope: Operational data pipeline design, formula-safe Google Sheets API integration, multi-agent automated reporting Key Outcome: Automated mobile snapshot ingestion (OCR), ledger updates, and HTML decision briefings into a single run with zero formula corruption. Figure 1. Two-way formula-preserving Google Sheets hub and parallel subagent briefing architecture 2) Operational Bottlenecks (Situation & Task) Formula Overwrites & HTTP 429 Errors: Naive cell-by-cell writes broke live dashboard formulas (FX conversion and weight-deviation tracking) and triggered Google Sheets API 429 rate-limit failures. Manual Ingestion Friction: Transcribing mobile screenshots by hand and debugging Unicode BOM/whitespace parsing errors consumed recurring time. 3) Architecture & Engineering Fixes (Action) Strict Raw-vs-Formula Column Isolation: Restricted script writes strictly to raw-value columns while preserving live formula columns (`=J[Row]/Dashboard!$A$3`), and consolidated styling/updates via `batch_updater` to eliminate 429 errors. Vision OCR & BOM Sanitization: Built a snapshot parser normalizing mobile captures into structured ledger rows with automated Unicode BOM and whitespace stripping. Parallel 4-Subagent Briefing Engine: Replaced slow monolithic prompts with four specialized subagents running asynchronously in parallel to compile concise HTML briefings. 4) Architecture Summary Layer Problem Solved Implementation Spreadsheet Hub Formula corruption & 429 limits Google Sheets API (`gspread`), formula-safe upsert & `batch_updater` Data Ingestion Manual entry & BOM parse errors Vision OCR snapshot parser & Unicode/whitespace sanitization Briefing Engine Monolithic prompt latency Async 4-subagent orchestrator & HTML report generator 5) Key Takeaway Proved a pragmatic product-building principle: keep the spreadsheet interface teams already rely on, while automating the repetitive ingestion, validation, and reporting layers underneath."
         </script>
 
         <script>
           document.addEventListener('DOMContentLoaded', () => {
-            const recommended = [{"slug":"kkomsubuilder-analytics","category":"Creator & Analytics","title":"Kkomsubuilder (@kkomsubuilder)","description":"Scaled a multi-channel tech career brand from 0 to 5,520 followers, 418 posts, 2.36M cumulative reach, and 42K saves via automated 9-series Meta analytics.","date":"2026-12-15","score":74},{"slug":"field-troubleshooting-manual","category":"Field Ops & Enablement","title":"Field Comms Troubleshooting & SOP Manualization","description":"Resolved an emergency field power-drop outage and codified tacit diagnostics into a standard playbook, cutting operator ramp-up by 75% (3 months → 3 weeks).","date":"2023-07-01","score":72},{"slug":"context-relay","category":"Software & AI","title":"Context Relay System","description":"Designing a framework-agnostic system prompt configuration to enable zero-loss context handovers and compress active tokens by 98%.","date":"2026-06-16","score":70}];
+            const recommended = [{"slug":"kkomsubuilder-analytics","category":"Creator & Analytics","title":"Kkomsubuilder (@kkomsubuilder)","description":"Scaled a multi-channel tech career brand from 0 to 5,520 followers, 418 posts, 2.36M cumulative reach, and 42K saves via automated 9-series Meta analytics.","date":"2026-12-15","score":72},{"slug":"field-troubleshooting-manual","category":"Field Ops & Enablement","title":"Field Comms Troubleshooting & SOP Manualization","description":"Resolved an emergency field power-drop outage and codified tacit diagnostics into a standard playbook, cutting operator ramp-up by 75% (3 months → 3 weeks).","date":"2023-07-01","score":70},{"slug":"context-relay","category":"Software & AI","title":"Context Relay System","description":"Designing a framework-agnostic system prompt configuration to enable zero-loss context handovers and compress active tokens by 98%.","date":"2026-06-16","score":69}];
             const recommendedGrid = document.getElementById('recommended-projects-grid');
             
             if (recommendedGrid) {
