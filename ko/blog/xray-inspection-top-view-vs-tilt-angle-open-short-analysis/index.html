@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<link rel="icon" type="image/svg+xml" href="../../../logo/favicon.svg?v=1.0.1">
+<link rel="alternate icon" type="image/png" href="../../../logo/favicon-32x32.png?v=1.0.1">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../logo/apple-touch-icon.png?v=1.0.1">
+<link rel="manifest" href="../../../site.webmanifest">
+<meta name="theme-color" content="#c2410c">
+<title>X-ray 비파괴 검사에서 배운 장비 조작과 판독의 간극: Top-side 투영과 Tilt 각도의 물리학  | 오준서</title>
+<meta name="description" content="유닛 단품 추적이 불가능한 Open·Short 불량 Lot에서 직접 X-ray 설비를 다루며 체감한 Bump 단락과 계면 분리 판독의 실제 난이도.">
+<link rel="stylesheet" href="../../../index.css">
+
+<!-- Open Graph / Facebook / LinkedIn -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="X-ray 비파괴 검사에서 배운 장비 조작과 판독의 간극: Top-side 투영과 Tilt 각도의 물리학  | 오준서">
+<meta property="og:description" content="유닛 단품 추적이 불가능한 Open·Short 불량 Lot에서 직접 X-ray 설비를 다루며 체감한 Bump 단락과 계면 분리 판독의 실제 난이도.">
+<meta property="og:image" content="https://junseo.site/assets/og_default.jpg">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="X-ray 비파괴 검사에서 배운 장비 조작과 판독의 간극: Top-side 투영과 Tilt 각도의 물리학  | 오준서">
+<meta name="twitter:description" content="유닛 단품 추적이 불가능한 Open·Short 불량 Lot에서 직접 X-ray 설비를 다루며 체감한 Bump 단락과 계면 분리 판독의 실제 난이도.">
+<meta name="twitter:image" content="https://junseo.site/assets/og_default.jpg">
+<link rel="canonical" href="https://junseo.site/ko/blog/xray-inspection-top-view-vs-tilt-angle-open-short-analysis/index.html">
+<link rel="alternate" hreflang="ko" href="https://junseo.site/ko/blog/xray-inspection-top-view-vs-tilt-angle-open-short-analysis/index.html">
+<link rel="alternate" hreflang="en" href="https://junseo.site/en/blog/xray-inspection-top-view-vs-tilt-angle-open-short-analysis/index.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"X-ray 비파괴 검사에서 배운 장비 조작과 판독의 간극: Top-side 투영과 Tilt 각도의 물리학  | 오준서","description":"유닛 단품 추적이 불가능한 Open·Short 불량 Lot에서 직접 X-ray 설비를 다루며 체감한 Bump 단락과 계면 분리 판독의 실제 난이도.","image":"https://junseo.site/assets/og_default.jpg","url":"https://junseo.site/ko/blog/xray-inspection-top-view-vs-tilt-angle-open-short-analysis/index.html","inLanguage":"ko","author":{"@type":"Person","name":"Junseo Oh"}}</script>
+<!-- Lucide Icons CDN -->
+<script src="https://unpkg.com/lucide@latest"></script>
+<!-- MathJax for rendering LaTeX equations -->
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      processEscapes: true
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    }
+  };
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" id="MathJax-script" async></script>
+<!-- Theme toggle flash prevention script -->
+<script>
+  (function() {
+    var saved = localStorage.getItem("theme");
+    var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    if (saved === "dark" || (!saved && prefersDark)) {
+      document.documentElement.classList.add("dark");
+    } else {
+      document.documentElement.classList.remove("dark");
+    }
+  })();
+</script>
+
+</head>
+<body class="antialiased flex flex-col min-h-screen">
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0">
+  <filter id="noise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"></feTurbulence>
+    <feColorMatrix type="matrix" values="1 0 0 0 0
+                                      0 1 0 0 0
+                                      0 0 1 0 0
+                                      0 0 0 0.05 0"></feColorMatrix>
+    <feBlend in="SourceGraphic" mode="overlay"></feBlend>
+  </filter>
+</svg>
+
+  <header class="sticky-nav">
+  <div class="w-full max-w-2xl mx-auto px-6 nav-container">
+    <nav class="flex items-center gap-6">
+      <a href="../../../ko/index.html" class="nav-link" id="nav-home">홈</a>
+      <a href="../../../ko/work/index.html" class="nav-link" id="nav-work">실무 기록</a>
+      <a href="../../../ko/blog/index.html" class="nav-link" id="nav-blog">블로그</a>
+      <a href="../../../ko/projects/index.html" class="nav-link" id="nav-projects">프로젝트</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <button class="icon-btn" id="theme-toggle-btn" aria-label="화면 테마 변경 (다크/라이트)" data-tooltip="화면 테마 변경 (다크/라이트)">
+        <!-- Sun Icon (visible in light mode) -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="theme-icon-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+      </button>
+      <a class="lang-toggle-btn" id="lang-switch-btn" href="../../../en/blog/xray-inspection-top-view-vs-tilt-angle-open-short-analysis/index.html" aria-label="English 버전으로 변경" data-tooltip="English 버전으로 변경">EN</a>
+    </div>
+  </div>
+</header>
+
+  <main class="w-full max-w-5xl mx-auto px-6 pt-24 pb-12 flex-grow">
+    
+      <article class="prose-article">
+        <a href="../index.html" class="blog-back-link">
+          ← 블로그 목록으로
+        </a>
+        <header class="article-header">
+          <h1 class="article-main-title">X-ray 비파괴 검사에서 배운 장비 조작과 판독의 간극: Top-side 투영과 Tilt 각도의 물리학</h1>
+          <div class="article-meta-row" style="margin-top: 1rem;">
+            <div class="article-meta-info">
+              <span class="article-category-badge">Semiconductor</span>
+              <span class="divider-pipe">•</span>
+              <time class="tabular-nums" datetime="2026-12-17">2026-12-17</time>
+              <span class="divider-pipe">•</span>
+              <span class="tabular-nums">2분 분량</span>
+            </div>
+            
+            <div class="ai-dropdown-container">
+              <button class="icon-btn ai-dropdown-trigger" onclick="toggleAiDropdown(event)" data-tooltip="글 공유 및 마크다운 복사">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                <span>공유 및 복사</span>
+              </button>
+              <div class="ai-dropdown-menu">
+                <button class="ai-dropdown-item" onclick="copyPostMarkdown(event, 'xray-inspection-top-view-vs-tilt-angle-open-short-analysis')">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+                  <span>페이지 복사 (LLM용)</span>
+                </button>
+                <a class="ai-dropdown-item" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjunseo.site%2Fko%2Fblog%2Fxray-inspection-top-view-vs-tilt-angle-open-short-analysis%2F" target="_blank">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                  <span>LinkedIn에 공유</span>
+                </a>
+                <a class="ai-dropdown-item" href="mailto:?subject=X-ray%20%EB%B9%84%ED%8C%8C%EA%B4%B4%20%EA%B2%80%EC%82%AC%EC%97%90%EC%84%9C%20%EB%B0%B0%EC%9A%B4%20%EC%9E%A5%EB%B9%84%20%EC%A1%B0%EC%9E%91%EA%B3%BC%20%ED%8C%90%EB%8F%85%EC%9D%98%20%EA%B0%84%EA%B7%B9%3A%20Top-side%20%ED%88%AC%EC%98%81%EA%B3%BC%20Tilt%20%EA%B0%81%EB%8F%84%EC%9D%98%20%EB%AC%BC%EB%A6%AC%ED%95%99&body=%EC%98%A4%EC%A4%80%EC%84%9C%20%EB%8B%98%EC%9D%98%20%EB%B8%94%EB%A1%9C%EA%B7%B8%20%EA%B8%80%EC%9D%84%20%EA%B3%B5%EC%9C%A0%ED%95%A9%EB%8B%88%EB%8B%A4%3A%20https%3A%2F%2Fjunseo.site%2Fko%2Fblog%2Fxray-inspection-top-view-vs-tilt-angle-open-short-analysis%2F" style="text-decoration: none;">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <span>이메일로 글 보내기</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </header>
+        <div class="article-layout-container">
+          <div class="article-body-wrapper">
+            <div class="article-body-content">
+              <h2 id="toc-heading-0">장비를 다루는 손과 불량을 읽어내는 눈</h2>
+<p>패키지 테스트 단계에서 전기적 Open이나 Short 불량이 검출되었더라도, 제품 구조나 공정 조건에 따라 개별 유닛의 2D 식별 코드가 테스트 로그에 남지 않는 경우가 있다. 이럴 때는 해당 Lot 자재를 비파괴 X-ray 검사 설비에 직접 걸어 불량 유닛과 결함 위치를 눈으로 찾아내야 한다.</p>
+<p>동기의 도움을 받아 처음 X-ray 설비 조작법을 익혔을 때 스테이지 이동이나 배율 조정 같은 하드웨어 조작 자체는 어렵지 않게 손에 익었다. 진짜 벽은 화면에 맺힌 음영 이미지 속에서 정상 접합과 실제 불량을 가려내는 판독의 눈이었다.</p>
+<hr>
+<h2 id="toc-heading-1">Top-side에서 드러나는 Short와 Tilt 뒤에 숨는 Open</h2>
+<p>전기적 <strong>Short</strong> 불량은 판독이 비교적 명확하다. 인접한 두 <strong>Bump</strong> 사이로 <strong>Solder</strong>가 번져 물리적으로 이어진 브리지 형태가 상부 수직 투영인 Top-side 화면에서도 뚜렷한 밀도 대비로 나타나기 때문이다.</p>
+<p>반면 <strong>Open</strong> 불량은 전혀 다른 문제를 던진다. Bump와 하부 <strong>Pad</strong>가 미세하게 들떠 떨어져 있더라도 수직 위에서 내려다보는 Top-side 투영에서는 금속 부피가 그대로 겹쳐 보여 정상 유닛과 구별되지 않는다. 결국 검출기나 스테이지에 <strong>Tilt</strong> 각도를 주어 비스듬한 측면 시야를 확보해야만 Bump와 Pad 사이의 미세한 분리 간극이 모습을 드러낸다.</p>
+<hr>
+<h2 id="toc-heading-2">투과율 저하와의 타협 속에서 원인 좁히기</h2>
+<p>문제는 Tilt 각도를 키울수록 X-ray가 통과해야 하는 패키지 내부 경로가 길어지고 주변 배선과 금속 층의 간섭이 겹치면서 투과율과 화질 선명도가 급격히 떨어진다는 점이다. 각도를 너무 적게 주면 계면 들뜸이 가려지고, 너무 많이 주면 경계선이 흐려져 판독 신뢰도가 흔들린다.</p>
+<p>교과서에서 한 줄로 배우던 비파괴 X-ray 검사의 원리가 현장에서는 투영 기하학과 투과 명암비 사이의 치열한 균형 잡기라는 사실을 직접 레버를 움직이며 체감했다. 결국 정확한 Failure Analysis 리포트 한 장은 자동화된 장비 버튼이 아니라, 결함의 3차원 구조를 머릿속에 그리며 최적의 시야각을 찾아내는 엔지니어의 집요함에서 시작된다.</p>
+            </div>
+          </div>
+          <nav class="toc-sidebar-container" aria-label="Table of Contents"><div class="toc-title">목차</div><ul class="toc-list"><li class="toc-item "><a href="#toc-heading-0" class="toc-link" data-heading-id="toc-heading-0">장비를 다루는 손과 불량을 읽어내는 눈</a></li><li class="toc-item "><a href="#toc-heading-1" class="toc-link" data-heading-id="toc-heading-1">Top-side에서 드러나는 Short와 Tilt 뒤에 숨는 Open</a></li><li class="toc-item "><a href="#toc-heading-2" class="toc-link" data-heading-id="toc-heading-2">투과율 저하와의 타협 속에서 원인 좁히기</a></li></ul></nav>
+        </div>
+        
+        <!-- Recommended Posts Section -->
+        <hr style="margin: 4rem 0 2rem 0; border: 0; border-top: 1px solid var(--border-color);">
+        <section class="recommended-section">
+          <h3 class="recommended-title">다른 글 읽어보기</h3>
+          <div class="recommended-grid" id="recommended-posts-grid"></div>
+          
+          <details class="similarity-info-details">
+            <summary class="similarity-info-summary">
+              <svg class="info-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="position: relative; top: 1.5px; margin-right: 4px;"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+              <span>연관도 계산 방식 알아보기</span>
+            </summary>
+            <div class="similarity-info-content">
+              <p>본 포트폴리오의 추천 콘텐츠는 <strong>Google Gemini API(gemini-embedding-2 모델)</strong>를 활용해 추출한 <strong>다차원 텍스트 임베딩 벡터 간의 코사인 유사도(Cosine Similarity)</strong>를 기준으로 정렬됩니다.</p>
+              <p>글의 제목, 카테고리, 요약 설명 및 전체 본문을 종합 분석하여 단순한 키워드 일치를 넘어선 의미론적 연관성(Semantic Similarity)을 판별합니다. API 호출이 불가한 환경에서는 <strong>로컬 TF-IDF 기반의 단어 빈도 분석 알고리즘</strong>으로 자동 전환(Fallback)되어 연관도를 계산합니다.</p>
+            </div>
+          </details>
+        </section>
+
+        <!-- Embedded markdown database for LLM text copying -->
+        <script type="application/json" id="markdown-xray-inspection-top-view-vs-tilt-angle-open-short-analysis">
+          "# X-ray 비파괴 검사에서 배운 장비 조작과 판독의 간극: Top-side 투영과 Tilt 각도의 물리학\n\n유닛 단품 추적이 불가능한 Open·Short 불량 Lot에서 직접 X-ray 설비를 다루며 체감한 Bump 단락과 계면 분리 판독의 실제 난이도.\n\n장비를 다루는 손과 불량을 읽어내는 눈 패키지 테스트 단계에서 전기적 Open이나 Short 불량이 검출되었더라도, 제품 구조나 공정 조건에 따라 개별 유닛의 2D 식별 코드가 테스트 로그에 남지 않는 경우가 있다. 이럴 때는 해당 Lot 자재를 비파괴 X-ray 검사 설비에 직접 걸어 불량 유닛과 결함 위치를 눈으로 찾아내야 한다. 동기의 도움을 받아 처음 X-ray 설비 조작법을 익혔을 때 스테이지 이동이나 배율 조정 같은 하드웨어 조작 자체는 어렵지 않게 손에 익었다. 진짜 벽은 화면에 맺힌 음영 이미지 속에서 정상 접합과 실제 불량을 가려내는 판독의 눈이었다. Top-side에서 드러나는 Short와 Tilt 뒤에 숨는 Open 전기적 Short 불량은 판독이 비교적 명확하다. 인접한 두 Bump 사이로 Solder가 번져 물리적으로 이어진 브리지 형태가 상부 수직 투영인 Top-side 화면에서도 뚜렷한 밀도 대비로 나타나기 때문이다. 반면 Open 불량은 전혀 다른 문제를 던진다. Bump와 하부 Pad가 미세하게 들떠 떨어져 있더라도 수직 위에서 내려다보는 Top-side 투영에서는 금속 부피가 그대로 겹쳐 보여 정상 유닛과 구별되지 않는다. 결국 검출기나 스테이지에 Tilt 각도를 주어 비스듬한 측면 시야를 확보해야만 Bump와 Pad 사이의 미세한 분리 간극이 모습을 드러낸다. 투과율 저하와의 타협 속에서 원인 좁히기 문제는 Tilt 각도를 키울수록 X-ray가 통과해야 하는 패키지 내부 경로가 길어지고 주변 배선과 금속 층의 간섭이 겹치면서 투과율과 화질 선명도가 급격히 떨어진다는 점이다. 각도를 너무 적게 주면 계면 들뜸이 가려지고, 너무 많이 주면 경계선이 흐려져 판독 신뢰도가 흔들린다. 교과서에서 한 줄로 배우던 비파괴 X-ray 검사의 원리가 현장에서는 투영 기하학과 투과 명암비 사이의 치열한 균형 잡기라는 사실을 직접 레버를 움직이며 체감했다. 결국 정확한 Failure Analysis 리포트 한 장은 자동화된 장비 버튼이 아니라, 결함의 3차원 구조를 머릿속에 그리며 최적의 시야각을 찾아내는 엔지니어의 집요함에서 시작된다."
+        </script>
+
+        <script>
+          document.addEventListener('DOMContentLoaded', () => {
+            const recommended = [{"slug":"fcbga-underfill-capillary-flow-void-analysis","category":"Semiconductor","title":"Underfill Dispensing 공정에서의 Capillary Flow 및 Void 결함 분석","description":"Flip-Chip 본딩 후 다이와 기판 사이의 미세 갭을 메우는 언더필 수지의 모세관 유동 메커니즘과 보이드(Void) 발생 원인 규명.","date":"2026-08-31","score":61},{"slug":"wire-bonding-capillary-mechanism","category":"Semiconductor","title":"와이어 본딩 공정에서 캐필러리 형상과 불량 제어 매커니즘","description":"금(Au) 또는 구리(Cu) 와이어를 본딩 패드에 접합할 때 사용되는 초음파 열압착 캐필러리(Capillary) 형상 변수와 본드 신뢰성 분석.","date":"2026-05-10","score":59},{"slug":"memory-packaging-warpage-and-yield-control","category":"Semiconductor","title":"고적층 메모리 패키징에서 Thin Wafer Warpage와 Backgrinding TTV 제어가 수율에 미치는 영향","description":"HBM과 고적층 NAND 시대에 전공정과 후공정의 경계가 허물어지며 중요해진 박막 웨이퍼 잔류 응력, TTV 균일도 및 핸들링 수율 관리 포인트.","date":"2026-11-24","score":55}];
+            const recommendedGrid = document.getElementById('recommended-posts-grid');
+            
+            if (recommendedGrid) {
+              recommendedGrid.innerHTML = recommended.map(p => `
+                <a href="../${p.slug}/index.html" class="recommended-card">
+                  <div class="recommended-card-meta">
+                    <div style="display: flex; align-items: center; gap: 0.4rem;">
+                      <span class="recommended-card-category">${p.category}</span>
+                      <div class="similarity-donut-wrapper">
+                        <svg class="similarity-donut" width="12" height="12" viewBox="0 0 20 20" style="vertical-align: middle; opacity: 0.85;">
+                          <circle cx="10" cy="10" r="8" fill="transparent" stroke="var(--border-color, #e5e7eb)" stroke-width="3"></circle>
+                          <circle cx="10" cy="10" r="8" fill="transparent" stroke="var(--accent-color)" stroke-width="3" 
+                                  stroke-dasharray="50.24" stroke-dashoffset="${50.24 - (50.24 * p.score) / 100}" stroke-linecap="round" transform="rotate(-90 10 10)"></circle>
+                        </svg>
+                        <span class="similarity-tooltip">해당 글과의 연관성: ${p.score}%</span>
+                      </div>
+                    </div>
+                    <span class="recommended-card-date">${p.date}</span>
+                  </div>
+                  <h4 class="recommended-card-title">${p.title}</h4>
+                  <p class="recommended-card-desc">${p.description}</p>
+                </a>
+              `).join('');
+            }
+          });
+        </script>
+      </article>
+    
+  </main>
+  <footer class="global-footer">
+  <div class="max-w-2xl mx-auto px-6 footer-content">
+    <div>
+      © 2026 오준서 (Junseo Oh). All rights reserved. <span class="footer-track-sep">·</span> <a href="../../../biz/ko/index.html" class="footer-track-switch" aria-label="Field & Builder Portfolio">Field &amp; Builder</a>
+    </div>
+  </div>
+</footer>
+<script src="../../../main.js"></script>
+<script>
+  // Re-run lucide replacement if it is loaded
+  if (window.lucide) {
+    lucide.createIcons();
+  }
+</script>
+
+</body>
+</html>

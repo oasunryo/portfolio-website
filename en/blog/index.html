@@ -127,6 +127,49 @@
       </div>
       <div class="blog-table-body" id="blog-posts-list">
         
+    <div class="blog-table-row blog-hover-item" data-category="Career" data-date="2026-12-18" data-title="vague requests never move a floor: lessons on sub-tool evidence and pragmatic data queries" data-description="Why cross-functional escalations require sub-tool log mapping, how bulk time-window pulls beat unit-by-unit queries, and why verifiable coordinates build trust." data-search-content=" why asking to check the equipment stalls out 
+ when a surface impression anomaly repeats at the exact same location within a production batch, the natural reflex on a busy manufacturing floor is often to suspect incoming raw materials first. under tight throughput targets, no operations team wants to halt tools based on a vague hunch. 
+ working alongside senior engineers taught me a sharp operational rule: neither accept initial floor assumptions uncritically nor escalate with a generic request to inspect the process tools. instead, examine the physical direction of mechanical force first, then drill one level deeper into dispatch logs to map the exact sub-tool ids and hardware stations involved. concrete, tool-level evidence turns defensive debate into targeted action. 
+ 
+ bulk time-window pulls over unit-by-unit perfectionism 
+ later that same day, pulling historical queue-time records across a large set of batches reinforced a similar lesson in pragmatism. my first instinct was to query each target batch individually so the dataset would contain zero extraneous rows—an approach that quickly proved slow and brittle at scale. 
+ switching strategies on a mentor's advice changed everything: pulling coarse weekly line-level logs in roughly a dozen bulk files—even with neighboring products mixed in—and joining the exact target records via  xlookup  cut turnaround time dramatically without sacrificing accuracy. in real operations, fast bulk extraction paired with deterministic filtering consistently outperforms perfectionist single-item queries. 
+ 
+ communicating in verifiable coordinates 
+ that evening, catching a personal automation script where an ai coding assistant claimed a rule was updated without touching the underlying file brought the day full circle. whether aligning with manufacturing leads on the cleanroom floor or auditing automated software workflows, abstract assurances carry zero weight. real reliability comes from speaking in verifiable coordinates—an exact sub-tool id in dispatch logs, or an exact file path and line number in code. ">
+      <div class="col-title">
+        <a href="./moving-teams-with-tool-level-evidence-and-pragmatic-data/index.html" class="item-title-link">Vague Requests Never Move a Floor: Lessons on Sub-Tool Evidence and Pragmatic Data Queries</a>
+      </div>
+      <div class="col-category">
+        <span class="status-badge badge-career">Career</span>
+      </div>
+      <div class="col-date tabular-nums">2026-12-18</div>
+      <div class="col-reading-time tabular-nums">2 min</div>
+    </div>
+    
+
+    <div class="blog-table-row blog-hover-item" data-category="Semiconductor" data-date="2026-12-17" data-title="operating an x-ray tool vs. reading the defect: top-side projection and tilt-angle physics in open/short fa" data-description="Hands-on lessons from non-destructive X-ray failure analysis—why Short bridges appear immediately in top-down view while Open separations hide behind tilt-angle transmission loss." data-search-content=" hardware operation is easy; defect interpretation is hard 
+ when electrical open or short failures appear at package test on configurations that do not log unit-level 2d serial ids, engineers must load the affected lot directly into a non-destructive x-ray system to locate the failing unit and isolate the physical site. 
+ learning to drive the x-ray stage, magnification, and beam settings took very little time. the real challenge began once the grayscale radiograph appeared on screen: distinguishing subtle interfacial defects from normal joint geometry. 
+ 
+ why shorts show up top-down while opens demand tilt 
+ electrical  short  failures are relatively forgiving to spot. when  solder  bridges across two adjacent  bumps , the lateral metal connection creates an unmistakable high-density path right in the vertical top-side projection. 
+ electrical  open  defects behave very differently. even when a bump fails to wet or separates slightly from the underlying  pad , looking straight down from a top-side angle stacks the bump volume directly over the pad footprint—masking the vertical gap completely. exposing that non-contact interface requires applying an oblique  tilt  angle to separate the upper bump contour from the lower pad plane. 
+ 
+ balancing viewing angle against transmission loss 
+ increasing the tilt angle introduces an immediate physical trade-off: the x-ray beam must travel through a longer effective path thickness across surrounding routing layers and adjacent bumps, causing transmission and edge sharpness to drop rapidly. too little tilt hides the separation; too much tilt blurs the interface into noise. 
+ working the controls firsthand turned a single textbook line about non-destructive x-ray inspection into concrete spatial intuition. reliable failure analysis begins not with pressing an automated scan button, but with visualizing three-dimensional joint geometry and tuning the exact projection window that makes an invisible gap undeniable. ">
+      <div class="col-title">
+        <a href="./xray-inspection-top-view-vs-tilt-angle-open-short-analysis/index.html" class="item-title-link">Operating an X-Ray Tool vs. Reading the Defect: Top-Side Projection and Tilt-Angle Physics in Open/Short FA</a>
+      </div>
+      <div class="col-category">
+        <span class="status-badge badge-semiconductor">Semiconductor</span>
+      </div>
+      <div class="col-date tabular-nums">2026-12-17</div>
+      <div class="col-reading-time tabular-nums">2 min</div>
+    </div>
+    
+
     <div class="blog-table-row blog-hover-item" data-category="Career" data-date="2026-12-16" data-title="sending an email is not closing the loop: field lessons on direct follow-up" data-description="Why asynchronous messages stall on busy operations floors, and how walking to the line to verify physical units builds real cross-functional trust." data-search-content=" sent does not mean resolved 
  in fast-moving multi-stage operations, flagging an upstream anomaly early is critical. recently, after spotting a suspected fixture-related pattern, i documented the commonality evidence and emailed the relevant floor leads—assuming the handoff was complete because the message was clear. 
  on a busy production floor, however, unread emails pile up quickly. the issue resurfaced as a hold query at the next handoff gate, prompting me to walk down to the line myself, inspect the physical units firsthand, and clear the bottleneck on the spot. 

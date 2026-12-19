@@ -7,6 +7,20 @@
   <language>en-US</language>
   <atom:link href="https://junseo.site/en/blog/feed.xml" rel="self" type="application/rss+xml" />
   <item>
+    <title><![CDATA[Vague Requests Never Move a Floor: Lessons on Sub-Tool Evidence and Pragmatic Data Queries]]></title>
+    <link>https://junseo.site/en/blog/moving-teams-with-tool-level-evidence-and-pragmatic-data/index.html</link>
+    <guid>https://junseo.site/en/blog/moving-teams-with-tool-level-evidence-and-pragmatic-data/index.html</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Why cross-functional escalations require sub-tool log mapping, how bulk time-window pulls beat unit-by-unit queries, and why verifiable coordinates build trust.]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Operating an X-Ray Tool vs. Reading the Defect: Top-Side Projection and Tilt-Angle Physics in Open/Short FA]]></title>
+    <link>https://junseo.site/en/blog/xray-inspection-top-view-vs-tilt-angle-open-short-analysis/index.html</link>
+    <guid>https://junseo.site/en/blog/xray-inspection-top-view-vs-tilt-angle-open-short-analysis/index.html</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Hands-on lessons from non-destructive X-ray failure analysis—why Short bridges appear immediately in top-down view while Open separations hide behind tilt-angle transmission loss.]]></description>
+  </item>
+  <item>
     <title><![CDATA[Sending an Email Is Not Closing the Loop: Field Lessons on Direct Follow-Up]]></title>
     <link>https://junseo.site/en/blog/closing-the-loop-beyond-email-in-field-ops/index.html</link>
     <guid>https://junseo.site/en/blog/closing-the-loop-beyond-email-in-field-ops/index.html</guid>
@@ -131,20 +145,6 @@
     <guid>https://junseo.site/en/blog/engineer-linkedin-profile-networking-roadmap/index.html</guid>
     <pubDate>Sat, 05 Sep 2026 00:00:00 GMT</pubDate>
     <description><![CDATA[How junior engineers can optimize LinkedIn headlines, featured project cards, and portfolio links to attract top semiconductor recruiters.]]></description>
-  </item>
-  <item>
-    <title><![CDATA[BGA Solder Joint Reliability: Electromigration and Intermetallic Compound Dynamics]]></title>
-    <link>https://junseo.site/en/blog/fcbga-bga-solder-joint-electromigration-imc/index.html</link>
-    <guid>https://junseo.site/en/blog/fcbga-bga-solder-joint-electromigration-imc/index.html</guid>
-    <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[Analyzing high current-density electron wind forces causing Electromigration (EM) voiding and IMC brittle fracture in FC-BGA solder spheres.]]></description>
-  </item>
-  <item>
-    <title><![CDATA[OSAT Engineering Interview Prep: Core Packaging and Assembly Questions]]></title>
-    <link>https://junseo.site/en/blog/osat-semiconductor-packaging-interview-questions/index.html</link>
-    <guid>https://junseo.site/en/blog/osat-semiconductor-packaging-interview-questions/index.html</guid>
-    <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[A complete guide to technical interview questions asked by top OSAT companies (Amkor, ASE) covering Bump, Underfill, and FC-BGA processes.]]></description>
   </item>
 </channel>
 </rss>

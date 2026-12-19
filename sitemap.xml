@@ -46,6 +46,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://junseo.site/ko/blog/moving-teams-with-tool-level-evidence-and-pragmatic-data/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://junseo.site/en/blog/moving-teams-with-tool-level-evidence-and-pragmatic-data/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://junseo.site/ko/blog/xray-inspection-top-view-vs-tilt-angle-open-short-analysis/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://junseo.site/en/blog/xray-inspection-top-view-vs-tilt-angle-open-short-analysis/index.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://junseo.site/ko/blog/closing-the-loop-beyond-email-in-field-ops/index.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>

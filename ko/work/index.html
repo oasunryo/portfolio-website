@@ -95,7 +95,7 @@
     </a>
     <header style="margin-bottom: 1.75rem;">
       <h1 style="font-family: var(--font-sans); font-size: 2.2rem; font-weight: 600; margin-bottom: 0.4rem;">실무 기록</h1>
-      <p style="font-size: 1.05rem; color: var(--text-secondary);">Amkor Technology Korea · 기술부문 기술1팀 (Updated 2026-12-17)</p>
+      <p style="font-size: 1.05rem; color: var(--text-secondary);">Amkor Technology Korea · 기술부문 기술1팀 (Updated 2026-12-20)</p>
     </header>
 
     <div class="nda-banner">보안 준수 안내: 본 페이지의 모든 실무 기록은 사내 보안 및 NDA 규정을 준수하여 고객사명, 디바이스 코드, 내부 레시피 수치를 완전히 비식별화하고 공학적 원리와 개인의 업무 체계·성찰 중심으로 정리했습니다.</div>
@@ -294,6 +294,34 @@
       </div>
       <div class="worklog-list">
         
+        <article class="worklog-card" data-tag="Customer DRI">
+          <div class="worklog-card-meta">
+            <span class="worklog-tag">Customer DRI</span>
+            <time class="worklog-date">2026-12-18</time>
+          </div>
+          <h3 class="worklog-card-title">세부 툴 이력 매핑을 통한 공정 원인 특정과 기간 단위 Q-time 데이터 추출 최적화</h3>
+          <div class="worklog-grid">
+            <div class="worklog-row"><strong>상황</strong>동일 위치에서 반복되는 외관 눌림 이슈에 대해 현장에서는 원자재 기인으로 추정했고, 동시에 고객 요청 장기간 Q-time 이력을 신속히 추출해 회신해야 했던 상황.</div>
+            <div class="worklog-row"><strong>실행</strong>눌림 방향의 물리적 형태를 근거로 후속 경화 공정을 특정한 뒤 전산망 투입 로그에서 세부 Tool 번호까지 대조해 구체적 조사를 요청했고, Q-time 데이터는 개별 Lot 단건 조회 대신 라인 기준 주간 일괄 조회 후 XLOOKUP 매칭 방식으로 전환해 추출 시간을 단축함.</div>
+            <div class="worklog-row"><strong>회고</strong>막연하게 장비 점검을 요청하면 현장은 움직이지 않으며, 세부 Tool 로그 같은 물리적 근거를 먼저 쥐고 요청할 때와 완벽주의식 단건 조회보다 실용적인 일괄 필터링을 택할 때 실무 속도가 극대화됨을 체득함.</div>
+          </div>
+        </article>
+      
+
+        <article class="worklog-card" data-tag="Failure Analysis">
+          <div class="worklog-card-meta">
+            <span class="worklog-tag">Failure Analysis</span>
+            <time class="worklog-date">2026-12-17</time>
+          </div>
+          <h3 class="worklog-card-title">비파괴 X-ray 검사에서 체득한 Top-side 투영과 Tilt 각도별 Open·Short 판독 원리</h3>
+          <div class="worklog-grid">
+            <div class="worklog-row"><strong>상황</strong>개별 유닛 식별 코드가 기록되지 않는 테스트 불량 자재에서 Open 및 Short 불량 위치를 비파괴 방식으로 직접 찾아내야 했던 상황.</div>
+            <div class="worklog-row"><strong>실행</strong>X-ray 설비 조작과 투영 각도별 판독법을 실습하며, Bump 간 단락이 상부 투영에서 바로 드러나는 Short와 달리 Bump와 Pad 사이 미세 분리를 찾는 Open 불량은 Tilt 각도를 인가해 투과율 저하 속에서도 계면 간극을 식별해야 함을 익힘.</div>
+            <div class="worklog-row"><strong>회고</strong>검사 장비를 다룰 줄 아는 것과 결함의 3차원 기하 구조를 머릿속에 그리고 판독하는 눈을 갖추는 일은 별개의 영역임을 현장에서 직접 확인함.</div>
+          </div>
+        </article>
+      
+
         <article class="worklog-card" data-tag="Customer DRI">
           <div class="worklog-card-meta">
             <span class="worklog-tag">Customer DRI</span>

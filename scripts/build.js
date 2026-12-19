@@ -318,19 +318,19 @@ const projectsMeta = [
     initials: "12",
     image: "/assets/projects/kkomsubuilder_analytics.png",
     tags: ["Tech-Creator", "Growth", "Meta-Analytics", "Automation"],
-    date: "2026-12-15",
+    date: "2026-12-18",
     period: "2026. 06. 01. ~ 현재",
     ko: {
       title: "Kkomsubuilder (@kkomsubuilder)",
       category: "크리에이터 & 데이터",
       hostname: "Kkomsubuilder Creator",
-      description: "0명에서 팔로워 5,520명·418개 게시물·누적 도달 236만 회(저장 4.2만 건)를 달성한 멀티채널 미디어 운영 및 9개 시리즈 Meta 성과 분석 자동화 프로젝트입니다."
+      description: "0명에서 팔로워 5,520명+·442개 게시물·누적 도달 252만 회·저장 4.48만 건을 달성한 멀티채널 미디어 운영 및 9개 시리즈 Meta 성과 분석 자동화 프로젝트입니다."
     },
     en: {
       title: "Kkomsubuilder (@kkomsubuilder)",
       category: "Creator & Analytics",
       hostname: "Kkomsubuilder Creator",
-      description: "Scaled a multi-channel tech career brand from 0 to 5,520 followers, 418 posts, 2.36M cumulative reach, and 42K saves via automated 9-series Meta analytics."
+      description: "Scaled a multi-channel tech career brand from 0 to 5,520+ followers, 442 posts, 2.52M cumulative reach, and 44.8K saves via automated 9-series Meta analytics."
     }
   },
   {
@@ -677,7 +677,7 @@ const homeContentByTrack = {
         </p>
         <br>
         <p>
-          회사 밖에서는 5,520명 팔로워 채널 <strong>@kkomsubuilder</strong>(누적 도달 236만 회·저장 4.2만 건)를 키우고, 러닝 커뮤니티 <strong>2001Runners</strong>를 총괄하며 NIKE Gangnam·Onyourmark·카스 라이트·아모레퍼시픽과 브랜드 파트너십을 맺어왔습니다.
+          회사 밖에서는 5,520명+ 팔로워 채널 <strong>@kkomsubuilder</strong> 누적 도달 252만 회·저장 4.48만 건을 키우고, 러닝 커뮤니티 <strong>2001Runners</strong>를 총괄하며 NIKE Gangnam·Onyourmark·카스 라이트·아모레퍼시픽과 브랜드 파트너십을 맺어왔습니다.
           공학 기반의 기술 이해도를 바탕으로 현장을 뛰며 고객과 제품을 직접 연결하는 <strong>BD · Technical Sales · Field Engineering · PM · Community</strong> 커리어를 만들어가고 있습니다.
           주요 실행 프로젝트는 <a href="/ko/projects/" style="color: var(--accent-color); font-weight: 500;">프로젝트 탭</a>에서 보실 수 있습니다.
         </p>
@@ -737,7 +737,7 @@ const homeContentByTrack = {
         </p>
         <br>
         <p>
-          Outside work, I grew <strong>@kkomsubuilder</strong> from 0 to 5,520 followers (2.36M cumulative reach, 42K saves across 418 posts) and lead <strong>2001Runners</strong>, closing brand partnerships with NIKE Gangnam, Onyourmark, Cass Light, and Amorepacific.
+          Outside work, I grew <strong>@kkomsubuilder</strong> from 0 to 5,520+ followers (2.52M cumulative reach, 44.8K saves across 442 posts) and lead <strong>2001Runners</strong>, closing brand partnerships with NIKE Gangnam, Onyourmark, Cass Light, and Amorepacific.
           Combining engineering fluency with hands-on customer execution, I focus on <strong>BD, Technical Sales, Field Engineering, PM, and Community</strong> roles.
           Browse my selected execution cases in the <a href="/en/projects/" style="color: var(--accent-color); font-weight: 500;">Projects tab</a>.
         </p>
